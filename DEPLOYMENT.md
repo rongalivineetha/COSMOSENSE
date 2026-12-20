@@ -1,6 +1,8 @@
 # COSMOSENSE – Production Deployment Preparation Guide
 
 > **Notice:** COSMOSENSE is an informational cosmetic research prototype, not a medical diagnostic system or guarantee of product safety. Ensure all UI/API disclaimers (`2016-02-15` CosIng snapshot caveat, California CSCP absence caveat, uncalibrated ML prediction notice, and Open Beauty Facts attribution) remain intact in production.
+>
+> **₹0/month Academic Deployment:** For the step-by-step free-hosting runbook using **Vercel Hobby + Oracle Cloud Always Free (`A1.Flex` ARM64) + MongoDB Atlas Free**, see [OCI_DEPLOYMENT.md](OCI_DEPLOYMENT.md).
 
 ---
 
