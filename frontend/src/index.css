@@ -1,0 +1,257 @@
+/* ============================================================
+   COSMOSENSE — Global Design System (Lavender Skincare Science)
+   index.css: Tokens, Resets, Typography, Base Styles
+   ============================================================ */
+
+/* ── 1. DESIGN TOKENS (CSS Custom Properties) ────────────── */
+:root {
+
+  /* Primary Lavender Skincare-Science Palette */
+  --color-lavender-soft:  #E9DDF8;   /* Soft lavender — highlights, surfaces   */
+  --color-orchid:         #C9B2EA;   /* Light orchid — borders, glass accents  */
+  --color-royal:          #9672C7;   /* Royal lavender — primary CTAs, links   */
+  --color-royal-dark:     #7A57AC;   /* Refined hover lavender                 */
+  --color-royal-light:    #F1EAFA;   /* Subtle lavender hover wash             */
+  --color-lavender-white: #F8F5FC;   /* Lavender white — main page background  */
+  --color-plum:           #49345F;   /* Deep plum — headings, primary text     */
+
+  /* Semantic Palette Aliases */
+  --color-blush:          var(--color-lavender-soft);
+  --color-rose:           var(--color-royal);
+  --color-rose-dark:      var(--color-royal-dark);
+  --color-rose-light:     var(--color-royal-light);
+  --color-lavender:       var(--color-lavender-soft);
+  --color-lavender-mid:   var(--color-orchid);
+
+  /* Text / Typography */
+  --color-plum-mid:       #66507D;   /* Medium plum — body text                */
+  --color-plum-light:     #8D78A3;   /* Muted plum — captions, placeholders    */
+
+  /* Backgrounds */
+  --color-ivory:          var(--color-lavender-white);
+  --color-white:          #FFFFFF;   /* Pure white — crisp cards, inputs       */
+  --color-surface:        #F3ECF9;   /* Soft lavender surface — section bg     */
+  --color-surface-alt:    #EFE6FA;   /* Alternate lavender surface             */
+
+  /* Semantic — for future AI risk badges */
+  --color-safe:           #2E9B6B;   /* Safe ingredient indicator              */
+  --color-safe-bg:        #E8F7F1;   /* Safe badge background                  */
+  --color-caution:        #C9801A;   /* Caution ingredient indicator           */
+  --color-caution-bg:     #FFF3E0;   /* Caution badge background               */
+  --color-avoid:          #C0384E;   /* Avoid ingredient indicator             */
+  --color-avoid-bg:       #FDEAED;   /* Avoid badge background                 */
+
+  /* Gradients & Glassmorphism */
+  --gradient-hero:        linear-gradient(145deg, #F8F5FC 0%, #E9DDF8 52%, #F3ECF9 100%);
+  --gradient-primary:     linear-gradient(135deg, #9672C7 0%, #7A57AC 100%);
+  --gradient-rose:        var(--gradient-primary);
+  --gradient-rose-soft:   linear-gradient(135deg, #C9B2EA 0%, #9672C7 100%);
+  --gradient-card:        linear-gradient(145deg, rgba(255, 255, 255, 0.94) 0%, rgba(248, 245, 252, 0.84) 100%);
+  --gradient-plum:        linear-gradient(135deg, #49345F 0%, #5E4578 100%);
+
+  /* Shadows */
+  --shadow-xs:       0 1px 4px  rgba(73, 52, 95, 0.06);
+  --shadow-sm:       0 4px 16px rgba(73, 52, 95, 0.08);
+  --shadow-md:       0 10px 32px rgba(73, 52, 95, 0.11);
+  --shadow-lg:       0 16px 48px rgba(73, 52, 95, 0.14);
+  --shadow-lavender: 0 6px 24px rgba(150, 114, 199, 0.3);
+  --shadow-rose:     var(--shadow-lavender);
+
+  /* Border Radius */
+  --radius-xs:   4px;
+  --radius-sm:   8px;
+  --radius-md:   12px;
+  --radius-lg:   20px;
+  --radius-xl:   28px;
+  --radius-2xl:  40px;
+  --radius-pill: 999px;
+
+  /* Spacing Scale (4px base) */
+  --space-1:  4px;
+  --space-2:  8px;
+  --space-3:  12px;
+  --space-4:  16px;
+  --space-5:  24px;
+  --space-6:  32px;
+  --space-7:  48px;
+  --space-8:  64px;
+  --space-9:  96px;
+  --space-10: 128px;
+
+  /* Typography — Fonts */
+  --font-sans:    'Inter', 'DM Sans', system-ui, -apple-system, sans-serif;
+  --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+
+  /* Typography — Sizes */
+  --text-xs:   0.75rem;    /* 12px */
+  --text-sm:   0.875rem;   /* 14px */
+  --text-base: 1rem;       /* 16px */
+  --text-lg:   1.125rem;   /* 18px */
+  --text-xl:   1.25rem;    /* 20px */
+  --text-2xl:  1.5rem;     /* 24px */
+  --text-3xl:  1.875rem;   /* 30px */
+  --text-4xl:  2.25rem;    /* 36px */
+  --text-5xl:  3rem;       /* 48px */
+  --text-6xl:  3.75rem;    /* 60px */
+
+  /* Typography — Line Heights */
+  --leading-tight:   1.2;
+  --leading-snug:    1.4;
+  --leading-normal:  1.6;
+  --leading-relaxed: 1.75;
+
+  /* Transitions */
+  --transition-fast: all 0.15s ease;
+  --transition-base: all 0.25s ease;
+  --transition-slow: all 0.4s ease;
+
+  /* Layout */
+  --navbar-height:  72px;
+  --container-max:  1200px;
+  --container-pad:  clamp(16px, 4vw, 48px);
+}
+
+
+/* ── 2. GLOBAL RESET ─────────────────────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  background: var(--color-lavender-white);
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  line-height: var(--leading-normal);
+  background: var(--color-lavender-white);
+  color: var(--color-plum-mid);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+
+/* ── 3. ELEMENT BASE STYLES ──────────────────────────────── */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-sans);
+  color: var(--color-plum);
+  line-height: var(--leading-tight);
+  font-weight: 700;
+}
+
+p {
+  line-height: var(--leading-relaxed);
+  color: var(--color-plum-mid);
+}
+
+a {
+  color: var(--color-royal);
+  text-decoration: none;
+  transition: var(--transition-fast);
+}
+
+a:hover {
+  color: var(--color-royal-dark);
+  text-decoration: underline;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Form element font inheritance */
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  font-family: var(--font-sans);
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+/* Focus ring — accessibility */
+:focus-visible {
+  outline: 2px solid var(--color-royal);
+  outline-offset: 3px;
+  border-radius: var(--radius-xs);
+}
+
+
+/* ── 4. CUSTOM SCROLLBAR (Webkit) ────────────────────────── */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-lavender-white);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-orchid);
+  border-radius: var(--radius-pill);
+  border: 2px solid var(--color-lavender-white);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-royal);
+}
+
+
+/* ── 5. TEXT SELECTION ───────────────────────────────────── */
+::selection {
+  background: var(--color-lavender-soft);
+  color: var(--color-plum);
+}
+
+
+/* ── 6. UTILITY CLASSES ──────────────────────────────────── */
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--container-pad);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.text-center { text-align: center; }
+.text-plum   { color: var(--color-plum); }
+.text-rose   { color: var(--color-royal); }

@@ -1,0 +1,1396 @@
+{
+  "evaluated_at_utc": "2026-12-01T08:47:06.905340+00:00",
+  "dataset_summary": {
+    "raw_ml_records": 23742,
+    "corrupted_records_excluded": 16,
+    "clean_cosing_records": 23726,
+    "trainable_records_with_support_ge_20": 23725,
+    "target_labels_count": 62,
+    "all_legitimate_labels_documented": 65,
+    "split_counts": {
+      "train": 16532,
+      "val": 3588,
+      "test": 3605
+    },
+    "split_group_counts": {
+      "train": 13802,
+      "val": 2902,
+      "test": 2877
+    }
+  },
+  "feature_extraction": {
+    "primary_input": "normalized_name (INCI nomenclature only)",
+    "vectorizer_feature_count": 40748,
+    "vectorization_seconds": 1.563
+  },
+  "validation_tuning": {
+    "logistic_regression_ovr_sweep": [
+      {
+        "C": 0.5,
+        "fit_seconds": 23.721,
+        "val_default_0.5": {
+          "micro_precision": 0.3592,
+          "micro_recall": 0.7279,
+          "micro_f1": 0.481,
+          "macro_precision": 0.2279,
+          "macro_recall": 0.5666,
+          "macro_f1": 0.3065,
+          "weighted_precision": 0.4539,
+          "weighted_recall": 0.7279,
+          "weighted_f1": 0.5403,
+          "hamming_loss": 0.044876,
+          "subset_accuracy": 0.1168,
+          "avg_predicted_labels_per_sample": 3.59
+        }
+      },
+      {
+        "C": 1.0,
+        "fit_seconds": 26.529,
+        "val_default_0.5": {
+          "micro_precision": 0.3883,
+          "micro_recall": 0.713,
+          "micro_f1": 0.5027,
+          "macro_precision": 0.246,
+          "macro_recall": 0.5336,
+          "macro_f1": 0.3193,
+          "weighted_precision": 0.4683,
+          "weighted_recall": 0.713,
+          "weighted_f1": 0.5503,
+          "hamming_loss": 0.040291,
+          "subset_accuracy": 0.1463,
+          "avg_predicted_labels_per_sample": 3.253
+        }
+      },
+      {
+        "C": 2.0,
+        "fit_seconds": 29.917,
+        "val_default_0.5": {
+          "micro_precision": 0.4178,
+          "micro_recall": 0.6974,
+          "micro_f1": 0.5225,
+          "macro_precision": 0.2662,
+          "macro_recall": 0.5208,
+          "macro_f1": 0.3365,
+          "weighted_precision": 0.4845,
+          "weighted_recall": 0.6974,
+          "weighted_f1": 0.5597,
+          "hamming_loss": 0.036412,
+          "subset_accuracy": 0.1742,
+          "avg_predicted_labels_per_sample": 2.957
+        }
+      },
+      {
+        "C": 4.0,
+        "fit_seconds": 34.07,
+        "val_default_0.5": {
+          "micro_precision": 0.4437,
+          "micro_recall": 0.6803,
+          "micro_f1": 0.5371,
+          "macro_precision": 0.2834,
+          "macro_recall": 0.5043,
+          "macro_f1": 0.3485,
+          "weighted_precision": 0.4983,
+          "weighted_recall": 0.6803,
+          "weighted_f1": 0.5655,
+          "hamming_loss": 0.033499,
+          "subset_accuracy": 0.2026,
+          "avg_predicted_labels_per_sample": 2.715
+        }
+      }
+    ],
+    "selected_lr_C": 4.0,
+    "lr_val_tuned_thresholds_metrics": {
+      "micro_precision": 0.5507,
+      "micro_recall": 0.633,
+      "micro_f1": 0.589,
+      "macro_precision": 0.4138,
+      "macro_recall": 0.4614,
+      "macro_f1": 0.4202,
+      "weighted_precision": 0.5744,
+      "weighted_recall": 0.633,
+      "weighted_f1": 0.5977,
+      "hamming_loss": 0.025236,
+      "subset_accuracy": 0.2846,
+      "avg_predicted_labels_per_sample": 2.036
+    },
+    "linear_svc_ovr_sweep": [
+      {
+        "C": 0.25,
+        "fit_seconds": 19.424,
+        "val_default_0.0": {
+          "micro_precision": 0.4356,
+          "micro_recall": 0.6921,
+          "micro_f1": 0.5347,
+          "macro_precision": 0.2874,
+          "macro_recall": 0.5016,
+          "macro_f1": 0.3518,
+          "weighted_precision": 0.4899,
+          "weighted_recall": 0.6921,
+          "weighted_f1": 0.5635,
+          "hamming_loss": 0.034411,
+          "subset_accuracy": 0.1931,
+          "avg_predicted_labels_per_sample": 2.814
+        }
+      },
+      {
+        "C": 0.5,
+        "fit_seconds": 21.082,
+        "val_default_0.0": {
+          "micro_precision": 0.4625,
+          "micro_recall": 0.6678,
+          "micro_f1": 0.5465,
+          "macro_precision": 0.3082,
+          "macro_recall": 0.4693,
+          "macro_f1": 0.3618,
+          "weighted_precision": 0.5021,
+          "weighted_recall": 0.6678,
+          "weighted_f1": 0.566,
+          "hamming_loss": 0.03166,
+          "subset_accuracy": 0.2171,
+          "avg_predicted_labels_per_sample": 2.557
+        }
+      },
+      {
+        "C": 1.0,
+        "fit_seconds": 24.524,
+        "val_default_0.0": {
+          "micro_precision": 0.4813,
+          "micro_recall": 0.6404,
+          "micro_f1": 0.5496,
+          "macro_precision": 0.329,
+          "macro_recall": 0.4366,
+          "macro_f1": 0.3633,
+          "weighted_precision": 0.5108,
+          "weighted_recall": 0.6404,
+          "weighted_f1": 0.5626,
+          "hamming_loss": 0.029988,
+          "subset_accuracy": 0.2394,
+          "avg_predicted_labels_per_sample": 2.357
+        }
+      }
+    ],
+    "selected_svc_C": 1.0,
+    "svc_val_tuned_thresholds_metrics": {
+      "micro_precision": 0.5477,
+      "micro_recall": 0.6282,
+      "micro_f1": 0.5852,
+      "macro_precision": 0.4807,
+      "macro_recall": 0.4232,
+      "macro_f1": 0.4216,
+      "weighted_precision": 0.5643,
+      "weighted_recall": 0.6282,
+      "weighted_f1": 0.5871,
+      "hamming_loss": 0.025439,
+      "subset_accuracy": 0.2887,
+      "avg_predicted_labels_per_sample": 2.031
+    },
+    "svd250_random_forest_val": {
+      "fit_seconds": 40.99,
+      "metrics": {
+        "micro_precision": 0.6568,
+        "micro_recall": 0.0873,
+        "micro_f1": 0.1542,
+        "macro_precision": 0.2759,
+        "macro_recall": 0.0439,
+        "macro_f1": 0.0711,
+        "weighted_precision": 0.5531,
+        "weighted_recall": 0.0873,
+        "weighted_f1": 0.1428,
+        "hamming_loss": 0.027376,
+        "subset_accuracy": 0.027,
+        "avg_predicted_labels_per_sample": 0.236
+      }
+    },
+    "validation_ablation_inci_vs_inci_plus_description": {
+      "inci_name_only_val_C_best_default_0.5": {
+        "micro_precision": 0.4437,
+        "micro_recall": 0.6803,
+        "micro_f1": 0.5371,
+        "macro_precision": 0.2834,
+        "macro_recall": 0.5043,
+        "macro_f1": 0.3485,
+        "weighted_precision": 0.4983,
+        "weighted_recall": 0.6803,
+        "weighted_f1": 0.5655,
+        "hamming_loss": 0.033499,
+        "subset_accuracy": 0.2026,
+        "avg_predicted_labels_per_sample": 2.715
+      },
+      "inci_plus_description_val_default_0.5": {
+        "micro_precision": 0.5139,
+        "micro_recall": 0.6856,
+        "micro_f1": 0.5874,
+        "macro_precision": 0.35,
+        "macro_recall": 0.4841,
+        "macro_f1": 0.3954,
+        "weighted_precision": 0.5442,
+        "weighted_recall": 0.6856,
+        "weighted_f1": 0.6014,
+        "hamming_loss": 0.027511,
+        "subset_accuracy": 0.2492,
+        "avg_predicted_labels_per_sample": 2.363
+      },
+      "note": "450 CosIng records lack descriptions and runtime user queries only supply INCI names; therefore INCI-only is retained as the primary inference model."
+    }
+  },
+  "held_out_test_comparison": {
+    "baseline_majority_skin_conditioning": {
+      "micro_precision": 0.4438,
+      "micro_recall": 0.2518,
+      "micro_f1": 0.3213,
+      "macro_precision": 0.0072,
+      "macro_recall": 0.0161,
+      "macro_f1": 0.0099,
+      "weighted_precision": 0.1118,
+      "weighted_recall": 0.2518,
+      "weighted_f1": 0.1548,
+      "hamming_loss": 0.030236,
+      "subset_accuracy": 0.2355,
+      "avg_predicted_labels_per_sample": 1.0
+    },
+    "baseline_stratified_prior": {
+      "micro_precision": 0.1601,
+      "micro_recall": 0.1618,
+      "micro_f1": 0.1609,
+      "macro_precision": 0.0304,
+      "macro_recall": 0.029,
+      "macro_f1": 0.0295,
+      "weighted_precision": 0.1588,
+      "weighted_recall": 0.1618,
+      "weighted_f1": 0.1603,
+      "hamming_loss": 0.047958,
+      "subset_accuracy": 0.0852,
+      "avg_predicted_labels_per_sample": 1.781
+    },
+    "logistic_regression_ovr_default_0.5": {
+      "micro_precision": 0.4388,
+      "micro_recall": 0.6638,
+      "micro_f1": 0.5283,
+      "macro_precision": 0.2589,
+      "macro_recall": 0.4569,
+      "macro_f1": 0.3207,
+      "weighted_precision": 0.4872,
+      "weighted_recall": 0.6638,
+      "weighted_f1": 0.553,
+      "hamming_loss": 0.03369,
+      "subset_accuracy": 0.2022,
+      "avg_predicted_labels_per_sample": 2.666
+    },
+    "logistic_regression_ovr_val_tuned_thresholds": {
+      "micro_precision": 0.5315,
+      "micro_recall": 0.6081,
+      "micro_f1": 0.5672,
+      "macro_precision": 0.3441,
+      "macro_recall": 0.3995,
+      "macro_f1": 0.3552,
+      "weighted_precision": 0.5503,
+      "weighted_recall": 0.6081,
+      "weighted_f1": 0.5732,
+      "hamming_loss": 0.026375,
+      "subset_accuracy": 0.2741,
+      "avg_predicted_labels_per_sample": 2.016
+    },
+    "linear_svc_ovr_val_tuned_thresholds": {
+      "micro_precision": 0.5289,
+      "micro_recall": 0.6038,
+      "micro_f1": 0.5639,
+      "macro_precision": 0.3598,
+      "macro_recall": 0.3495,
+      "macro_f1": 0.3342,
+      "weighted_precision": 0.5359,
+      "weighted_recall": 0.6038,
+      "weighted_f1": 0.5606,
+      "hamming_loss": 0.026549,
+      "subset_accuracy": 0.2774,
+      "avg_predicted_labels_per_sample": 2.012
+    },
+    "svd250_random_forest": {
+      "micro_precision": 0.6416,
+      "micro_recall": 0.0806,
+      "micro_f1": 0.1432,
+      "macro_precision": 0.2883,
+      "macro_recall": 0.0418,
+      "macro_f1": 0.0677,
+      "weighted_precision": 0.5721,
+      "weighted_recall": 0.0806,
+      "weighted_f1": 0.1324,
+      "hamming_loss": 0.027413,
+      "subset_accuracy": 0.0305,
+      "avg_predicted_labels_per_sample": 0.221
+    }
+  },
+  "per_label_test_metrics": [
+    {
+      "label": "SKIN CONDITIONING",
+      "train_support": 7467,
+      "val_support": 1600,
+      "test_support": 1600,
+      "val_tuned_threshold": 0.45,
+      "test_precision": 0.6861,
+      "test_recall": 0.8019,
+      "test_f1": 0.7395
+    },
+    {
+      "label": "SURFACTANT",
+      "train_support": 1951,
+      "val_support": 418,
+      "test_support": 418,
+      "val_tuned_threshold": 0.75,
+      "test_precision": 0.6792,
+      "test_recall": 0.7344,
+      "test_f1": 0.7057
+    },
+    {
+      "label": "PERFUMING",
+      "train_support": 1930,
+      "val_support": 414,
+      "test_support": 414,
+      "val_tuned_threshold": 0.525,
+      "test_precision": 0.7696,
+      "test_recall": 0.7343,
+      "test_f1": 0.7515
+    },
+    {
+      "label": "HAIR CONDITIONING",
+      "train_support": 1910,
+      "val_support": 409,
+      "test_support": 409,
+      "val_tuned_threshold": 0.6,
+      "test_precision": 0.551,
+      "test_recall": 0.555,
+      "test_f1": 0.553
+    },
+    {
+      "label": "EMOLLIENT",
+      "train_support": 1798,
+      "val_support": 385,
+      "test_support": 385,
+      "val_tuned_threshold": 0.65,
+      "test_precision": 0.4947,
+      "test_recall": 0.4831,
+      "test_f1": 0.4888
+    },
+    {
+      "label": "EMULSIFYING",
+      "train_support": 1761,
+      "val_support": 378,
+      "test_support": 377,
+      "val_tuned_threshold": 0.725,
+      "test_precision": 0.7133,
+      "test_recall": 0.8249,
+      "test_f1": 0.7651
+    },
+    {
+      "label": "ANTIOXIDANT",
+      "train_support": 1172,
+      "val_support": 251,
+      "test_support": 251,
+      "val_tuned_threshold": 0.775,
+      "test_precision": 0.4256,
+      "test_recall": 0.3307,
+      "test_f1": 0.3722
+    },
+    {
+      "label": "SKIN PROTECTING",
+      "train_support": 1061,
+      "val_support": 227,
+      "test_support": 227,
+      "val_tuned_threshold": 0.75,
+      "test_precision": 0.3186,
+      "test_recall": 0.3172,
+      "test_f1": 0.3179
+    },
+    {
+      "label": "HUMECTANT",
+      "train_support": 929,
+      "val_support": 199,
+      "test_support": 199,
+      "val_tuned_threshold": 0.725,
+      "test_precision": 0.2873,
+      "test_recall": 0.2613,
+      "test_f1": 0.2737
+    },
+    {
+      "label": "CLEANSING",
+      "train_support": 908,
+      "val_support": 195,
+      "test_support": 195,
+      "val_tuned_threshold": 0.8,
+      "test_precision": 0.5688,
+      "test_recall": 0.7846,
+      "test_f1": 0.6595
+    },
+    {
+      "label": "VISCOSITY CONTROLLING",
+      "train_support": 891,
+      "val_support": 191,
+      "test_support": 191,
+      "val_tuned_threshold": 0.675,
+      "test_precision": 0.4752,
+      "test_recall": 0.5026,
+      "test_f1": 0.4885
+    },
+    {
+      "label": "MASKING",
+      "train_support": 809,
+      "val_support": 173,
+      "test_support": 173,
+      "val_tuned_threshold": 0.5,
+      "test_precision": 0.2882,
+      "test_recall": 0.4798,
+      "test_f1": 0.3601
+    },
+    {
+      "label": "ANTISTATIC",
+      "train_support": 742,
+      "val_support": 159,
+      "test_support": 159,
+      "val_tuned_threshold": 0.8,
+      "test_precision": 0.6839,
+      "test_recall": 0.7484,
+      "test_f1": 0.7147
+    },
+    {
+      "label": "FILM FORMING",
+      "train_support": 722,
+      "val_support": 155,
+      "test_support": 155,
+      "val_tuned_threshold": 0.85,
+      "test_precision": 0.6199,
+      "test_recall": 0.6839,
+      "test_f1": 0.6503
+    },
+    {
+      "label": "ANTIMICROBIAL",
+      "train_support": 449,
+      "val_support": 96,
+      "test_support": 96,
+      "val_tuned_threshold": 0.7,
+      "test_precision": 0.2673,
+      "test_recall": 0.2812,
+      "test_f1": 0.2741
+    },
+    {
+      "label": "SOLVENT",
+      "train_support": 380,
+      "val_support": 81,
+      "test_support": 82,
+      "val_tuned_threshold": 0.75,
+      "test_precision": 0.367,
+      "test_recall": 0.4878,
+      "test_f1": 0.4188
+    },
+    {
+      "label": "EMULSION STABILISING",
+      "train_support": 367,
+      "val_support": 78,
+      "test_support": 79,
+      "val_tuned_threshold": 0.825,
+      "test_precision": 0.4286,
+      "test_recall": 0.4177,
+      "test_f1": 0.4231
+    },
+    {
+      "label": "ASTRINGENT",
+      "train_support": 332,
+      "val_support": 71,
+      "test_support": 71,
+      "val_tuned_threshold": 0.85,
+      "test_precision": 0.2885,
+      "test_recall": 0.2113,
+      "test_f1": 0.2439
+    },
+    {
+      "label": "BINDING",
+      "train_support": 291,
+      "val_support": 62,
+      "test_support": 62,
+      "val_tuned_threshold": 0.55,
+      "test_precision": 0.1985,
+      "test_recall": 0.4355,
+      "test_f1": 0.2727
+    },
+    {
+      "label": "FOAM BOOSTING",
+      "train_support": 272,
+      "val_support": 58,
+      "test_support": 59,
+      "val_tuned_threshold": 0.85,
+      "test_precision": 0.6557,
+      "test_recall": 0.678,
+      "test_f1": 0.6667
+    },
+    {
+      "label": "ABRASIVE",
+      "train_support": 236,
+      "val_support": 50,
+      "test_support": 51,
+      "val_tuned_threshold": 0.65,
+      "test_precision": 0.3824,
+      "test_recall": 0.5098,
+      "test_f1": 0.437
+    },
+    {
+      "label": "TONIC",
+      "train_support": 222,
+      "val_support": 48,
+      "test_support": 48,
+      "val_tuned_threshold": 0.375,
+      "test_precision": 0.0968,
+      "test_recall": 0.25,
+      "test_f1": 0.1395
+    },
+    {
+      "label": "HAIR DYEING",
+      "train_support": 152,
+      "val_support": 33,
+      "test_support": 33,
+      "val_tuned_threshold": 0.65,
+      "test_precision": 0.875,
+      "test_recall": 0.8485,
+      "test_f1": 0.8615
+    },
+    {
+      "label": "COSMETIC COLORANT",
+      "train_support": 147,
+      "val_support": 31,
+      "test_support": 32,
+      "val_tuned_threshold": 0.85,
+      "test_precision": 0.7619,
+      "test_recall": 0.5,
+      "test_f1": 0.6038
+    },
+    {
+      "label": "HAIR FIXING",
+      "train_support": 142,
+      "val_support": 30,
+      "test_support": 31,
+      "val_tuned_threshold": 0.5,
+      "test_precision": 0.2105,
+      "test_recall": 0.6452,
+      "test_f1": 0.3175
+    },
+    {
+      "label": "BLEACHING",
+      "train_support": 142,
+      "val_support": 30,
+      "test_support": 30,
+      "val_tuned_threshold": 0.7,
+      "test_precision": 0.4737,
+      "test_recall": 0.3,
+      "test_f1": 0.3673
+    },
+    {
+      "label": "FOAMING",
+      "train_support": 139,
+      "val_support": 30,
+      "test_support": 30,
+      "val_tuned_threshold": 0.85,
+      "test_precision": 0.4222,
+      "test_recall": 0.6333,
+      "test_f1": 0.5067
+    },
+    {
+      "label": "OPACIFYING",
+      "train_support": 140,
+      "val_support": 30,
+      "test_support": 30,
+      "val_tuned_threshold": 0.7,
+      "test_precision": 0.3265,
+      "test_recall": 0.5333,
+      "test_f1": 0.4051
+    },
+    {
+      "label": "BUFFERING",
+      "train_support": 130,
+      "val_support": 28,
+      "test_support": 28,
+      "val_tuned_threshold": 0.825,
+      "test_precision": 0.4815,
+      "test_recall": 0.4643,
+      "test_f1": 0.4727
+    },
+    {
+      "label": "BULKING",
+      "train_support": 125,
+      "val_support": 27,
+      "test_support": 27,
+      "val_tuned_threshold": 0.35,
+      "test_precision": 0.1463,
+      "test_recall": 0.4444,
+      "test_f1": 0.2202
+    },
+    {
+      "label": "PRESERVATIVE",
+      "train_support": 124,
+      "val_support": 27,
+      "test_support": 27,
+      "val_tuned_threshold": 0.85,
+      "test_precision": 0.1111,
+      "test_recall": 0.0741,
+      "test_f1": 0.0889
+    },
+    {
+      "label": "HYDROTROPE",
+      "train_support": 122,
+      "val_support": 26,
+      "test_support": 26,
+      "val_tuned_threshold": 0.8,
+      "test_precision": 0.7083,
+      "test_recall": 0.6538,
+      "test_f1": 0.68
+    },
+    {
+      "label": "ABSORBENT",
+      "train_support": 110,
+      "val_support": 23,
+      "test_support": 24,
+      "val_tuned_threshold": 0.725,
+      "test_precision": 0.2174,
+      "test_recall": 0.2083,
+      "test_f1": 0.2128
+    },
+    {
+      "label": "DEODORANT",
+      "train_support": 111,
+      "val_support": 24,
+      "test_support": 24,
+      "val_tuned_threshold": 0.8,
+      "test_precision": 0.45,
+      "test_recall": 0.375,
+      "test_f1": 0.4091
+    },
+    {
+      "label": "UV ABSORBER",
+      "train_support": 111,
+      "val_support": 24,
+      "test_support": 24,
+      "val_tuned_threshold": 0.75,
+      "test_precision": 0.44,
+      "test_recall": 0.4583,
+      "test_f1": 0.449
+    },
+    {
+      "label": "CHELATING",
+      "train_support": 109,
+      "val_support": 23,
+      "test_support": 23,
+      "val_tuned_threshold": 0.825,
+      "test_precision": 0.5652,
+      "test_recall": 0.5652,
+      "test_f1": 0.5652
+    },
+    {
+      "label": "ORAL CARE",
+      "train_support": 103,
+      "val_support": 22,
+      "test_support": 22,
+      "val_tuned_threshold": 0.825,
+      "test_precision": 0.2609,
+      "test_recall": 0.2727,
+      "test_f1": 0.2667
+    },
+    {
+      "label": "PLASTICISER",
+      "train_support": 100,
+      "val_support": 21,
+      "test_support": 21,
+      "val_tuned_threshold": 0.85,
+      "test_precision": 0.4615,
+      "test_recall": 0.2857,
+      "test_f1": 0.3529
+    },
+    {
+      "label": "SOOTHING",
+      "train_support": 94,
+      "val_support": 20,
+      "test_support": 20,
+      "val_tuned_threshold": 0.65,
+      "test_precision": 0.0909,
+      "test_recall": 0.15,
+      "test_f1": 0.1132
+    },
+    {
+      "label": "ANTISEBORRHOEIC",
+      "train_support": 90,
+      "val_support": 19,
+      "test_support": 19,
+      "val_tuned_threshold": 0.675,
+      "test_precision": 0.1818,
+      "test_recall": 0.2105,
+      "test_f1": 0.1951
+    },
+    {
+      "label": "ANTICAKING",
+      "train_support": 86,
+      "val_support": 18,
+      "test_support": 18,
+      "val_tuned_threshold": 0.85,
+      "test_precision": 0.4444,
+      "test_recall": 0.4444,
+      "test_f1": 0.4444
+    },
+    {
+      "label": "FLAVOURING",
+      "train_support": 82,
+      "val_support": 18,
+      "test_support": 18,
+      "val_tuned_threshold": 0.6,
+      "test_precision": 0.1818,
+      "test_recall": 0.4444,
+      "test_f1": 0.2581
+    },
+    {
+      "label": "STABILISING",
+      "train_support": 82,
+      "val_support": 17,
+      "test_support": 18,
+      "val_tuned_threshold": 0.45,
+      "test_precision": 0.2069,
+      "test_recall": 0.3333,
+      "test_f1": 0.2553
+    },
+    {
+      "label": "NAIL CONDITIONING",
+      "train_support": 72,
+      "val_support": 15,
+      "test_support": 15,
+      "val_tuned_threshold": 0.6,
+      "test_precision": 0.28,
+      "test_recall": 0.4667,
+      "test_f1": 0.35
+    },
+    {
+      "label": "ANTIDANDRUFF",
+      "train_support": 63,
+      "val_support": 14,
+      "test_support": 13,
+      "val_tuned_threshold": 0.4,
+      "test_precision": 0.0,
+      "test_recall": 0.0,
+      "test_f1": 0.0
+    },
+    {
+      "label": "MOISTURISING",
+      "train_support": 49,
+      "val_support": 11,
+      "test_support": 10,
+      "val_tuned_threshold": 0.825,
+      "test_precision": 0.0,
+      "test_recall": 0.0,
+      "test_f1": 0.0
+    },
+    {
+      "label": "HAIR WAVING OR STRAIGHTENING",
+      "train_support": 42,
+      "val_support": 9,
+      "test_support": 9,
+      "val_tuned_threshold": 0.825,
+      "test_precision": 0.6,
+      "test_recall": 0.3333,
+      "test_f1": 0.4286
+    },
+    {
+      "label": "REDUCING",
+      "train_support": 44,
+      "val_support": 10,
+      "test_support": 9,
+      "val_tuned_threshold": 0.825,
+      "test_precision": 0.125,
+      "test_recall": 0.2222,
+      "test_f1": 0.16
+    },
+    {
+      "label": "ANTIPLAQUE",
+      "train_support": 38,
+      "val_support": 8,
+      "test_support": 8,
+      "val_tuned_threshold": 0.85,
+      "test_precision": 0.5,
+      "test_recall": 0.625,
+      "test_f1": 0.5556
+    },
+    {
+      "label": "ANTIFOAMING",
+      "train_support": 31,
+      "val_support": 7,
+      "test_support": 7,
+      "val_tuned_threshold": 0.85,
+      "test_precision": 0.1429,
+      "test_recall": 0.4286,
+      "test_f1": 0.2143
+    },
+    {
+      "label": "REFRESHING",
+      "train_support": 31,
+      "val_support": 7,
+      "test_support": 7,
+      "val_tuned_threshold": 0.75,
+      "test_precision": 0.0,
+      "test_recall": 0.0,
+      "test_f1": 0.0
+    },
+    {
+      "label": "UV FILTER",
+      "train_support": 34,
+      "val_support": 8,
+      "test_support": 7,
+      "val_tuned_threshold": 0.75,
+      "test_precision": 0.0,
+      "test_recall": 0.0,
+      "test_f1": 0.0
+    },
+    {
+      "label": "SMOOTHING",
+      "train_support": 29,
+      "val_support": 6,
+      "test_support": 6,
+      "val_tuned_threshold": 0.825,
+      "test_precision": 0.0,
+      "test_recall": 0.0,
+      "test_f1": 0.0
+    },
+    {
+      "label": "ANTIPERSPIRANT",
+      "train_support": 22,
+      "val_support": 5,
+      "test_support": 5,
+      "val_tuned_threshold": 0.85,
+      "test_precision": 0.6667,
+      "test_recall": 0.4,
+      "test_f1": 0.5
+    },
+    {
+      "label": "DENATURANT",
+      "train_support": 24,
+      "val_support": 5,
+      "test_support": 5,
+      "val_tuned_threshold": 0.825,
+      "test_precision": 0.0,
+      "test_recall": 0.0,
+      "test_f1": 0.0
+    },
+    {
+      "label": "DEPILATORY",
+      "train_support": 29,
+      "val_support": 10,
+      "test_support": 5,
+      "val_tuned_threshold": 0.6,
+      "test_precision": 0.3,
+      "test_recall": 0.6,
+      "test_f1": 0.4
+    },
+    {
+      "label": "ANTICORROSIVE",
+      "train_support": 16,
+      "val_support": 3,
+      "test_support": 4,
+      "val_tuned_threshold": 0.5,
+      "test_precision": 0.0714,
+      "test_recall": 0.25,
+      "test_f1": 0.1111
+    },
+    {
+      "label": "GEL FORMING",
+      "train_support": 17,
+      "val_support": 4,
+      "test_support": 4,
+      "val_tuned_threshold": 0.75,
+      "test_precision": 0.1667,
+      "test_recall": 0.25,
+      "test_f1": 0.2
+    },
+    {
+      "label": "OXIDISING",
+      "train_support": 21,
+      "val_support": 5,
+      "test_support": 4,
+      "val_tuned_threshold": 0.3,
+      "test_precision": 0.1333,
+      "test_recall": 0.5,
+      "test_f1": 0.2105
+    },
+    {
+      "label": "KERATOLYTIC",
+      "train_support": 15,
+      "val_support": 3,
+      "test_support": 3,
+      "val_tuned_threshold": 0.5,
+      "test_precision": 0.0833,
+      "test_recall": 0.3333,
+      "test_f1": 0.1333
+    },
+    {
+      "label": "PROPELLANT",
+      "train_support": 14,
+      "val_support": 3,
+      "test_support": 3,
+      "val_tuned_threshold": 0.575,
+      "test_precision": 0.0,
+      "test_recall": 0.0,
+      "test_f1": 0.0
+    },
+    {
+      "label": "REFATTING",
+      "train_support": 16,
+      "val_support": 3,
+      "test_support": 3,
+      "val_tuned_threshold": 0.5,
+      "test_precision": 0.0,
+      "test_recall": 0.0,
+      "test_f1": 0.0
+    }
+  ],
+  "error_analysis": {
+    "weakest_10_labels_on_test": [
+      {
+        "label": "PROPELLANT",
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "test_support": 3
+      },
+      {
+        "label": "REFATTING",
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "test_support": 3
+      },
+      {
+        "label": "DENATURANT",
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "test_support": 5
+      },
+      {
+        "label": "SMOOTHING",
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "test_support": 6
+      },
+      {
+        "label": "REFRESHING",
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "test_support": 7
+      },
+      {
+        "label": "UV FILTER",
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "test_support": 7
+      },
+      {
+        "label": "MOISTURISING",
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "test_support": 10
+      },
+      {
+        "label": "ANTIDANDRUFF",
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "test_support": 13
+      },
+      {
+        "label": "PRESERVATIVE",
+        "f1": 0.0889,
+        "precision": 0.1111,
+        "recall": 0.0741,
+        "test_support": 27
+      },
+      {
+        "label": "ANTICORROSIVE",
+        "f1": 0.1111,
+        "precision": 0.0714,
+        "recall": 0.25,
+        "test_support": 4
+      }
+    ],
+    "top_15_confusion_pairs": [
+      {
+        "missed_true_label": "ANTIOXIDANT",
+        "falsely_predicted_label": "SKIN CONDITIONING",
+        "cooccurrence_count": 79
+      },
+      {
+        "missed_true_label": "SKIN PROTECTING",
+        "falsely_predicted_label": "SKIN CONDITIONING",
+        "cooccurrence_count": 78
+      },
+      {
+        "missed_true_label": "HUMECTANT",
+        "falsely_predicted_label": "SKIN CONDITIONING",
+        "cooccurrence_count": 49
+      },
+      {
+        "missed_true_label": "EMOLLIENT",
+        "falsely_predicted_label": "SKIN CONDITIONING",
+        "cooccurrence_count": 42
+      },
+      {
+        "missed_true_label": "MASKING",
+        "falsely_predicted_label": "SKIN CONDITIONING",
+        "cooccurrence_count": 39
+      },
+      {
+        "missed_true_label": "PERFUMING",
+        "falsely_predicted_label": "SKIN CONDITIONING",
+        "cooccurrence_count": 37
+      },
+      {
+        "missed_true_label": "SKIN CONDITIONING",
+        "falsely_predicted_label": "MASKING",
+        "cooccurrence_count": 36
+      },
+      {
+        "missed_true_label": "HAIR CONDITIONING",
+        "falsely_predicted_label": "SKIN CONDITIONING",
+        "cooccurrence_count": 32
+      },
+      {
+        "missed_true_label": "HAIR CONDITIONING",
+        "falsely_predicted_label": "SOLVENT",
+        "cooccurrence_count": 32
+      },
+      {
+        "missed_true_label": "ANTIMICROBIAL",
+        "falsely_predicted_label": "SKIN CONDITIONING",
+        "cooccurrence_count": 28
+      },
+      {
+        "missed_true_label": "ASTRINGENT",
+        "falsely_predicted_label": "SKIN CONDITIONING",
+        "cooccurrence_count": 27
+      },
+      {
+        "missed_true_label": "SKIN CONDITIONING",
+        "falsely_predicted_label": "SURFACTANT",
+        "cooccurrence_count": 27
+      },
+      {
+        "missed_true_label": "SKIN CONDITIONING",
+        "falsely_predicted_label": "SOLVENT",
+        "cooccurrence_count": 25
+      },
+      {
+        "missed_true_label": "SKIN CONDITIONING",
+        "falsely_predicted_label": "PERFUMING",
+        "cooccurrence_count": 24
+      },
+      {
+        "missed_true_label": "SKIN CONDITIONING",
+        "falsely_predicted_label": "SKIN PROTECTING",
+        "cooccurrence_count": 22
+      }
+    ],
+    "sample_test_misclassifications": [
+      {
+        "normalized_name": "1-cyclohexylethanol",
+        "true_functions": [
+          "PERFUMING"
+        ],
+        "predicted_functions": [
+          "MASKING",
+          "PERFUMING"
+        ],
+        "top_scored_candidates": [
+          [
+            "PERFUMING",
+            0.859
+          ],
+          [
+            "MASKING",
+            0.518
+          ],
+          [
+            "SKIN CONDITIONING",
+            0.08
+          ]
+        ]
+      },
+      {
+        "normalized_name": "2-bromo-2-nitropropane-1,3-diol",
+        "true_functions": [
+          "PRESERVATIVE"
+        ],
+        "predicted_functions": [
+          "PERFUMING"
+        ],
+        "top_scored_candidates": [
+          [
+            "PERFUMING",
+            0.612
+          ],
+          [
+            "HAIR DYEING",
+            0.177
+          ],
+          [
+            "MASKING",
+            0.125
+          ]
+        ]
+      },
+      {
+        "normalized_name": "5-bromo-5-nitro-1,3-dioxane",
+        "true_functions": [
+          "PRESERVATIVE"
+        ],
+        "predicted_functions": [],
+        "top_scored_candidates": [
+          [
+            "HAIR DYEING",
+            0.619
+          ],
+          [
+            "PERFUMING",
+            0.426
+          ],
+          [
+            "ANTIMICROBIAL",
+            0.098
+          ]
+        ]
+      },
+      {
+        "normalized_name": "abies alba cone extract",
+        "true_functions": [
+          "PERFUMING"
+        ],
+        "predicted_functions": [
+          "MASKING",
+          "PERFUMING",
+          "SKIN CONDITIONING"
+        ],
+        "top_scored_candidates": [
+          [
+            "PERFUMING",
+            0.844
+          ],
+          [
+            "MASKING",
+            0.73
+          ],
+          [
+            "ANTIMICROBIAL",
+            0.699
+          ]
+        ]
+      },
+      {
+        "normalized_name": "abies alba cone oil",
+        "true_functions": [
+          "PERFUMING"
+        ],
+        "predicted_functions": [
+          "ANTIMICROBIAL",
+          "MASKING",
+          "PERFUMING",
+          "SKIN CONDITIONING"
+        ],
+        "top_scored_candidates": [
+          [
+            "MASKING",
+            0.957
+          ],
+          [
+            "PERFUMING",
+            0.917
+          ],
+          [
+            "ANTIMICROBIAL",
+            0.725
+          ]
+        ]
+      },
+      {
+        "normalized_name": "abies alba leaf cera",
+        "true_functions": [
+          "PERFUMING",
+          "SKIN CONDITIONING",
+          "SKIN PROTECTING"
+        ],
+        "predicted_functions": [
+          "ANTIMICROBIAL",
+          "MASKING",
+          "SKIN CONDITIONING"
+        ],
+        "top_scored_candidates": [
+          [
+            "ANTIMICROBIAL",
+            0.731
+          ],
+          [
+            "SKIN CONDITIONING",
+            0.644
+          ],
+          [
+            "SKIN PROTECTING",
+            0.596
+          ]
+        ]
+      },
+      {
+        "normalized_name": "abies alba leaf oil",
+        "true_functions": [
+          "MASKING",
+          "PERFUMING",
+          "TONIC"
+        ],
+        "predicted_functions": [
+          "ANTIMICROBIAL",
+          "MASKING",
+          "PERFUMING"
+        ],
+        "top_scored_candidates": [
+          [
+            "MASKING",
+            0.972
+          ],
+          [
+            "ANTIMICROBIAL",
+            0.947
+          ],
+          [
+            "ANTIOXIDANT",
+            0.667
+          ]
+        ]
+      },
+      {
+        "normalized_name": "abies alba leaf wax",
+        "true_functions": [
+          "SKIN CONDITIONING",
+          "SKIN PROTECTING"
+        ],
+        "predicted_functions": [
+          "ANTIMICROBIAL",
+          "MASKING",
+          "SKIN CONDITIONING"
+        ],
+        "top_scored_candidates": [
+          [
+            "ANTIMICROBIAL",
+            0.766
+          ],
+          [
+            "MASKING",
+            0.751
+          ],
+          [
+            "SKIN CONDITIONING",
+            0.75
+          ]
+        ]
+      },
+      {
+        "normalized_name": "abies alba needle extract",
+        "true_functions": [
+          "PERFUMING"
+        ],
+        "predicted_functions": [
+          "ANTIMICROBIAL",
+          "PERFUMING",
+          "SKIN CONDITIONING"
+        ],
+        "top_scored_candidates": [
+          [
+            "ANTIMICROBIAL",
+            0.724
+          ],
+          [
+            "PERFUMING",
+            0.685
+          ],
+          [
+            "ANTIOXIDANT",
+            0.585
+          ]
+        ]
+      },
+      {
+        "normalized_name": "abies alba needle oil",
+        "true_functions": [
+          "PERFUMING"
+        ],
+        "predicted_functions": [
+          "MASKING",
+          "PERFUMING"
+        ],
+        "top_scored_candidates": [
+          [
+            "PERFUMING",
+            0.904
+          ],
+          [
+            "ANTIMICROBIAL",
+            0.676
+          ],
+          [
+            "MASKING",
+            0.544
+          ]
+        ]
+      },
+      {
+        "normalized_name": "abies balsamea resin",
+        "true_functions": [
+          "FILM FORMING",
+          "MASKING"
+        ],
+        "predicted_functions": [
+          "MASKING",
+          "PERFUMING"
+        ],
+        "top_scored_candidates": [
+          [
+            "MASKING",
+            0.964
+          ],
+          [
+            "PERFUMING",
+            0.526
+          ],
+          [
+            "HAIR CONDITIONING",
+            0.36
+          ]
+        ]
+      },
+      {
+        "normalized_name": "abies pectinata leaf extract",
+        "true_functions": [
+          "DEODORANT",
+          "TONIC"
+        ],
+        "predicted_functions": [
+          "SKIN CONDITIONING"
+        ],
+        "top_scored_candidates": [
+          [
+            "SKIN CONDITIONING",
+            0.829
+          ],
+          [
+            "ANTIOXIDANT",
+            0.437
+          ],
+          [
+            "ANTIMICROBIAL",
+            0.337
+          ]
+        ]
+      }
+    ],
+    "total_test_samples_with_exact_match": 988,
+    "total_test_samples_with_partial_or_full_mismatch": 2617
+  }
+}

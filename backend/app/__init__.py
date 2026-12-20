@@ -1,0 +1,1 @@
+"""COSMOSENSE FastAPI backend package."""

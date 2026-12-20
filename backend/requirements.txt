@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+pymongo
+dnspython
+pydantic-settings
+python-dotenv
+pytest
+httpx
+scikit-learn
+numpy
+scipy
+joblib
+rapidocr==3.10.1
+onnxruntime==1.32.0
+pillow==13.0.0
+python-multipart==0.0.37

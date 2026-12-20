@@ -1,0 +1,5334 @@
+{
+  "ABRASIVE": {
+    "top_positive_features": [
+      {
+        "feature": "char_tfidf__ite ",
+        "weight": 5.6259
+      },
+      {
+        "feature": "word_tfidf__regia leaf",
+        "weight": 5.5866
+      },
+      {
+        "feature": "char_tfidf__ite",
+        "weight": 5.1191
+      },
+      {
+        "feature": "word_tfidf__persica fruit",
+        "weight": 5.0431
+      },
+      {
+        "feature": "word_tfidf__seed",
+        "weight": 4.72
+      },
+      {
+        "feature": "word_tfidf__hexaisostearate",
+        "weight": 4.6773
+      },
+      {
+        "feature": "word_tfidf__isopropoxide",
+        "weight": 4.3096
+      },
+      {
+        "feature": "word_tfidf__lactyl",
+        "weight": 4.1545
+      },
+      {
+        "feature": "word_tfidf__polysilsesquioxane",
+        "weight": 4.1293
+      },
+      {
+        "feature": "word_tfidf__titanium",
+        "weight": 3.9176
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__oil",
+        "weight": -3.8313
+      },
+      {
+        "feature": "word_tfidf__seed extract",
+        "weight": -3.5051
+      },
+      {
+        "feature": "word_tfidf__silicate",
+        "weight": -3.3084
+      },
+      {
+        "feature": "word_tfidf__hydrolyzed",
+        "weight": -2.6176
+      },
+      {
+        "feature": "word_tfidf__peg",
+        "weight": -2.6176
+      },
+      {
+        "feature": "char_tfidf__yl ",
+        "weight": -2.5802
+      },
+      {
+        "feature": "word_tfidf__water",
+        "weight": -2.5655
+      },
+      {
+        "feature": "word_tfidf__seed oil",
+        "weight": -2.5399
+      },
+      {
+        "feature": "char_tfidf__il ",
+        "weight": -2.4892
+      },
+      {
+        "feature": "char_tfidf__oil",
+        "weight": -2.328
+      }
+    ]
+  },
+  "ABSORBENT": {
+    "top_positive_features": [
+      {
+        "feature": "char_tfidf__ite ",
+        "weight": 5.594
+      },
+      {
+        "feature": "word_tfidf__oligopeptide 114",
+        "weight": 5.3301
+      },
+      {
+        "feature": "word_tfidf__cysteinate",
+        "weight": 5.2039
+      },
+      {
+        "feature": "word_tfidf__cellulose",
+        "weight": 5.1811
+      },
+      {
+        "feature": "word_tfidf__magnesium oxide",
+        "weight": 5.1325
+      },
+      {
+        "feature": "word_tfidf__peel powder",
+        "weight": 5.1139
+      },
+      {
+        "feature": "char_tfidf__ite",
+        "weight": 5.0271
+      },
+      {
+        "feature": "word_tfidf__potassium aluminum",
+        "weight": 5.0171
+      },
+      {
+        "feature": "word_tfidf__114",
+        "weight": 4.8229
+      },
+      {
+        "feature": "char_tfidf__lite",
+        "weight": 4.7715
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__extract",
+        "weight": -3.0665
+      },
+      {
+        "feature": "word_tfidf__oil",
+        "weight": -3.0017
+      },
+      {
+        "feature": "word_tfidf__polyacrylate crosspolymer",
+        "weight": -2.8593
+      },
+      {
+        "feature": "word_tfidf__flower",
+        "weight": -2.0253
+      },
+      {
+        "feature": "word_tfidf__laurate",
+        "weight": -1.9855
+      },
+      {
+        "feature": "word_tfidf__peg",
+        "weight": -1.8624
+      },
+      {
+        "feature": "char_tfidf__ate ",
+        "weight": -1.7653
+      },
+      {
+        "feature": "char_tfidf__ate",
+        "weight": -1.6971
+      },
+      {
+        "feature": "word_tfidf__methacrylate glycol",
+        "weight": -1.6412
+      },
+      {
+        "feature": "char_tfidf__ la",
+        "weight": -1.5968
+      }
+    ]
+  },
+  "ANTICAKING": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__hdi",
+        "weight": 6.429
+      },
+      {
+        "feature": "word_tfidf__methyl methacrylate",
+        "weight": 6.024
+      },
+      {
+        "feature": "word_tfidf__silica",
+        "weight": 5.9347
+      },
+      {
+        "feature": "word_tfidf__dimethicone",
+        "weight": 5.448
+      },
+      {
+        "feature": "word_tfidf__tocopheryl ether",
+        "weight": 5.1324
+      },
+      {
+        "feature": "word_tfidf__ethyl betaine",
+        "weight": 5.1086
+      },
+      {
+        "feature": "word_tfidf__acrylates dimethicone",
+        "weight": 4.7784
+      },
+      {
+        "feature": "word_tfidf__dextrin",
+        "weight": 4.7137
+      },
+      {
+        "feature": "word_tfidf__distarch",
+        "weight": 4.6359
+      },
+      {
+        "feature": "word_tfidf__nephrite",
+        "weight": 4.5704
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__methacrylate crosspolymer",
+        "weight": -2.5159
+      },
+      {
+        "feature": "word_tfidf__acetate",
+        "weight": -2.0471
+      },
+      {
+        "feature": "char_tfidf__yl ",
+        "weight": -2.038
+      },
+      {
+        "feature": "word_tfidf__calcium magnesium",
+        "weight": -2.02
+      },
+      {
+        "feature": "word_tfidf__extract",
+        "weight": -2.0174
+      },
+      {
+        "feature": "word_tfidf__peg",
+        "weight": -1.8996
+      },
+      {
+        "feature": "word_tfidf__tocopheryl phosphate",
+        "weight": -1.8258
+      },
+      {
+        "feature": "word_tfidf__pca",
+        "weight": -1.8251
+      },
+      {
+        "feature": "char_tfidf__ide",
+        "weight": -1.7615
+      },
+      {
+        "feature": "word_tfidf__citrate",
+        "weight": -1.7612
+      }
+    ]
+  },
+  "ANTICORROSIVE": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__oxalate",
+        "weight": 6.4446
+      },
+      {
+        "feature": "word_tfidf__methylpropanol",
+        "weight": 6.3844
+      },
+      {
+        "feature": "word_tfidf__dipotassium",
+        "weight": 5.4893
+      },
+      {
+        "feature": "word_tfidf__zinc",
+        "weight": 5.3503
+      },
+      {
+        "feature": "word_tfidf__diammonium",
+        "weight": 5.3254
+      },
+      {
+        "feature": "word_tfidf__benzoate",
+        "weight": 4.2837
+      },
+      {
+        "feature": "word_tfidf__dodecenylsuccinate",
+        "weight": 3.904
+      },
+      {
+        "feature": "char_tfidf__ nitr",
+        "weight": 3.772
+      },
+      {
+        "feature": "char_tfidf__ nit",
+        "weight": 3.6944
+      },
+      {
+        "feature": "word_tfidf__pyrophosphate",
+        "weight": 3.574
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "char_tfidf__yl ",
+        "weight": -2.2355
+      },
+      {
+        "feature": "word_tfidf__calcium",
+        "weight": -1.3693
+      },
+      {
+        "feature": "word_tfidf__aluminum",
+        "weight": -1.368
+      },
+      {
+        "feature": "word_tfidf__sulfosuccinate",
+        "weight": -1.2816
+      },
+      {
+        "feature": "word_tfidf__nitrate",
+        "weight": -1.202
+      },
+      {
+        "feature": "word_tfidf__ammonium",
+        "weight": -1.1631
+      },
+      {
+        "feature": "word_tfidf__lauryl",
+        "weight": -1.1556
+      },
+      {
+        "feature": "word_tfidf__dimethyl",
+        "weight": -1.0985
+      },
+      {
+        "feature": "word_tfidf__potassium",
+        "weight": -1.0844
+      },
+      {
+        "feature": "word_tfidf__cetyl",
+        "weight": -1.0821
+      }
+    ]
+  },
+  "ANTIDANDRUFF": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__methylseleno",
+        "weight": 5.8464
+      },
+      {
+        "feature": "word_tfidf__adiantum",
+        "weight": 5.2953
+      },
+      {
+        "feature": "word_tfidf__iodide",
+        "weight": 5.2293
+      },
+      {
+        "feature": "word_tfidf__peg undecylenate",
+        "weight": 5.122
+      },
+      {
+        "feature": "word_tfidf__sulfur",
+        "weight": 5.1033
+      },
+      {
+        "feature": "word_tfidf__mea",
+        "weight": 4.7469
+      },
+      {
+        "feature": "word_tfidf__ananassa seed",
+        "weight": 4.7283
+      },
+      {
+        "feature": "word_tfidf__olamine",
+        "weight": 4.6987
+      },
+      {
+        "feature": "word_tfidf__leuconostoc",
+        "weight": 4.4961
+      },
+      {
+        "feature": "word_tfidf__palmitate",
+        "weight": 4.4905
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__root extract",
+        "weight": -3.0165
+      },
+      {
+        "feature": "word_tfidf__flower",
+        "weight": -2.1481
+      },
+      {
+        "feature": "word_tfidf__helix leaf",
+        "weight": -2.1083
+      },
+      {
+        "feature": "word_tfidf__millefolium flower",
+        "weight": -1.873
+      },
+      {
+        "feature": "word_tfidf__ferment extract",
+        "weight": -1.8441
+      },
+      {
+        "feature": "word_tfidf__root",
+        "weight": -1.5605
+      },
+      {
+        "feature": "word_tfidf__ananassa fruit",
+        "weight": -1.463
+      },
+      {
+        "feature": "char_tfidf__eth",
+        "weight": -1.4372
+      },
+      {
+        "feature": "word_tfidf__citronellyl",
+        "weight": -1.3686
+      },
+      {
+        "feature": "word_tfidf__dioica leaf",
+        "weight": -1.3349
+      }
+    ]
+  },
+  "ANTIFOAMING": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__distillates",
+        "weight": 5.7732
+      },
+      {
+        "feature": "word_tfidf__disiloxane",
+        "weight": 5.7677
+      },
+      {
+        "feature": "word_tfidf__butyl ether",
+        "weight": 5.6266
+      },
+      {
+        "feature": "word_tfidf__diisoamyl",
+        "weight": 5.5611
+      },
+      {
+        "feature": "word_tfidf__pinene",
+        "weight": 5.3022
+      },
+      {
+        "feature": "word_tfidf__silylate",
+        "weight": 5.2919
+      },
+      {
+        "feature": "word_tfidf__polysilicone",
+        "weight": 4.9539
+      },
+      {
+        "feature": "word_tfidf__alcohol",
+        "weight": 4.7695
+      },
+      {
+        "feature": "word_tfidf__16 dimethicone",
+        "weight": 4.0113
+      },
+      {
+        "feature": "word_tfidf__isopropyl",
+        "weight": 3.9357
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__denat sd",
+        "weight": -3.5268
+      },
+      {
+        "feature": "word_tfidf__sd",
+        "weight": -3.4486
+      },
+      {
+        "feature": "word_tfidf__sd alcohol",
+        "weight": -3.4486
+      },
+      {
+        "feature": "word_tfidf__bis",
+        "weight": -2.5206
+      },
+      {
+        "feature": "word_tfidf__methicone",
+        "weight": -2.3065
+      },
+      {
+        "feature": "word_tfidf__dimethicone peg",
+        "weight": -2.0202
+      },
+      {
+        "feature": "word_tfidf__hexyl dimethicone",
+        "weight": -1.5893
+      },
+      {
+        "feature": "word_tfidf__diphenylethyl",
+        "weight": -1.5595
+      },
+      {
+        "feature": "word_tfidf__methyl",
+        "weight": -1.5411
+      },
+      {
+        "feature": "char_tfidf__ sd",
+        "weight": -1.4555
+      }
+    ]
+  },
+  "ANTIMICROBIAL": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__extract ferment",
+        "weight": 7.53
+      },
+      {
+        "feature": "word_tfidf__calcium potassium",
+        "weight": 6.8504
+      },
+      {
+        "feature": "char_tfidf__ dm",
+        "weight": 5.1768
+      },
+      {
+        "feature": "word_tfidf__cassia bark",
+        "weight": 4.9509
+      },
+      {
+        "feature": "word_tfidf__biotinoyl",
+        "weight": 4.7937
+      },
+      {
+        "feature": "word_tfidf__dimethylol",
+        "weight": 4.7592
+      },
+      {
+        "feature": "word_tfidf__methylseleno",
+        "weight": 4.7113
+      },
+      {
+        "feature": "word_tfidf__callus extract",
+        "weight": 4.6204
+      },
+      {
+        "feature": "word_tfidf__sorbate",
+        "weight": 4.6129
+      },
+      {
+        "feature": "word_tfidf__lauroyl sh",
+        "weight": 4.5948
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__leaf cell",
+        "weight": -4.1662
+      },
+      {
+        "feature": "char_tfidf__yl ",
+        "weight": -3.7001
+      },
+      {
+        "feature": "word_tfidf__ethyl",
+        "weight": -2.9202
+      },
+      {
+        "feature": "char_tfidf__na ",
+        "weight": -2.8876
+      },
+      {
+        "feature": "word_tfidf__nigrum callus",
+        "weight": -2.6185
+      },
+      {
+        "feature": "word_tfidf__citronellyl",
+        "weight": -2.3719
+      },
+      {
+        "feature": "word_tfidf__peg",
+        "weight": -2.33
+      },
+      {
+        "feature": "word_tfidf__sd",
+        "weight": -2.3166
+      },
+      {
+        "feature": "word_tfidf__sd alcohol",
+        "weight": -2.3166
+      },
+      {
+        "feature": "word_tfidf__denat sd",
+        "weight": -2.2625
+      }
+    ]
+  },
+  "ANTIOXIDANT": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__extract ferment",
+        "weight": 4.615
+      },
+      {
+        "feature": "char_tfidf__ha ",
+        "weight": 4.3062
+      },
+      {
+        "feature": "word_tfidf__bht",
+        "weight": 4.3061
+      },
+      {
+        "feature": "word_tfidf__thiodipropionate",
+        "weight": 4.2325
+      },
+      {
+        "feature": "word_tfidf__dimethylaminobenzamidopropyl",
+        "weight": 3.982
+      },
+      {
+        "feature": "word_tfidf__82",
+        "weight": 3.9035
+      },
+      {
+        "feature": "word_tfidf__cassia bark",
+        "weight": 3.8993
+      },
+      {
+        "feature": "word_tfidf__kluyveromyces lactobacillus",
+        "weight": 3.7146
+      },
+      {
+        "feature": "word_tfidf__ascorbate",
+        "weight": 3.6056
+      },
+      {
+        "feature": "word_tfidf__hydrogenated camellia",
+        "weight": 3.6017
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__seed ferment",
+        "weight": -3.2812
+      },
+      {
+        "feature": "char_tfidf__eth",
+        "weight": -2.6882
+      },
+      {
+        "feature": "char_tfidf__ la",
+        "weight": -2.5555
+      },
+      {
+        "feature": "word_tfidf__vulgaris flower",
+        "weight": -2.4279
+      },
+      {
+        "feature": "word_tfidf__amino",
+        "weight": -2.2716
+      },
+      {
+        "feature": "word_tfidf__nicotinate",
+        "weight": -2.2281
+      },
+      {
+        "feature": "word_tfidf__ananassa fruit",
+        "weight": -2.2101
+      },
+      {
+        "feature": "word_tfidf__protein",
+        "weight": -2.1705
+      },
+      {
+        "feature": "word_tfidf__caffeine",
+        "weight": -2.1591
+      },
+      {
+        "feature": "word_tfidf__hydrogenated",
+        "weight": -2.0501
+      }
+    ]
+  },
+  "ANTIPERSPIRANT": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__aluminum",
+        "weight": 6.5581
+      },
+      {
+        "feature": "word_tfidf__ammonium",
+        "weight": 5.1977
+      },
+      {
+        "feature": "word_tfidf__cobalt",
+        "weight": 5.0834
+      },
+      {
+        "feature": "word_tfidf__acetylmethionate",
+        "weight": 4.1021
+      },
+      {
+        "feature": "word_tfidf__acid neopentyl",
+        "weight": 3.4292
+      },
+      {
+        "feature": "word_tfidf__sulfate",
+        "weight": 3.1752
+      },
+      {
+        "feature": "word_tfidf__citrate",
+        "weight": 3.0931
+      },
+      {
+        "feature": "word_tfidf__neopentyl glycol",
+        "weight": 2.5791
+      },
+      {
+        "feature": "word_tfidf__neopentyl",
+        "weight": 2.5791
+      },
+      {
+        "feature": "char_tfidf__ohyd",
+        "weight": 2.5098
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__tetrachlorohydrex",
+        "weight": -1.8368
+      },
+      {
+        "feature": "word_tfidf__zirconium tetrachlorohydrex",
+        "weight": -1.8368
+      },
+      {
+        "feature": "word_tfidf__methionate",
+        "weight": -1.2342
+      },
+      {
+        "feature": "word_tfidf__pca",
+        "weight": -0.9991
+      },
+      {
+        "feature": "word_tfidf__behenate",
+        "weight": -0.8658
+      },
+      {
+        "feature": "word_tfidf__copolymer",
+        "weight": -0.8651
+      },
+      {
+        "feature": "word_tfidf__glycinate",
+        "weight": -0.8604
+      },
+      {
+        "feature": "word_tfidf__sucrose",
+        "weight": -0.8219
+      },
+      {
+        "feature": "word_tfidf__aluminum acetate",
+        "weight": -0.7986
+      },
+      {
+        "feature": "word_tfidf__benzoate",
+        "weight": -0.7933
+      }
+    ]
+  },
+  "ANTIPLAQUE": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__calcium potassium",
+        "weight": 6.8594
+      },
+      {
+        "feature": "word_tfidf__fluoride",
+        "weight": 6.0912
+      },
+      {
+        "feature": "word_tfidf__argininamide",
+        "weight": 5.4919
+      },
+      {
+        "feature": "word_tfidf__oligopeptide",
+        "weight": 5.3562
+      },
+      {
+        "feature": "word_tfidf__glycerophosphate",
+        "weight": 5.3051
+      },
+      {
+        "feature": "word_tfidf__dequalinium",
+        "weight": 5.2679
+      },
+      {
+        "feature": "word_tfidf__bud water",
+        "weight": 5.2571
+      },
+      {
+        "feature": "char_tfidf__flu",
+        "weight": 4.9513
+      },
+      {
+        "feature": "word_tfidf__fluorosilicate",
+        "weight": 4.8313
+      },
+      {
+        "feature": "word_tfidf__hydrofluoride",
+        "weight": 4.7295
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__cardamomum seed",
+        "weight": -2.1317
+      },
+      {
+        "feature": "word_tfidf__extract",
+        "weight": -1.7803
+      },
+      {
+        "feature": "word_tfidf__seed",
+        "weight": -1.7218
+      },
+      {
+        "feature": "char_tfidf__eth",
+        "weight": -1.4237
+      },
+      {
+        "feature": "word_tfidf__peg",
+        "weight": -1.3161
+      },
+      {
+        "feature": "word_tfidf__magnesium potassium",
+        "weight": -1.3025
+      },
+      {
+        "feature": "char_tfidf__ne ",
+        "weight": -1.2745
+      },
+      {
+        "feature": "word_tfidf__bark extract",
+        "weight": -1.268
+      },
+      {
+        "feature": "word_tfidf__ferric",
+        "weight": -1.1838
+      },
+      {
+        "feature": "word_tfidf__disodium",
+        "weight": -1.1807
+      }
+    ]
+  },
+  "ANTISEBORRHOEIC": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__undecyl",
+        "weight": 6.0642
+      },
+      {
+        "feature": "word_tfidf__nonapeptide 11",
+        "weight": 5.9292
+      },
+      {
+        "feature": "word_tfidf__ononis",
+        "weight": 5.8933
+      },
+      {
+        "feature": "word_tfidf__hornet",
+        "weight": 5.3547
+      },
+      {
+        "feature": "word_tfidf__hydrolyzed chitosan",
+        "weight": 5.3513
+      },
+      {
+        "feature": "word_tfidf__lauroyl sh",
+        "weight": 5.114
+      },
+      {
+        "feature": "word_tfidf__cassia bark",
+        "weight": 5.0202
+      },
+      {
+        "feature": "word_tfidf__sulfur",
+        "weight": 4.8284
+      },
+      {
+        "feature": "word_tfidf__safflower seed",
+        "weight": 4.6827
+      },
+      {
+        "feature": "word_tfidf__galactosyl",
+        "weight": 4.469
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__bark extract",
+        "weight": -2.4027
+      },
+      {
+        "feature": "word_tfidf__fruit extract",
+        "weight": -2.2478
+      },
+      {
+        "feature": "word_tfidf__italicum flower",
+        "weight": -2.163
+      },
+      {
+        "feature": "word_tfidf__oil",
+        "weight": -2.0001
+      },
+      {
+        "feature": "word_tfidf__vulgare leaf",
+        "weight": -1.9761
+      },
+      {
+        "feature": "word_tfidf__flower oil",
+        "weight": -1.9424
+      },
+      {
+        "feature": "word_tfidf__cell",
+        "weight": -1.7607
+      },
+      {
+        "feature": "word_tfidf__galloyl tripeptide",
+        "weight": -1.7236
+      },
+      {
+        "feature": "word_tfidf__hexapeptide",
+        "weight": -1.7061
+      },
+      {
+        "feature": "word_tfidf__flower water",
+        "weight": -1.6769
+      }
+    ]
+  },
+  "ANTISTATIC": {
+    "top_positive_features": [
+      {
+        "feature": "char_tfidf__ine ",
+        "weight": 6.9821
+      },
+      {
+        "feature": "char_tfidf__ine",
+        "weight": 5.3926
+      },
+      {
+        "feature": "word_tfidf__glycol oleate",
+        "weight": 4.915
+      },
+      {
+        "feature": "word_tfidf__glyceryl distearate",
+        "weight": 4.4053
+      },
+      {
+        "feature": "word_tfidf__chloride",
+        "weight": 4.2034
+      },
+      {
+        "feature": "word_tfidf__acrylates copolymer",
+        "weight": 3.9698
+      },
+      {
+        "feature": "char_tfidf__niu",
+        "weight": 3.9569
+      },
+      {
+        "feature": "char_tfidf__nium",
+        "weight": 3.9569
+      },
+      {
+        "feature": "char_tfidf__ne ",
+        "weight": 3.9465
+      },
+      {
+        "feature": "word_tfidf__ethosulfate",
+        "weight": 3.902
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__acetyl",
+        "weight": -3.111
+      },
+      {
+        "feature": "word_tfidf__ethyltrimonium",
+        "weight": -2.7948
+      },
+      {
+        "feature": "word_tfidf__extract",
+        "weight": -2.7656
+      },
+      {
+        "feature": "word_tfidf__stearate",
+        "weight": -2.6176
+      },
+      {
+        "feature": "word_tfidf__chitosan",
+        "weight": -2.5904
+      },
+      {
+        "feature": "word_tfidf__stearoyl",
+        "weight": -2.5151
+      },
+      {
+        "feature": "word_tfidf__peg",
+        "weight": -2.3898
+      },
+      {
+        "feature": "word_tfidf__sulfate",
+        "weight": -2.3244
+      },
+      {
+        "feature": "word_tfidf__isostearate",
+        "weight": -2.2531
+      },
+      {
+        "feature": "word_tfidf__myristalkonium",
+        "weight": -2.2275
+      }
+    ]
+  },
+  "ASTRINGENT": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__bone",
+        "weight": 5.4213
+      },
+      {
+        "feature": "word_tfidf__nucifera seed",
+        "weight": 5.0177
+      },
+      {
+        "feature": "word_tfidf__regia leaf",
+        "weight": 4.8148
+      },
+      {
+        "feature": "word_tfidf__aurantifolia flower",
+        "weight": 4.5663
+      },
+      {
+        "feature": "word_tfidf__sodium zinc",
+        "weight": 4.3825
+      },
+      {
+        "feature": "word_tfidf__bark water",
+        "weight": 4.3799
+      },
+      {
+        "feature": "word_tfidf__oil ferment",
+        "weight": 4.3575
+      },
+      {
+        "feature": "word_tfidf__junos peel",
+        "weight": 4.3568
+      },
+      {
+        "feature": "word_tfidf__bergamia leaf",
+        "weight": 4.3265
+      },
+      {
+        "feature": "char_tfidf__ al",
+        "weight": 4.2239
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__denat sd",
+        "weight": -9.3252
+      },
+      {
+        "feature": "word_tfidf__fruit extract",
+        "weight": -7.6316
+      },
+      {
+        "feature": "word_tfidf__fruit water",
+        "weight": -4.958
+      },
+      {
+        "feature": "word_tfidf__seed oil",
+        "weight": -2.7251
+      },
+      {
+        "feature": "word_tfidf__chebula fruit",
+        "weight": -2.6192
+      },
+      {
+        "feature": "char_tfidf__yl ",
+        "weight": -2.17
+      },
+      {
+        "feature": "word_tfidf__alba flower",
+        "weight": -2.1428
+      },
+      {
+        "feature": "word_tfidf__juice extract",
+        "weight": -2.11
+      },
+      {
+        "feature": "word_tfidf__seed",
+        "weight": -2.1044
+      },
+      {
+        "feature": "word_tfidf__callus",
+        "weight": -2.0824
+      }
+    ]
+  },
+  "BINDING": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__ipdi",
+        "weight": 5.7932
+      },
+      {
+        "feature": "word_tfidf__isostearyl",
+        "weight": 5.5442
+      },
+      {
+        "feature": "word_tfidf__lanolin alcohol",
+        "weight": 5.5364
+      },
+      {
+        "feature": "word_tfidf__aluminum zinc",
+        "weight": 5.4408
+      },
+      {
+        "feature": "word_tfidf__pentaisostearate",
+        "weight": 5.0202
+      },
+      {
+        "feature": "word_tfidf__wax",
+        "weight": 4.8794
+      },
+      {
+        "feature": "word_tfidf__carbonate hydroxide",
+        "weight": 4.6292
+      },
+      {
+        "feature": "word_tfidf__acrylates dimethicone",
+        "weight": 4.6133
+      },
+      {
+        "feature": "word_tfidf__polyurethane",
+        "weight": 4.3875
+      },
+      {
+        "feature": "word_tfidf__lauroyl aspartate",
+        "weight": 4.3087
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__extract",
+        "weight": -3.8986
+      },
+      {
+        "feature": "word_tfidf__acrylate copolymer",
+        "weight": -3.7477
+      },
+      {
+        "feature": "word_tfidf__ethyl",
+        "weight": -2.733
+      },
+      {
+        "feature": "word_tfidf__dilinoleyl alcohol",
+        "weight": -2.5667
+      },
+      {
+        "feature": "word_tfidf__oil",
+        "weight": -2.5606
+      },
+      {
+        "feature": "char_tfidf__late/",
+        "weight": -2.337
+      },
+      {
+        "feature": "word_tfidf__hydroxypropyltrimonium",
+        "weight": -2.3205
+      },
+      {
+        "feature": "word_tfidf__pca",
+        "weight": -2.2334
+      },
+      {
+        "feature": "char_tfidf__-8 ",
+        "weight": -2.1521
+      },
+      {
+        "feature": "word_tfidf__peg 20",
+        "weight": -2.134
+      }
+    ]
+  },
+  "BLEACHING": {
+    "top_positive_features": [
+      {
+        "feature": "char_tfidf__aed",
+        "weight": 5.4764
+      },
+      {
+        "feature": "word_tfidf__seed acid",
+        "weight": 5.2607
+      },
+      {
+        "feature": "word_tfidf__artocarpus",
+        "weight": 5.2205
+      },
+      {
+        "feature": "word_tfidf__methoxychalcone",
+        "weight": 5.1455
+      },
+      {
+        "feature": "word_tfidf__soybean callus",
+        "weight": 4.8999
+      },
+      {
+        "feature": "word_tfidf__persulfate",
+        "weight": 4.7892
+      },
+      {
+        "feature": "word_tfidf__cassia bark",
+        "weight": 4.5466
+      },
+      {
+        "feature": "word_tfidf__hexapeptide",
+        "weight": 4.3731
+      },
+      {
+        "feature": "word_tfidf__cyclohexane",
+        "weight": 4.3718
+      },
+      {
+        "feature": "word_tfidf__cyclohexanediol",
+        "weight": 4.3438
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__flower",
+        "weight": -2.1976
+      },
+      {
+        "feature": "word_tfidf__ferment extract",
+        "weight": -2.1049
+      },
+      {
+        "feature": "word_tfidf__peg",
+        "weight": -2.0492
+      },
+      {
+        "feature": "word_tfidf__sodium",
+        "weight": -1.9347
+      },
+      {
+        "feature": "word_tfidf__kluyveromyces extract",
+        "weight": -1.9034
+      },
+      {
+        "feature": "word_tfidf__salicylate",
+        "weight": -1.8932
+      },
+      {
+        "feature": "word_tfidf__methyl",
+        "weight": -1.815
+      },
+      {
+        "feature": "word_tfidf__obovata bark",
+        "weight": -1.7969
+      },
+      {
+        "feature": "char_tfidf__ ca",
+        "weight": -1.7322
+      },
+      {
+        "feature": "word_tfidf__seed oil",
+        "weight": -1.7111
+      }
+    ]
+  },
+  "BUFFERING": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__dimethyl mea",
+        "weight": 5.9943
+      },
+      {
+        "feature": "word_tfidf__imidazole",
+        "weight": 5.4587
+      },
+      {
+        "feature": "word_tfidf__isopropylamine",
+        "weight": 5.1918
+      },
+      {
+        "feature": "word_tfidf__glycinate",
+        "weight": 5.131
+      },
+      {
+        "feature": "word_tfidf__lactate",
+        "weight": 4.752
+      },
+      {
+        "feature": "word_tfidf__borate",
+        "weight": 4.6852
+      },
+      {
+        "feature": "word_tfidf__ketoxime",
+        "weight": 4.5781
+      },
+      {
+        "feature": "word_tfidf__dioleyl",
+        "weight": 4.4831
+      },
+      {
+        "feature": "char_tfidf__ston",
+        "weight": 4.0096
+      },
+      {
+        "feature": "word_tfidf__ammonium",
+        "weight": 4.0
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "char_tfidf__yl ",
+        "weight": -2.6811
+      },
+      {
+        "feature": "word_tfidf__methyl",
+        "weight": -2.2805
+      },
+      {
+        "feature": "word_tfidf__copolymer",
+        "weight": -2.1347
+      },
+      {
+        "feature": "word_tfidf__glycerophosphate",
+        "weight": -2.0755
+      },
+      {
+        "feature": "word_tfidf__lanolate",
+        "weight": -2.0416
+      },
+      {
+        "feature": "word_tfidf__aluminum magnesium",
+        "weight": -1.9698
+      },
+      {
+        "feature": "word_tfidf__peroxide",
+        "weight": -1.7912
+      },
+      {
+        "feature": "word_tfidf__calcium potassium",
+        "weight": -1.7135
+      },
+      {
+        "feature": "char_tfidf__amid",
+        "weight": -1.7102
+      },
+      {
+        "feature": "word_tfidf__sulfate",
+        "weight": -1.6622
+      }
+    ]
+  },
+  "BULKING": {
+    "top_positive_features": [
+      {
+        "feature": "char_tfidf__ pt",
+        "weight": 7.1061
+      },
+      {
+        "feature": "word_tfidf__regia leaf",
+        "weight": 6.3547
+      },
+      {
+        "feature": "word_tfidf__hydrogenated laneth",
+        "weight": 6.2341
+      },
+      {
+        "feature": "char_tfidf__ite ",
+        "weight": 6.1024
+      },
+      {
+        "feature": "char_tfidf__ite",
+        "weight": 5.5111
+      },
+      {
+        "feature": "word_tfidf__persica fruit",
+        "weight": 5.4623
+      },
+      {
+        "feature": "word_tfidf__methacrylate",
+        "weight": 4.7269
+      },
+      {
+        "feature": "word_tfidf__hydroxypropyl starch",
+        "weight": 4.715
+      },
+      {
+        "feature": "word_tfidf__nylon",
+        "weight": 4.4738
+      },
+      {
+        "feature": "word_tfidf__caseinate",
+        "weight": 4.3024
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__extract",
+        "weight": -4.4684
+      },
+      {
+        "feature": "word_tfidf__oil",
+        "weight": -3.6597
+      },
+      {
+        "feature": "word_tfidf__fluorosilicate",
+        "weight": -2.7676
+      },
+      {
+        "feature": "word_tfidf__cyclodextrin",
+        "weight": -2.5202
+      },
+      {
+        "feature": "word_tfidf__hydrolyzed",
+        "weight": -2.1442
+      },
+      {
+        "feature": "word_tfidf__peg",
+        "weight": -2.1069
+      },
+      {
+        "feature": "word_tfidf__seed oil",
+        "weight": -2.0377
+      },
+      {
+        "feature": "word_tfidf__cylindrica fruit",
+        "weight": -2.0227
+      },
+      {
+        "feature": "char_tfidf__yl ",
+        "weight": -1.9639
+      },
+      {
+        "feature": "word_tfidf__magnesium aluminum",
+        "weight": -1.9456
+      }
+    ]
+  },
+  "CHELATING": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__oxalate",
+        "weight": 6.2624
+      },
+      {
+        "feature": "word_tfidf__tripeptide 35",
+        "weight": 5.9743
+      },
+      {
+        "feature": "word_tfidf__pentapeptide 27",
+        "weight": 5.4491
+      },
+      {
+        "feature": "word_tfidf__nicotinoyl",
+        "weight": 5.4163
+      },
+      {
+        "feature": "word_tfidf__sh octapeptide",
+        "weight": 5.1312
+      },
+      {
+        "feature": "char_tfidf__edt",
+        "weight": 4.7558
+      },
+      {
+        "feature": "word_tfidf__lipids",
+        "weight": 4.4795
+      },
+      {
+        "feature": "word_tfidf__glycereth 26",
+        "weight": 4.4752
+      },
+      {
+        "feature": "word_tfidf__edta",
+        "weight": 4.3831
+      },
+      {
+        "feature": "word_tfidf__cyclodextrin",
+        "weight": 4.3396
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__phosphate",
+        "weight": -3.5552
+      },
+      {
+        "feature": "word_tfidf__extract",
+        "weight": -1.8575
+      },
+      {
+        "feature": "word_tfidf__dipeptide",
+        "weight": -1.7486
+      },
+      {
+        "feature": "word_tfidf__hydroxyethyl",
+        "weight": -1.7322
+      },
+      {
+        "feature": "word_tfidf__peg",
+        "weight": -1.7297
+      },
+      {
+        "feature": "word_tfidf__pentapeptide",
+        "weight": -1.6349
+      },
+      {
+        "feature": "word_tfidf__sh oligopeptide",
+        "weight": -1.6295
+      },
+      {
+        "feature": "word_tfidf__glucoside",
+        "weight": -1.6069
+      },
+      {
+        "feature": "char_tfidf__yl ",
+        "weight": -1.5491
+      },
+      {
+        "feature": "word_tfidf__menthyl",
+        "weight": -1.3869
+      }
+    ]
+  },
+  "CLEANSING": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__diethylaminoethyl",
+        "weight": 5.0923
+      },
+      {
+        "feature": "word_tfidf__ethylhexyl ether",
+        "weight": 4.573
+      },
+      {
+        "feature": "word_tfidf__oxide",
+        "weight": 4.5695
+      },
+      {
+        "feature": "word_tfidf__betaine",
+        "weight": 4.2951
+      },
+      {
+        "feature": "word_tfidf__regia leaf",
+        "weight": 4.1468
+      },
+      {
+        "feature": "word_tfidf__butyldimethicone",
+        "weight": 4.1445
+      },
+      {
+        "feature": "word_tfidf__peg isostearate",
+        "weight": 4.1399
+      },
+      {
+        "feature": "word_tfidf__ether dimethicone",
+        "weight": 4.1369
+      },
+      {
+        "feature": "word_tfidf__peg ppg",
+        "weight": 4.1032
+      },
+      {
+        "feature": "word_tfidf__87",
+        "weight": 4.043
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__lauryl phosphate",
+        "weight": -2.6915
+      },
+      {
+        "feature": "word_tfidf__peg 20",
+        "weight": -2.5058
+      },
+      {
+        "feature": "word_tfidf__propionate",
+        "weight": -2.4989
+      },
+      {
+        "feature": "word_tfidf__laurate",
+        "weight": -2.4685
+      },
+      {
+        "feature": "char_tfidf__ic ",
+        "weight": -2.3768
+      },
+      {
+        "feature": "word_tfidf__lauroyl glutamate",
+        "weight": -2.3083
+      },
+      {
+        "feature": "word_tfidf__oleth phosphate",
+        "weight": -2.2148
+      },
+      {
+        "feature": "char_tfidf__-4 ",
+        "weight": -2.1028
+      },
+      {
+        "feature": "char_tfidf__th-3 ",
+        "weight": -2.0941
+      },
+      {
+        "feature": "char_tfidf__h-3 ",
+        "weight": -2.0941
+      }
+    ]
+  },
+  "COSMETIC COLORANT": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__ci",
+        "weight": 9.5734
+      },
+      {
+        "feature": "word_tfidf__acid blue",
+        "weight": 4.0367
+      },
+      {
+        "feature": "word_tfidf__silver",
+        "weight": 3.9287
+      },
+      {
+        "feature": "word_tfidf__gold",
+        "weight": 3.8805
+      },
+      {
+        "feature": "word_tfidf__sodium hyaluronate",
+        "weight": 3.7984
+      },
+      {
+        "feature": "word_tfidf__blue",
+        "weight": 3.5932
+      },
+      {
+        "feature": "word_tfidf__chlorophyllin",
+        "weight": 3.5547
+      },
+      {
+        "feature": "word_tfidf__complex",
+        "weight": 3.5547
+      },
+      {
+        "feature": "word_tfidf__quercus",
+        "weight": 3.5285
+      },
+      {
+        "feature": "word_tfidf__green",
+        "weight": 3.3265
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__extract",
+        "weight": -2.5463
+      },
+      {
+        "feature": "word_tfidf__salicylate",
+        "weight": -1.8581
+      },
+      {
+        "feature": "word_tfidf__oil",
+        "weight": -1.5461
+      },
+      {
+        "feature": "char_tfidf__yl ",
+        "weight": -1.4366
+      },
+      {
+        "feature": "word_tfidf__peg",
+        "weight": -1.3078
+      },
+      {
+        "feature": "char_tfidf__ di",
+        "weight": -1.2114
+      },
+      {
+        "feature": "char_tfidf__um ",
+        "weight": -1.2091
+      },
+      {
+        "feature": "word_tfidf__root",
+        "weight": -1.1995
+      },
+      {
+        "feature": "word_tfidf__fruit",
+        "weight": -1.1779
+      },
+      {
+        "feature": "word_tfidf__seed",
+        "weight": -1.1679
+      }
+    ]
+  },
+  "DENATURANT": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__denatonium",
+        "weight": 7.2806
+      },
+      {
+        "feature": "word_tfidf__acetone",
+        "weight": 6.2769
+      },
+      {
+        "feature": "word_tfidf__glycerin",
+        "weight": 6.1432
+      },
+      {
+        "feature": "word_tfidf__benzaldehyde",
+        "weight": 6.0775
+      },
+      {
+        "feature": "word_tfidf__cassia leaf",
+        "weight": 6.071
+      },
+      {
+        "feature": "word_tfidf__cinnamal",
+        "weight": 5.9304
+      },
+      {
+        "feature": "word_tfidf__mibk",
+        "weight": 5.6802
+      },
+      {
+        "feature": "word_tfidf__camphor",
+        "weight": 5.4989
+      },
+      {
+        "feature": "char_tfidf__ mi",
+        "weight": 5.3668
+      },
+      {
+        "feature": "word_tfidf__salicylate",
+        "weight": 4.9107
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__extract",
+        "weight": -1.9669
+      },
+      {
+        "feature": "word_tfidf__hexyl",
+        "weight": -1.5735
+      },
+      {
+        "feature": "word_tfidf__amyl",
+        "weight": -1.5054
+      },
+      {
+        "feature": "word_tfidf__sd alcohol",
+        "weight": -1.4494
+      },
+      {
+        "feature": "word_tfidf__sd",
+        "weight": -1.4494
+      },
+      {
+        "feature": "word_tfidf__benzyl",
+        "weight": -1.3926
+      },
+      {
+        "feature": "word_tfidf__ethyl",
+        "weight": -1.382
+      },
+      {
+        "feature": "word_tfidf__leaf extract",
+        "weight": -1.3386
+      },
+      {
+        "feature": "word_tfidf__isoeugenol",
+        "weight": -1.3208
+      },
+      {
+        "feature": "word_tfidf__acetate",
+        "weight": -1.2415
+      }
+    ]
+  },
+  "DEODORANT": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__hydrolyzed cellulose",
+        "weight": 6.5582
+      },
+      {
+        "feature": "char_tfidf__ 75",
+        "weight": 6.5112
+      },
+      {
+        "feature": "word_tfidf__calcium magnesium",
+        "weight": 5.3818
+      },
+      {
+        "feature": "word_tfidf__aluminum",
+        "weight": 5.177
+      },
+      {
+        "feature": "word_tfidf__capryloyl glutamate",
+        "weight": 5.0064
+      },
+      {
+        "feature": "word_tfidf__phenolsulfonate",
+        "weight": 4.9712
+      },
+      {
+        "feature": "word_tfidf__dihydroxyethyl",
+        "weight": 4.9682
+      },
+      {
+        "feature": "word_tfidf__dequalinium",
+        "weight": 4.9269
+      },
+      {
+        "feature": "word_tfidf__amber powder",
+        "weight": 4.7957
+      },
+      {
+        "feature": "word_tfidf__officinalis extract",
+        "weight": 4.7886
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__piperita leaf",
+        "weight": -2.5131
+      },
+      {
+        "feature": "word_tfidf__oil",
+        "weight": -2.0515
+      },
+      {
+        "feature": "word_tfidf__potassium",
+        "weight": -1.7566
+      },
+      {
+        "feature": "word_tfidf__ferment extract",
+        "weight": -1.6004
+      },
+      {
+        "feature": "word_tfidf__stem water",
+        "weight": -1.5831
+      },
+      {
+        "feature": "word_tfidf__oxide",
+        "weight": -1.5539
+      },
+      {
+        "feature": "word_tfidf__pca",
+        "weight": -1.4502
+      },
+      {
+        "feature": "word_tfidf__peel extract",
+        "weight": -1.3659
+      },
+      {
+        "feature": "word_tfidf__10",
+        "weight": -1.3514
+      },
+      {
+        "feature": "word_tfidf__aluminum silicate",
+        "weight": -1.3329
+      }
+    ]
+  },
+  "DEPILATORY": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__sulfide",
+        "weight": 7.9259
+      },
+      {
+        "feature": "word_tfidf__methoxyethyl",
+        "weight": 4.4069
+      },
+      {
+        "feature": "word_tfidf__hydrogenated",
+        "weight": 4.3958
+      },
+      {
+        "feature": "word_tfidf__mesyloxybenzyl",
+        "weight": 4.2077
+      },
+      {
+        "feature": "word_tfidf__phenol",
+        "weight": 4.1789
+      },
+      {
+        "feature": "word_tfidf__thioglycolate",
+        "weight": 4.1779
+      },
+      {
+        "feature": "word_tfidf__formaldehyde",
+        "weight": 3.6967
+      },
+      {
+        "feature": "word_tfidf__glycol rosinate",
+        "weight": 3.5426
+      },
+      {
+        "feature": "word_tfidf__olefin styrene",
+        "weight": 3.423
+      },
+      {
+        "feature": "char_tfidf__lopho",
+        "weight": 3.2616
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__methyl",
+        "weight": -1.2419
+      },
+      {
+        "feature": "word_tfidf__isopropyl",
+        "weight": -1.2252
+      },
+      {
+        "feature": "word_tfidf__butadiene",
+        "weight": -1.2222
+      },
+      {
+        "feature": "word_tfidf__glyceryl",
+        "weight": -1.1318
+      },
+      {
+        "feature": "word_tfidf__butyl",
+        "weight": -1.122
+      },
+      {
+        "feature": "word_tfidf__chloride",
+        "weight": -1.0137
+      },
+      {
+        "feature": "word_tfidf__extract",
+        "weight": -0.993
+      },
+      {
+        "feature": "char_tfidf__but",
+        "weight": -0.982
+      },
+      {
+        "feature": "word_tfidf__peg",
+        "weight": -0.9647
+      },
+      {
+        "feature": "char_tfidf__ryl",
+        "weight": -0.9644
+      }
+    ]
+  },
+  "EMOLLIENT": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__oil peg",
+        "weight": 4.6103
+      },
+      {
+        "feature": "word_tfidf__sodium chitosan",
+        "weight": 3.975
+      },
+      {
+        "feature": "char_tfidf__yl ",
+        "weight": 3.8334
+      },
+      {
+        "feature": "word_tfidf__seed butter",
+        "weight": 3.747
+      },
+      {
+        "feature": "word_tfidf__amara wood",
+        "weight": 3.7323
+      },
+      {
+        "feature": "char_tfidf__ate ",
+        "weight": 3.6698
+      },
+      {
+        "feature": "word_tfidf__hydroxypropyltrimonium chloride",
+        "weight": 3.6359
+      },
+      {
+        "feature": "word_tfidf__undeceth",
+        "weight": 3.6015
+      },
+      {
+        "feature": "word_tfidf__dimethylaminobenzamidopropyl",
+        "weight": 3.5973
+      },
+      {
+        "feature": "word_tfidf__eugenyl",
+        "weight": 3.5391
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__leaf oil",
+        "weight": -3.9558
+      },
+      {
+        "feature": "word_tfidf__decyl esters",
+        "weight": -2.9835
+      },
+      {
+        "feature": "word_tfidf__bark extract",
+        "weight": -2.805
+      },
+      {
+        "feature": "word_tfidf__hydrolyzed soy",
+        "weight": -2.7497
+      },
+      {
+        "feature": "word_tfidf__hydrolyzed rice",
+        "weight": -2.7083
+      },
+      {
+        "feature": "word_tfidf__glycereth cocoate",
+        "weight": -2.6372
+      },
+      {
+        "feature": "word_tfidf__10 dimethicone",
+        "weight": -2.632
+      },
+      {
+        "feature": "word_tfidf__seed extract",
+        "weight": -2.613
+      },
+      {
+        "feature": "char_tfidf__um ",
+        "weight": -2.6114
+      },
+      {
+        "feature": "word_tfidf__cetyl ether",
+        "weight": -2.4869
+      }
+    ]
+  },
+  "EMULSIFYING": {
+    "top_positive_features": [
+      {
+        "feature": "char_tfidf__th-",
+        "weight": 4.5819
+      },
+      {
+        "feature": "char_tfidf__eth-",
+        "weight": 4.5819
+      },
+      {
+        "feature": "word_tfidf__sucrose",
+        "weight": 3.9733
+      },
+      {
+        "feature": "word_tfidf__meroxapol",
+        "weight": 3.8987
+      },
+      {
+        "feature": "word_tfidf__hydrogenated dimer",
+        "weight": 3.6791
+      },
+      {
+        "feature": "word_tfidf__ampd",
+        "weight": 3.6106
+      },
+      {
+        "feature": "word_tfidf__poloxamer",
+        "weight": 3.5962
+      },
+      {
+        "feature": "word_tfidf__ether dimethicone",
+        "weight": 3.4928
+      },
+      {
+        "feature": "word_tfidf__stearoyl glutamate",
+        "weight": 3.4384
+      },
+      {
+        "feature": "word_tfidf__polysorbate",
+        "weight": 3.3347
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__ceteth stearate",
+        "weight": -4.8851
+      },
+      {
+        "feature": "word_tfidf__extract",
+        "weight": -3.8784
+      },
+      {
+        "feature": "word_tfidf__dimethyl ether",
+        "weight": -3.3838
+      },
+      {
+        "feature": "char_tfidf__5m ",
+        "weight": -3.0344
+      },
+      {
+        "feature": "word_tfidf__ceteareth phosphate",
+        "weight": -2.8396
+      },
+      {
+        "feature": "word_tfidf__disodium c12",
+        "weight": -2.7455
+      },
+      {
+        "feature": "word_tfidf__ppg ceteth",
+        "weight": -2.5692
+      },
+      {
+        "feature": "word_tfidf__sulfonate",
+        "weight": -2.5521
+      },
+      {
+        "feature": "word_tfidf__sodium trideceth",
+        "weight": -2.4801
+      },
+      {
+        "feature": "word_tfidf__oil laurate",
+        "weight": -2.4559
+      }
+    ]
+  },
+  "EMULSION STABILISING": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__ppg laureth",
+        "weight": 6.1176
+      },
+      {
+        "feature": "word_tfidf__peg",
+        "weight": 5.8877
+      },
+      {
+        "feature": "word_tfidf__dendrimer",
+        "weight": 5.1788
+      },
+      {
+        "feature": "word_tfidf__glycol cocoate",
+        "weight": 5.0513
+      },
+      {
+        "feature": "word_tfidf__hydrogenated olive",
+        "weight": 4.8597
+      },
+      {
+        "feature": "word_tfidf__buttermilk",
+        "weight": 4.8536
+      },
+      {
+        "feature": "word_tfidf__peg acetate",
+        "weight": 4.7915
+      },
+      {
+        "feature": "word_tfidf__alginate",
+        "weight": 4.5777
+      },
+      {
+        "feature": "word_tfidf__lauroyl glycinate",
+        "weight": 4.5128
+      },
+      {
+        "feature": "word_tfidf__83",
+        "weight": 4.4863
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__methyl",
+        "weight": -3.0231
+      },
+      {
+        "feature": "word_tfidf__disodium",
+        "weight": -2.9549
+      },
+      {
+        "feature": "word_tfidf__isostearyl",
+        "weight": -2.9296
+      },
+      {
+        "feature": "word_tfidf__oil polyglyceryl",
+        "weight": -2.8948
+      },
+      {
+        "feature": "word_tfidf__hydrogenated castor",
+        "weight": -2.5812
+      },
+      {
+        "feature": "word_tfidf__glyceryl",
+        "weight": -2.4931
+      },
+      {
+        "feature": "word_tfidf__babassu oil",
+        "weight": -2.4774
+      },
+      {
+        "feature": "word_tfidf__10",
+        "weight": -2.3595
+      },
+      {
+        "feature": "word_tfidf__ethyl",
+        "weight": -2.3028
+      },
+      {
+        "feature": "word_tfidf__peg 11",
+        "weight": -2.2951
+      }
+    ]
+  },
+  "FILM FORMING": {
+    "top_positive_features": [
+      {
+        "feature": "char_tfidf__ dm",
+        "weight": 5.488
+      },
+      {
+        "feature": "word_tfidf__ipdi",
+        "weight": 5.3601
+      },
+      {
+        "feature": "word_tfidf__hydrogenated olive",
+        "weight": 5.2803
+      },
+      {
+        "feature": "word_tfidf__peptide",
+        "weight": 4.8857
+      },
+      {
+        "feature": "word_tfidf__lactobacillus rice",
+        "weight": 4.3565
+      },
+      {
+        "feature": "char_tfidf__oly",
+        "weight": 4.3537
+      },
+      {
+        "feature": "word_tfidf__chitosan",
+        "weight": 4.2826
+      },
+      {
+        "feature": "char_tfidf__poly",
+        "weight": 4.2564
+      },
+      {
+        "feature": "word_tfidf__polyglyceryl dioleate",
+        "weight": 4.1944
+      },
+      {
+        "feature": "word_tfidf__hydrolyzed jojoba",
+        "weight": 4.1852
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__methacrylate copolymer",
+        "weight": -3.6049
+      },
+      {
+        "feature": "word_tfidf__dimethicone methacrylate",
+        "weight": -3.108
+      },
+      {
+        "feature": "word_tfidf__soy protein",
+        "weight": -3.0404
+      },
+      {
+        "feature": "word_tfidf__hydrolyzed collagen",
+        "weight": -2.6142
+      },
+      {
+        "feature": "word_tfidf__ammonium acryloyldimethyltaurate",
+        "weight": -2.3326
+      },
+      {
+        "feature": "word_tfidf__styrene copolymer",
+        "weight": -2.2195
+      },
+      {
+        "feature": "word_tfidf__powder",
+        "weight": -2.1766
+      },
+      {
+        "feature": "word_tfidf__peg",
+        "weight": -2.1702
+      },
+      {
+        "feature": "word_tfidf__dilinoleate copolymer",
+        "weight": -2.1621
+      },
+      {
+        "feature": "word_tfidf__hydroxyethylacrylate",
+        "weight": -2.1076
+      }
+    ]
+  },
+  "FLAVOURING": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__aurantifolia seed",
+        "weight": 7.43
+      },
+      {
+        "feature": "word_tfidf__83",
+        "weight": 6.4852
+      },
+      {
+        "feature": "word_tfidf__piperita flower",
+        "weight": 5.7417
+      },
+      {
+        "feature": "word_tfidf__alba bark",
+        "weight": 5.586
+      },
+      {
+        "feature": "word_tfidf__indica flower",
+        "weight": 5.5318
+      },
+      {
+        "feature": "word_tfidf__water",
+        "weight": 5.3444
+      },
+      {
+        "feature": "word_tfidf__butylbenzoate",
+        "weight": 5.312
+      },
+      {
+        "feature": "word_tfidf__benzaldehyde",
+        "weight": 5.1327
+      },
+      {
+        "feature": "word_tfidf__isoeugenol",
+        "weight": 4.8578
+      },
+      {
+        "feature": "word_tfidf__cinnamal",
+        "weight": 4.7881
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__extract",
+        "weight": -3.8836
+      },
+      {
+        "feature": "word_tfidf__junos peel",
+        "weight": -2.7626
+      },
+      {
+        "feature": "word_tfidf__aurantifolia peel",
+        "weight": -2.6552
+      },
+      {
+        "feature": "word_tfidf__rhamnoides fruit",
+        "weight": -2.3387
+      },
+      {
+        "feature": "word_tfidf__bark water",
+        "weight": -2.22
+      },
+      {
+        "feature": "word_tfidf__leaf water",
+        "weight": -2.1727
+      },
+      {
+        "feature": "word_tfidf__alba leaf",
+        "weight": -2.1267
+      },
+      {
+        "feature": "word_tfidf__sambac flower",
+        "weight": -1.8353
+      },
+      {
+        "feature": "word_tfidf__fruit extract",
+        "weight": -1.7646
+      },
+      {
+        "feature": "word_tfidf__butyl",
+        "weight": -1.653
+      }
+    ]
+  },
+  "FOAM BOOSTING": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__dea",
+        "weight": 6.3819
+      },
+      {
+        "feature": "word_tfidf__lactyl",
+        "weight": 5.2198
+      },
+      {
+        "feature": "word_tfidf__mipa",
+        "weight": 4.8709
+      },
+      {
+        "feature": "word_tfidf__peg phosphate",
+        "weight": 4.8354
+      },
+      {
+        "feature": "word_tfidf__quaternium",
+        "weight": 4.6253
+      },
+      {
+        "feature": "word_tfidf__carnitine",
+        "weight": 4.4942
+      },
+      {
+        "feature": "word_tfidf__mea",
+        "weight": 4.3855
+      },
+      {
+        "feature": "word_tfidf__potassium cocoyl",
+        "weight": 4.1123
+      },
+      {
+        "feature": "word_tfidf__oxide",
+        "weight": 4.0856
+      },
+      {
+        "feature": "word_tfidf__caprylyl glyceryl",
+        "weight": 4.0827
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__disodium peg",
+        "weight": -3.0983
+      },
+      {
+        "feature": "word_tfidf__disodium coco",
+        "weight": -2.4288
+      },
+      {
+        "feature": "word_tfidf__dimethylamine",
+        "weight": -2.2978
+      },
+      {
+        "feature": "word_tfidf__sodium laureth",
+        "weight": -2.2814
+      },
+      {
+        "feature": "word_tfidf__lactamide",
+        "weight": -2.245
+      },
+      {
+        "feature": "word_tfidf__glucoside",
+        "weight": -1.7896
+      },
+      {
+        "feature": "word_tfidf__myristyl ether",
+        "weight": -1.7781
+      },
+      {
+        "feature": "word_tfidf__succinate",
+        "weight": -1.615
+      },
+      {
+        "feature": "word_tfidf__ethyl",
+        "weight": -1.5425
+      },
+      {
+        "feature": "word_tfidf__peg lauramide",
+        "weight": -1.5341
+      }
+    ]
+  },
+  "FOAMING": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__sodium laureth",
+        "weight": 5.9556
+      },
+      {
+        "feature": "word_tfidf__diethylaminoethyl",
+        "weight": 5.5777
+      },
+      {
+        "feature": "word_tfidf__oxide",
+        "weight": 5.32
+      },
+      {
+        "feature": "word_tfidf__sodium oleth",
+        "weight": 4.8748
+      },
+      {
+        "feature": "word_tfidf__behenamine",
+        "weight": 4.5502
+      },
+      {
+        "feature": "word_tfidf__canolamidopropyl",
+        "weight": 4.1922
+      },
+      {
+        "feature": "word_tfidf__sarcosinate",
+        "weight": 4.0288
+      },
+      {
+        "feature": "word_tfidf__sodium methyl",
+        "weight": 4.0001
+      },
+      {
+        "feature": "word_tfidf__trideceth carboxylic",
+        "weight": 3.8672
+      },
+      {
+        "feature": "word_tfidf__saponaria bark",
+        "weight": 3.8568
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__sodium sulfosuccinate",
+        "weight": -2.9202
+      },
+      {
+        "feature": "word_tfidf__disodium coco",
+        "weight": -2.7046
+      },
+      {
+        "feature": "word_tfidf__disodium peg",
+        "weight": -1.8461
+      },
+      {
+        "feature": "word_tfidf__propionate",
+        "weight": -1.8011
+      },
+      {
+        "feature": "word_tfidf__ammonium sulfate",
+        "weight": -1.7546
+      },
+      {
+        "feature": "word_tfidf__deceth",
+        "weight": -1.7038
+      },
+      {
+        "feature": "word_tfidf__magnesium",
+        "weight": -1.6974
+      },
+      {
+        "feature": "word_tfidf__trideceth 15",
+        "weight": -1.6191
+      },
+      {
+        "feature": "word_tfidf__sodium carboxymethyl",
+        "weight": -1.5274
+      },
+      {
+        "feature": "word_tfidf__sodium cocoyl",
+        "weight": -1.4858
+      }
+    ]
+  },
+  "GEL FORMING": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__dextran sulfate",
+        "weight": 5.1209
+      },
+      {
+        "feature": "word_tfidf__carboxymethyl",
+        "weight": 5.0803
+      },
+      {
+        "feature": "word_tfidf__carbomer",
+        "weight": 4.7389
+      },
+      {
+        "feature": "word_tfidf__ahnfeltia",
+        "weight": 4.5719
+      },
+      {
+        "feature": "word_tfidf__steareth 30",
+        "weight": 4.4283
+      },
+      {
+        "feature": "word_tfidf__concinna",
+        "weight": 4.3573
+      },
+      {
+        "feature": "word_tfidf__steareth 50",
+        "weight": 4.2853
+      },
+      {
+        "feature": "word_tfidf__steareth 100",
+        "weight": 4.1342
+      },
+      {
+        "feature": "word_tfidf__stearalkonium",
+        "weight": 3.9997
+      },
+      {
+        "feature": "word_tfidf__bentonite",
+        "weight": 3.9821
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__sodium carboxymethyl",
+        "weight": -2.5507
+      },
+      {
+        "feature": "word_tfidf__gracilis extract",
+        "weight": -1.3488
+      },
+      {
+        "feature": "word_tfidf__chloride",
+        "weight": -1.191
+      },
+      {
+        "feature": "word_tfidf__levan",
+        "weight": -1.1899
+      },
+      {
+        "feature": "word_tfidf__extract",
+        "weight": -1.034
+      },
+      {
+        "feature": "char_tfidf__ate ",
+        "weight": -0.962
+      },
+      {
+        "feature": "word_tfidf__myristamide",
+        "weight": -0.9338
+      },
+      {
+        "feature": "char_tfidf__ate",
+        "weight": -0.9006
+      },
+      {
+        "feature": "word_tfidf__peg",
+        "weight": -0.8977
+      },
+      {
+        "feature": "word_tfidf__caprooyl",
+        "weight": -0.8955
+      }
+    ]
+  },
+  "HAIR CONDITIONING": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__annuus extract",
+        "weight": 4.4657
+      },
+      {
+        "feature": "word_tfidf__glucose ether",
+        "weight": 4.0987
+      },
+      {
+        "feature": "word_tfidf__pentapeptide 20",
+        "weight": 4.0098
+      },
+      {
+        "feature": "word_tfidf__heptapeptide 13",
+        "weight": 3.9872
+      },
+      {
+        "feature": "word_tfidf__linoleamide",
+        "weight": 3.8284
+      },
+      {
+        "feature": "word_tfidf__hydrogenated olive",
+        "weight": 3.6621
+      },
+      {
+        "feature": "word_tfidf__cetyl glycol",
+        "weight": 3.551
+      },
+      {
+        "feature": "word_tfidf__polyacrylate crosspolymer",
+        "weight": 3.5374
+      },
+      {
+        "feature": "word_tfidf__caprylyl ether",
+        "weight": 3.5027
+      },
+      {
+        "feature": "word_tfidf__bis hydroxystearamide",
+        "weight": 3.4322
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__seed powder",
+        "weight": -3.1504
+      },
+      {
+        "feature": "word_tfidf__ethyltrimonium methosulfate",
+        "weight": -2.9538
+      },
+      {
+        "feature": "word_tfidf__seed ferment",
+        "weight": -2.8859
+      },
+      {
+        "feature": "word_tfidf__cocamide",
+        "weight": -2.8206
+      },
+      {
+        "feature": "word_tfidf__lauryl dimethicone",
+        "weight": -2.7777
+      },
+      {
+        "feature": "word_tfidf__propionate",
+        "weight": -2.5919
+      },
+      {
+        "feature": "word_tfidf__peg laurate",
+        "weight": -2.5836
+      },
+      {
+        "feature": "word_tfidf__oil polyglyceryl",
+        "weight": -2.5802
+      },
+      {
+        "feature": "word_tfidf__lauroyl methyl",
+        "weight": -2.535
+      },
+      {
+        "feature": "word_tfidf__leaf cell",
+        "weight": -2.4756
+      }
+    ]
+  },
+  "HAIR DYEING": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__basic",
+        "weight": 4.4756
+      },
+      {
+        "feature": "word_tfidf__thymol",
+        "weight": 4.4677
+      },
+      {
+        "feature": "word_tfidf__naphthalenediol",
+        "weight": 4.0571
+      },
+      {
+        "feature": "char_tfidf__rama",
+        "weight": 4.0362
+      },
+      {
+        "feature": "word_tfidf__naphthol",
+        "weight": 4.0246
+      },
+      {
+        "feature": "char_tfidf__enna",
+        "weight": 4.0087
+      },
+      {
+        "feature": "word_tfidf__amino",
+        "weight": 3.8643
+      },
+      {
+        "feature": "word_tfidf__amodimethicone",
+        "weight": 3.8198
+      },
+      {
+        "feature": "word_tfidf__phenylenediamine",
+        "weight": 3.7719
+      },
+      {
+        "feature": "word_tfidf__disperse",
+        "weight": 3.7262
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "char_tfidf__yl ",
+        "weight": -2.5637
+      },
+      {
+        "feature": "word_tfidf__extract",
+        "weight": -2.4498
+      },
+      {
+        "feature": "word_tfidf__oil",
+        "weight": -1.7173
+      },
+      {
+        "feature": "word_tfidf__peg",
+        "weight": -1.5326
+      },
+      {
+        "feature": "char_tfidf__hyl ",
+        "weight": -1.4572
+      },
+      {
+        "feature": "char_tfidf__thyl ",
+        "weight": -1.456
+      },
+      {
+        "feature": "char_tfidf__ate",
+        "weight": -1.3281
+      },
+      {
+        "feature": "char_tfidf__ide",
+        "weight": -1.2964
+      },
+      {
+        "feature": "word_tfidf__acids",
+        "weight": -1.2549
+      },
+      {
+        "feature": "word_tfidf__amino acids",
+        "weight": -1.2438
+      }
+    ]
+  },
+  "HAIR FIXING": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__pvp",
+        "weight": 5.3696
+      },
+      {
+        "feature": "word_tfidf__glucomannan",
+        "weight": 5.182
+      },
+      {
+        "feature": "word_tfidf__diphenyl amodimethicone",
+        "weight": 4.8269
+      },
+      {
+        "feature": "word_tfidf__oxothiazolidinecarboxylate",
+        "weight": 4.6382
+      },
+      {
+        "feature": "word_tfidf__shellac",
+        "weight": 4.5858
+      },
+      {
+        "feature": "word_tfidf__dimethicone crosspolymer",
+        "weight": 4.4248
+      },
+      {
+        "feature": "word_tfidf__pullulan",
+        "weight": 4.1447
+      },
+      {
+        "feature": "word_tfidf__ppg 70",
+        "weight": 4.0416
+      },
+      {
+        "feature": "word_tfidf__ethanol",
+        "weight": 4.0111
+      },
+      {
+        "feature": "word_tfidf__acrylamide",
+        "weight": 3.9828
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__methacrylate",
+        "weight": -2.8492
+      },
+      {
+        "feature": "word_tfidf__ethylhexyl acrylate",
+        "weight": -2.2312
+      },
+      {
+        "feature": "word_tfidf__methacrylate crosspolymer",
+        "weight": -2.1468
+      },
+      {
+        "feature": "word_tfidf__ethylene",
+        "weight": -1.9479
+      },
+      {
+        "feature": "word_tfidf__peg",
+        "weight": -1.9061
+      },
+      {
+        "feature": "word_tfidf__peg trimethylolpropane",
+        "weight": -1.8683
+      },
+      {
+        "feature": "word_tfidf__vinyl dimethicone",
+        "weight": -1.7699
+      },
+      {
+        "feature": "word_tfidf__styrene copolymer",
+        "weight": -1.7478
+      },
+      {
+        "feature": "word_tfidf__va crosspolymer",
+        "weight": -1.7367
+      },
+      {
+        "feature": "word_tfidf__hydroxyethyl",
+        "weight": -1.7033
+      }
+    ]
+  },
+  "HAIR WAVING OR STRAIGHTENING": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__hydrolyzed cellulose",
+        "weight": 6.3238
+      },
+      {
+        "feature": "word_tfidf__adiantum",
+        "weight": 5.2418
+      },
+      {
+        "feature": "word_tfidf__thioglycolate",
+        "weight": 5.1758
+      },
+      {
+        "feature": "word_tfidf__25",
+        "weight": 4.8178
+      },
+      {
+        "feature": "word_tfidf__pullulan",
+        "weight": 4.8087
+      },
+      {
+        "feature": "char_tfidf__thio",
+        "weight": 4.6838
+      },
+      {
+        "feature": "word_tfidf__gigas root",
+        "weight": 4.6063
+      },
+      {
+        "feature": "char_tfidf__hio",
+        "weight": 4.5052
+      },
+      {
+        "feature": "word_tfidf__rhodiola",
+        "weight": 4.4369
+      },
+      {
+        "feature": "word_tfidf__abies koreana",
+        "weight": 4.4317
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__dimethicone",
+        "weight": -1.3651
+      },
+      {
+        "feature": "word_tfidf__abies sachalinensis",
+        "weight": -1.1915
+      },
+      {
+        "feature": "word_tfidf__dna",
+        "weight": -1.1881
+      },
+      {
+        "feature": "word_tfidf__acetyl",
+        "weight": -1.1872
+      },
+      {
+        "feature": "word_tfidf__ethanolamine",
+        "weight": -1.0988
+      },
+      {
+        "feature": "word_tfidf__mea",
+        "weight": -1.0907
+      },
+      {
+        "feature": "word_tfidf__seed extract",
+        "weight": -1.0282
+      },
+      {
+        "feature": "word_tfidf__sachalinensis leaf",
+        "weight": -1.0232
+      },
+      {
+        "feature": "word_tfidf__extract",
+        "weight": -1.0017
+      },
+      {
+        "feature": "word_tfidf__cellulose gum",
+        "weight": -0.9957
+      }
+    ]
+  },
+  "HUMECTANT": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__glyceryl ascorbate",
+        "weight": 5.5512
+      },
+      {
+        "feature": "word_tfidf__hydroxystearoyl",
+        "weight": 5.0557
+      },
+      {
+        "feature": "word_tfidf__peel extract",
+        "weight": 4.6849
+      },
+      {
+        "feature": "word_tfidf__nigrum seed",
+        "weight": 4.5833
+      },
+      {
+        "feature": "word_tfidf__20 stearate",
+        "weight": 4.5236
+      },
+      {
+        "feature": "word_tfidf__pca",
+        "weight": 4.4431
+      },
+      {
+        "feature": "word_tfidf__root powder",
+        "weight": 4.3883
+      },
+      {
+        "feature": "word_tfidf__lauroyl glutamate",
+        "weight": 4.3293
+      },
+      {
+        "feature": "word_tfidf__peg stearate",
+        "weight": 4.2719
+      },
+      {
+        "feature": "word_tfidf__acetyl heptapeptide",
+        "weight": 4.0503
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__leaf cell",
+        "weight": -4.4046
+      },
+      {
+        "feature": "char_tfidf__te ",
+        "weight": -3.462
+      },
+      {
+        "feature": "word_tfidf__hydroxypropyltrimonium hydrolyzed",
+        "weight": -3.4124
+      },
+      {
+        "feature": "char_tfidf__ate ",
+        "weight": -3.2381
+      },
+      {
+        "feature": "word_tfidf__ferment lysate",
+        "weight": -3.0896
+      },
+      {
+        "feature": "word_tfidf__oil",
+        "weight": -2.8098
+      },
+      {
+        "feature": "word_tfidf__cell culture",
+        "weight": -2.7694
+      },
+      {
+        "feature": "word_tfidf__chinense fruit",
+        "weight": -2.7356
+      },
+      {
+        "feature": "word_tfidf__root water",
+        "weight": -2.7205
+      },
+      {
+        "feature": "word_tfidf__soybean ferment",
+        "weight": -2.5059
+      }
+    ]
+  },
+  "HYDROTROPE": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__oxide",
+        "weight": 6.4826
+      },
+      {
+        "feature": "word_tfidf__sulfosuccinate",
+        "weight": 5.2789
+      },
+      {
+        "feature": "word_tfidf__caprylate caprate",
+        "weight": 4.5839
+      },
+      {
+        "feature": "word_tfidf__laurylglucosides",
+        "weight": 4.4991
+      },
+      {
+        "feature": "word_tfidf__hexyl",
+        "weight": 4.2854
+      },
+      {
+        "feature": "word_tfidf__ppg 32",
+        "weight": 3.6969
+      },
+      {
+        "feature": "word_tfidf__tallowamine oxide",
+        "weight": 3.6265
+      },
+      {
+        "feature": "word_tfidf__hydroxypropylsulfonate",
+        "weight": 3.6084
+      },
+      {
+        "feature": "word_tfidf__xylenesulfonate",
+        "weight": 3.532
+      },
+      {
+        "feature": "word_tfidf__dicarboxyethyl",
+        "weight": 3.5096
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__propionate",
+        "weight": -1.5795
+      },
+      {
+        "feature": "word_tfidf__succinate",
+        "weight": -1.5134
+      },
+      {
+        "feature": "word_tfidf__coceth",
+        "weight": -1.3785
+      },
+      {
+        "feature": "word_tfidf__15 alkoxypropylamine",
+        "weight": -1.3548
+      },
+      {
+        "feature": "word_tfidf__dinonyl",
+        "weight": -1.3475
+      },
+      {
+        "feature": "word_tfidf__cocoglucosides",
+        "weight": -1.2637
+      },
+      {
+        "feature": "word_tfidf__lauryl",
+        "weight": -1.1971
+      },
+      {
+        "feature": "word_tfidf__palm",
+        "weight": -1.1627
+      },
+      {
+        "feature": "word_tfidf__ammonium lauryl",
+        "weight": -1.0754
+      },
+      {
+        "feature": "word_tfidf__extract",
+        "weight": -1.0671
+      }
+    ]
+  },
+  "KERATOLYTIC": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__lactate",
+        "weight": 7.3123
+      },
+      {
+        "feature": "char_tfidf__lain",
+        "weight": 5.8197
+      },
+      {
+        "feature": "word_tfidf__glycolate",
+        "weight": 5.6108
+      },
+      {
+        "feature": "word_tfidf__salicylamide",
+        "weight": 5.3441
+      },
+      {
+        "feature": "char_tfidf__lai",
+        "weight": 5.2175
+      },
+      {
+        "feature": "char_tfidf__ain",
+        "weight": 4.8459
+      },
+      {
+        "feature": "word_tfidf__canina seed",
+        "weight": 4.7905
+      },
+      {
+        "feature": "word_tfidf__acer saccharum",
+        "weight": 4.4575
+      },
+      {
+        "feature": "char_tfidf__til",
+        "weight": 4.2784
+      },
+      {
+        "feature": "word_tfidf__seed powder",
+        "weight": 3.7815
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "char_tfidf__yl ",
+        "weight": -2.4921
+      },
+      {
+        "feature": "word_tfidf__sap",
+        "weight": -1.7222
+      },
+      {
+        "feature": "word_tfidf__saccharum sap",
+        "weight": -1.4669
+      },
+      {
+        "feature": "word_tfidf__butyl",
+        "weight": -1.3859
+      },
+      {
+        "feature": "word_tfidf__methyl",
+        "weight": -1.3582
+      },
+      {
+        "feature": "word_tfidf__cetyl",
+        "weight": -1.3577
+      },
+      {
+        "feature": "word_tfidf__aluminum",
+        "weight": -1.2629
+      },
+      {
+        "feature": "char_tfidf__eth",
+        "weight": -1.1892
+      },
+      {
+        "feature": "word_tfidf__chitosan",
+        "weight": -1.1489
+      },
+      {
+        "feature": "word_tfidf__extract",
+        "weight": -1.1031
+      }
+    ]
+  },
+  "MASKING": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__ammonium chloride",
+        "weight": 5.7655
+      },
+      {
+        "feature": "word_tfidf__diphenyl",
+        "weight": 5.0679
+      },
+      {
+        "feature": "word_tfidf__sodium glutamate",
+        "weight": 4.6327
+      },
+      {
+        "feature": "char_tfidf__ol ",
+        "weight": 4.3287
+      },
+      {
+        "feature": "char_tfidf__ha ",
+        "weight": 4.2507
+      },
+      {
+        "feature": "word_tfidf__bht",
+        "weight": 4.0791
+      },
+      {
+        "feature": "word_tfidf__bark oil",
+        "weight": 4.0469
+      },
+      {
+        "feature": "word_tfidf__benzyl laurate",
+        "weight": 4.0411
+      },
+      {
+        "feature": "word_tfidf__fruit juice",
+        "weight": 4.0326
+      },
+      {
+        "feature": "word_tfidf__wood oil",
+        "weight": 4.0084
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__fruit oil",
+        "weight": -4.088
+      },
+      {
+        "feature": "word_tfidf__herb",
+        "weight": -3.6935
+      },
+      {
+        "feature": "word_tfidf__piperita leaf",
+        "weight": -3.4281
+      },
+      {
+        "feature": "word_tfidf__peg",
+        "weight": -3.3938
+      },
+      {
+        "feature": "word_tfidf__diethyl acetal",
+        "weight": -3.2755
+      },
+      {
+        "feature": "word_tfidf__herb oil",
+        "weight": -3.0415
+      },
+      {
+        "feature": "word_tfidf__nigra flower",
+        "weight": -2.9389
+      },
+      {
+        "feature": "word_tfidf__rhamnoides fruit",
+        "weight": -2.884
+      },
+      {
+        "feature": "char_tfidf__yl-",
+        "weight": -2.8273
+      },
+      {
+        "feature": "word_tfidf__extract",
+        "weight": -2.8134
+      }
+    ]
+  },
+  "MOISTURISING": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__gratissima fruit",
+        "weight": 5.682
+      },
+      {
+        "feature": "word_tfidf__jojoba esters",
+        "weight": 5.3419
+      },
+      {
+        "feature": "word_tfidf__arginate",
+        "weight": 5.1623
+      },
+      {
+        "feature": "word_tfidf__fluid",
+        "weight": 4.9902
+      },
+      {
+        "feature": "word_tfidf__fruit oil",
+        "weight": 4.9414
+      },
+      {
+        "feature": "word_tfidf__propolis",
+        "weight": 4.8592
+      },
+      {
+        "feature": "word_tfidf__dimethiconol",
+        "weight": 4.7602
+      },
+      {
+        "feature": "word_tfidf__stearoyl glutamate",
+        "weight": 4.6466
+      },
+      {
+        "feature": "word_tfidf__dactylifera seed",
+        "weight": 4.6356
+      },
+      {
+        "feature": "word_tfidf__collagen",
+        "weight": 4.574
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__stem",
+        "weight": -1.9972
+      },
+      {
+        "feature": "word_tfidf__culture",
+        "weight": -1.9061
+      },
+      {
+        "feature": "word_tfidf__culture extract",
+        "weight": -1.8622
+      },
+      {
+        "feature": "word_tfidf__dactylifera fruit",
+        "weight": -1.7713
+      },
+      {
+        "feature": "word_tfidf__armeniaca fruit",
+        "weight": -1.7389
+      },
+      {
+        "feature": "word_tfidf__hydrolyzed",
+        "weight": -1.7384
+      },
+      {
+        "feature": "word_tfidf__purpurea flower",
+        "weight": -1.7267
+      },
+      {
+        "feature": "word_tfidf__powder",
+        "weight": -1.7136
+      },
+      {
+        "feature": "word_tfidf__root extract",
+        "weight": -1.7131
+      },
+      {
+        "feature": "word_tfidf__callus",
+        "weight": -1.6887
+      }
+    ]
+  },
+  "NAIL CONDITIONING": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__calcium zinc",
+        "weight": 5.6846
+      },
+      {
+        "feature": "word_tfidf__polysilsesquioxane",
+        "weight": 5.3953
+      },
+      {
+        "feature": "word_tfidf__angustifolia root",
+        "weight": 5.2811
+      },
+      {
+        "feature": "word_tfidf__acetaldehyde",
+        "weight": 5.0901
+      },
+      {
+        "feature": "word_tfidf__dicapryl",
+        "weight": 4.8033
+      },
+      {
+        "feature": "word_tfidf__fructose",
+        "weight": 4.7
+      },
+      {
+        "feature": "word_tfidf__dihydroxy",
+        "weight": 4.6978
+      },
+      {
+        "feature": "word_tfidf__hydroxyethyl",
+        "weight": 4.6497
+      },
+      {
+        "feature": "word_tfidf__dimethacrylate",
+        "weight": 4.6305
+      },
+      {
+        "feature": "word_tfidf__lactone",
+        "weight": 4.6144
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__acrylates",
+        "weight": -2.4493
+      },
+      {
+        "feature": "word_tfidf__acetal",
+        "weight": -2.2735
+      },
+      {
+        "feature": "word_tfidf__crosspolymer",
+        "weight": -2.1739
+      },
+      {
+        "feature": "word_tfidf__methacrylate",
+        "weight": -1.9244
+      },
+      {
+        "feature": "word_tfidf__fruit extract",
+        "weight": -1.8899
+      },
+      {
+        "feature": "word_tfidf__methacrylate copolymer",
+        "weight": -1.8258
+      },
+      {
+        "feature": "word_tfidf__acrylate copolymer",
+        "weight": -1.7904
+      },
+      {
+        "feature": "char_tfidf__late/",
+        "weight": -1.7864
+      },
+      {
+        "feature": "word_tfidf__bis hema",
+        "weight": -1.7767
+      },
+      {
+        "feature": "word_tfidf__acrylate poly",
+        "weight": -1.7238
+      }
+    ]
+  },
+  "OPACIFYING": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__methyl methacrylate",
+        "weight": 7.0746
+      },
+      {
+        "feature": "word_tfidf__lactyl",
+        "weight": 6.7325
+      },
+      {
+        "feature": "word_tfidf__glyceryl diisostearate",
+        "weight": 6.0312
+      },
+      {
+        "feature": "word_tfidf__cellulose",
+        "weight": 5.4779
+      },
+      {
+        "feature": "word_tfidf__glycol",
+        "weight": 4.9149
+      },
+      {
+        "feature": "word_tfidf__hydrogenated shea",
+        "weight": 4.8471
+      },
+      {
+        "feature": "word_tfidf__boron",
+        "weight": 4.761
+      },
+      {
+        "feature": "word_tfidf__calcium carbonate",
+        "weight": 4.6594
+      },
+      {
+        "feature": "word_tfidf__stearamide",
+        "weight": 4.5659
+      },
+      {
+        "feature": "word_tfidf__sodium acrylates",
+        "weight": 4.5312
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__extract",
+        "weight": -3.3258
+      },
+      {
+        "feature": "word_tfidf__peg",
+        "weight": -3.1277
+      },
+      {
+        "feature": "word_tfidf__olive oil",
+        "weight": -2.6538
+      },
+      {
+        "feature": "word_tfidf__silicates",
+        "weight": -2.5757
+      },
+      {
+        "feature": "word_tfidf__isostearyl",
+        "weight": -2.5545
+      },
+      {
+        "feature": "word_tfidf__dea",
+        "weight": -2.5206
+      },
+      {
+        "feature": "word_tfidf__calcium magnesium",
+        "weight": -2.4921
+      },
+      {
+        "feature": "char_tfidf__ pe",
+        "weight": -2.3274
+      },
+      {
+        "feature": "word_tfidf__mea",
+        "weight": -2.288
+      },
+      {
+        "feature": "char_tfidf__yl ",
+        "weight": -2.2461
+      }
+    ]
+  },
+  "ORAL CARE": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__aluminum magnesium",
+        "weight": 5.4467
+      },
+      {
+        "feature": "word_tfidf__picolinate",
+        "weight": 5.4035
+      },
+      {
+        "feature": "word_tfidf__nitrate",
+        "weight": 5.1927
+      },
+      {
+        "feature": "word_tfidf__officinalis leaf",
+        "weight": 4.8427
+      },
+      {
+        "feature": "word_tfidf__magnesium oxide",
+        "weight": 4.7427
+      },
+      {
+        "feature": "word_tfidf__bicarbonate",
+        "weight": 4.7389
+      },
+      {
+        "feature": "word_tfidf__piper",
+        "weight": 4.7244
+      },
+      {
+        "feature": "word_tfidf__glycerin",
+        "weight": 4.5927
+      },
+      {
+        "feature": "word_tfidf__chlorhexidine",
+        "weight": 4.5904
+      },
+      {
+        "feature": "word_tfidf__hydrofluoride",
+        "weight": 4.5253
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__viridis leaf",
+        "weight": -2.8682
+      },
+      {
+        "feature": "word_tfidf__water",
+        "weight": -2.4928
+      },
+      {
+        "feature": "char_tfidf__yl ",
+        "weight": -2.359
+      },
+      {
+        "feature": "word_tfidf__extract",
+        "weight": -2.3457
+      },
+      {
+        "feature": "word_tfidf__disodium",
+        "weight": -2.2356
+      },
+      {
+        "feature": "word_tfidf__powder",
+        "weight": -2.1581
+      },
+      {
+        "feature": "char_tfidf__ hy",
+        "weight": -1.8485
+      },
+      {
+        "feature": "word_tfidf__seed extract",
+        "weight": -1.8388
+      },
+      {
+        "feature": "word_tfidf__oil",
+        "weight": -1.8013
+      },
+      {
+        "feature": "char_tfidf__ hyd",
+        "weight": -1.6935
+      }
+    ]
+  },
+  "OXIDISING": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__peroxide",
+        "weight": 7.7791
+      },
+      {
+        "feature": "word_tfidf__benzenesulfonate",
+        "weight": 5.869
+      },
+      {
+        "feature": "word_tfidf__chlorate",
+        "weight": 5.6517
+      },
+      {
+        "feature": "word_tfidf__potassium",
+        "weight": 5.191
+      },
+      {
+        "feature": "word_tfidf__ammonium",
+        "weight": 4.7939
+      },
+      {
+        "feature": "char_tfidf__per",
+        "weight": 4.2283
+      },
+      {
+        "feature": "char_tfidf__ per",
+        "weight": 4.0869
+      },
+      {
+        "feature": "word_tfidf__persulfate",
+        "weight": 4.0136
+      },
+      {
+        "feature": "word_tfidf__lindera erythrocarpa",
+        "weight": 3.555
+      },
+      {
+        "feature": "word_tfidf__erythrocarpa",
+        "weight": 3.555
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__borate",
+        "weight": -1.1891
+      },
+      {
+        "feature": "word_tfidf__sulfate",
+        "weight": -1.0631
+      },
+      {
+        "feature": "word_tfidf__oxide",
+        "weight": -0.8821
+      },
+      {
+        "feature": "word_tfidf__phytoplacenta extract",
+        "weight": -0.6894
+      },
+      {
+        "feature": "word_tfidf__benzoate",
+        "weight": -0.6823
+      },
+      {
+        "feature": "word_tfidf__phytoplacenta",
+        "weight": -0.6822
+      },
+      {
+        "feature": "char_tfidf__lat",
+        "weight": -0.6119
+      },
+      {
+        "feature": "word_tfidf__root",
+        "weight": -0.6113
+      },
+      {
+        "feature": "char_tfidf__late",
+        "weight": -0.6002
+      },
+      {
+        "feature": "word_tfidf__leaf",
+        "weight": -0.5905
+      }
+    ]
+  },
+  "PERFUMING": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__herb",
+        "weight": 5.6992
+      },
+      {
+        "feature": "word_tfidf__glyceryl oleate",
+        "weight": 4.7094
+      },
+      {
+        "feature": "char_tfidf__al ",
+        "weight": 4.2077
+      },
+      {
+        "feature": "char_tfidf__ol ",
+        "weight": 4.0675
+      },
+      {
+        "feature": "word_tfidf__herb extract",
+        "weight": 3.9601
+      },
+      {
+        "feature": "char_tfidf__le ",
+        "weight": 3.7494
+      },
+      {
+        "feature": "char_tfidf__ 2-",
+        "weight": 3.7292
+      },
+      {
+        "feature": "word_tfidf__oil hydrogenated",
+        "weight": 3.5962
+      },
+      {
+        "feature": "word_tfidf__formate",
+        "weight": 3.5844
+      },
+      {
+        "feature": "word_tfidf__glycerin",
+        "weight": 3.5619
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__extract",
+        "weight": -6.4852
+      },
+      {
+        "feature": "word_tfidf__peg",
+        "weight": -3.6562
+      },
+      {
+        "feature": "char_tfidf__ami",
+        "weight": -3.1332
+      },
+      {
+        "feature": "char_tfidf__oly",
+        "weight": -2.8154
+      },
+      {
+        "feature": "word_tfidf__flower cera",
+        "weight": -2.7814
+      },
+      {
+        "feature": "word_tfidf__powder",
+        "weight": -2.7168
+      },
+      {
+        "feature": "word_tfidf__cyclohexylpentanol",
+        "weight": -2.7062
+      },
+      {
+        "feature": "word_tfidf__paradisi fruit",
+        "weight": -2.685
+      },
+      {
+        "feature": "char_tfidf__amin",
+        "weight": -2.6181
+      },
+      {
+        "feature": "word_tfidf__copolymer",
+        "weight": -2.6059
+      }
+    ]
+  },
+  "PLASTICISER": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__distearyl ether",
+        "weight": 5.924
+      },
+      {
+        "feature": "word_tfidf__tosylamide",
+        "weight": 5.4842
+      },
+      {
+        "feature": "word_tfidf__ppg 26",
+        "weight": 4.8162
+      },
+      {
+        "feature": "word_tfidf__polyurethane",
+        "weight": 4.7284
+      },
+      {
+        "feature": "word_tfidf__adipate",
+        "weight": 4.5906
+      },
+      {
+        "feature": "word_tfidf__dibenzoate",
+        "weight": 4.5566
+      },
+      {
+        "feature": "word_tfidf__tocopheryl ether",
+        "weight": 4.3544
+      },
+      {
+        "feature": "word_tfidf__benzyl laurate",
+        "weight": 4.3033
+      },
+      {
+        "feature": "word_tfidf__diethylene glycol",
+        "weight": 4.2723
+      },
+      {
+        "feature": "word_tfidf__copolymer",
+        "weight": 4.2685
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__peg phthalate",
+        "weight": -2.5001
+      },
+      {
+        "feature": "word_tfidf__glyceryl",
+        "weight": -2.1151
+      },
+      {
+        "feature": "word_tfidf__ipdi",
+        "weight": -2.0397
+      },
+      {
+        "feature": "word_tfidf__castor oil",
+        "weight": -2.0221
+      },
+      {
+        "feature": "word_tfidf__isobutyl",
+        "weight": -1.9035
+      },
+      {
+        "feature": "word_tfidf__extract",
+        "weight": -1.7995
+      },
+      {
+        "feature": "word_tfidf__dimer",
+        "weight": -1.7649
+      },
+      {
+        "feature": "word_tfidf__dihexyldecyl",
+        "weight": -1.7547
+      },
+      {
+        "feature": "word_tfidf__sodium",
+        "weight": -1.7254
+      },
+      {
+        "feature": "word_tfidf__decyl",
+        "weight": -1.7124
+      }
+    ]
+  },
+  "PRESERVATIVE": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__benzoate",
+        "weight": 5.4398
+      },
+      {
+        "feature": "word_tfidf__sesquicaprylate",
+        "weight": 5.355
+      },
+      {
+        "feature": "word_tfidf__cresols",
+        "weight": 4.7428
+      },
+      {
+        "feature": "word_tfidf__salicylate",
+        "weight": 4.6018
+      },
+      {
+        "feature": "word_tfidf__propionate",
+        "weight": 4.5733
+      },
+      {
+        "feature": "word_tfidf__hydantoin",
+        "weight": 4.5516
+      },
+      {
+        "feature": "word_tfidf__sorbate",
+        "weight": 4.3149
+      },
+      {
+        "feature": "word_tfidf__olamine",
+        "weight": 4.3045
+      },
+      {
+        "feature": "word_tfidf__zinc",
+        "weight": 4.1215
+      },
+      {
+        "feature": "word_tfidf__chlorhexidine",
+        "weight": 4.0798
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "char_tfidf__yl ",
+        "weight": -3.4466
+      },
+      {
+        "feature": "word_tfidf__benzyl",
+        "weight": -3.013
+      },
+      {
+        "feature": "word_tfidf__peg",
+        "weight": -2.1846
+      },
+      {
+        "feature": "word_tfidf__extract",
+        "weight": -1.9136
+      },
+      {
+        "feature": "char_tfidf__ di",
+        "weight": -1.6889
+      },
+      {
+        "feature": "word_tfidf__amyl",
+        "weight": -1.582
+      },
+      {
+        "feature": "word_tfidf__undecylenoyl",
+        "weight": -1.5477
+      },
+      {
+        "feature": "char_tfidf__dim",
+        "weight": -1.4947
+      },
+      {
+        "feature": "word_tfidf__denatonium",
+        "weight": -1.4613
+      },
+      {
+        "feature": "word_tfidf__chitosan",
+        "weight": -1.4494
+      }
+    ]
+  },
+  "PROPELLANT": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__ethane",
+        "weight": 5.6417
+      },
+      {
+        "feature": "word_tfidf__dimethyl ether",
+        "weight": 5.4299
+      },
+      {
+        "feature": "char_tfidf__ buta",
+        "weight": 4.3994
+      },
+      {
+        "feature": "char_tfidf__ane ",
+        "weight": 4.2325
+      },
+      {
+        "feature": "char_tfidf__troge",
+        "weight": 3.7396
+      },
+      {
+        "feature": "char_tfidf__itrog",
+        "weight": 3.7396
+      },
+      {
+        "feature": "char_tfidf__trog",
+        "weight": 3.7396
+      },
+      {
+        "feature": "word_tfidf__hydrofluorocarbon",
+        "weight": 3.7367
+      },
+      {
+        "feature": "word_tfidf__hydrochlorofluorocarbon",
+        "weight": 3.7137
+      },
+      {
+        "feature": "char_tfidf__tane ",
+        "weight": 3.6128
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__copolymer",
+        "weight": -1.3349
+      },
+      {
+        "feature": "word_tfidf__peg",
+        "weight": -1.33
+      },
+      {
+        "feature": "word_tfidf__methyl",
+        "weight": -1.3063
+      },
+      {
+        "feature": "word_tfidf__extract",
+        "weight": -1.2739
+      },
+      {
+        "feature": "word_tfidf__ethyl",
+        "weight": -1.0892
+      },
+      {
+        "feature": "word_tfidf__ppg",
+        "weight": -1.0123
+      },
+      {
+        "feature": "word_tfidf__peg ppg",
+        "weight": -0.8894
+      },
+      {
+        "feature": "word_tfidf__fiber",
+        "weight": -0.8214
+      },
+      {
+        "feature": "char_tfidf__ine ",
+        "weight": -0.7415
+      },
+      {
+        "feature": "char_tfidf__ine",
+        "weight": -0.7296
+      }
+    ]
+  },
+  "REDUCING": {
+    "top_positive_features": [
+      {
+        "feature": "char_tfidf__thio",
+        "weight": 5.7996
+      },
+      {
+        "feature": "char_tfidf__hio",
+        "weight": 5.6092
+      },
+      {
+        "feature": "word_tfidf__tocopheryl phosphate",
+        "weight": 5.3034
+      },
+      {
+        "feature": "word_tfidf__hexapeptide 22",
+        "weight": 5.2537
+      },
+      {
+        "feature": "word_tfidf__histidine",
+        "weight": 5.2454
+      },
+      {
+        "feature": "word_tfidf__oxymethylene",
+        "weight": 5.221
+      },
+      {
+        "feature": "word_tfidf__30",
+        "weight": 5.105
+      },
+      {
+        "feature": "word_tfidf__hydrolyzed saccharomyces",
+        "weight": 4.85
+      },
+      {
+        "feature": "word_tfidf__polypeptide 60",
+        "weight": 4.8243
+      },
+      {
+        "feature": "word_tfidf__glutathione",
+        "weight": 4.5095
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__sulfide",
+        "weight": -1.5084
+      },
+      {
+        "feature": "word_tfidf__dna",
+        "weight": -1.4794
+      },
+      {
+        "feature": "word_tfidf__sulfate",
+        "weight": -1.4669
+      },
+      {
+        "feature": "char_tfidf__ate",
+        "weight": -1.3823
+      },
+      {
+        "feature": "word_tfidf__butyl",
+        "weight": -1.3671
+      },
+      {
+        "feature": "word_tfidf__hexapeptide 30",
+        "weight": -1.3619
+      },
+      {
+        "feature": "word_tfidf__acetyl octapeptide",
+        "weight": -1.2589
+      },
+      {
+        "feature": "word_tfidf__diammonium",
+        "weight": -1.2032
+      },
+      {
+        "feature": "char_tfidf__ate ",
+        "weight": -1.1992
+      },
+      {
+        "feature": "word_tfidf__decapeptide",
+        "weight": -1.1987
+      }
+    ]
+  },
+  "REFATTING": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__soybean palmitate",
+        "weight": 5.7816
+      },
+      {
+        "feature": "word_tfidf__ditallow",
+        "weight": 5.3782
+      },
+      {
+        "feature": "word_tfidf__stearyl",
+        "weight": 5.2016
+      },
+      {
+        "feature": "word_tfidf__soy",
+        "weight": 4.8215
+      },
+      {
+        "feature": "char_tfidf__ual",
+        "weight": 4.7929
+      },
+      {
+        "feature": "char_tfidf__qual",
+        "weight": 4.7929
+      },
+      {
+        "feature": "word_tfidf__oil decyl",
+        "weight": 4.3334
+      },
+      {
+        "feature": "char_tfidf__squa",
+        "weight": 4.2995
+      },
+      {
+        "feature": "char_tfidf__ sq",
+        "weight": 4.2995
+      },
+      {
+        "feature": "char_tfidf__ squa",
+        "weight": 4.2995
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__soy sterol",
+        "weight": -2.4014
+      },
+      {
+        "feature": "word_tfidf__hydrogenated",
+        "weight": -1.2776
+      },
+      {
+        "feature": "char_tfidf__ed ",
+        "weight": -1.1289
+      },
+      {
+        "feature": "char_tfidf__ate",
+        "weight": -1.0874
+      },
+      {
+        "feature": "word_tfidf__oil peg",
+        "weight": -1.0758
+      },
+      {
+        "feature": "word_tfidf__hydrogenated tallow",
+        "weight": -1.0317
+      },
+      {
+        "feature": "word_tfidf__peg 10",
+        "weight": -1.028
+      },
+      {
+        "feature": "word_tfidf__dilinoleic",
+        "weight": -1.0113
+      },
+      {
+        "feature": "word_tfidf__dilinoleic acid",
+        "weight": -1.0113
+      },
+      {
+        "feature": "word_tfidf__hydrolyzed",
+        "weight": -0.994
+      }
+    ]
+  },
+  "REFRESHING": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__nigra flower",
+        "weight": 5.1315
+      },
+      {
+        "feature": "word_tfidf__mentha",
+        "weight": 5.0559
+      },
+      {
+        "feature": "word_tfidf__polygala",
+        "weight": 4.8237
+      },
+      {
+        "feature": "word_tfidf__majus flower",
+        "weight": 4.3947
+      },
+      {
+        "feature": "word_tfidf__origanum",
+        "weight": 4.3598
+      },
+      {
+        "feature": "word_tfidf__tilia cordata",
+        "weight": 4.1902
+      },
+      {
+        "feature": "word_tfidf__mentha arvensis",
+        "weight": 3.6668
+      },
+      {
+        "feature": "word_tfidf__odorata",
+        "weight": 3.636
+      },
+      {
+        "feature": "word_tfidf__laurus",
+        "weight": 3.6085
+      },
+      {
+        "feature": "word_tfidf__laurus nobilis",
+        "weight": 3.6085
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__herb",
+        "weight": -3.1145
+      },
+      {
+        "feature": "word_tfidf__cordata flower",
+        "weight": -2.4347
+      },
+      {
+        "feature": "word_tfidf__millefolium flower",
+        "weight": -2.3318
+      },
+      {
+        "feature": "word_tfidf__herb extract",
+        "weight": -2.064
+      },
+      {
+        "feature": "word_tfidf__leaf water",
+        "weight": -1.939
+      },
+      {
+        "feature": "word_tfidf__flower water",
+        "weight": -1.8379
+      },
+      {
+        "feature": "word_tfidf__stem water",
+        "weight": -1.7791
+      },
+      {
+        "feature": "word_tfidf__fruit",
+        "weight": -1.5229
+      },
+      {
+        "feature": "word_tfidf__piperita flower",
+        "weight": -1.3974
+      },
+      {
+        "feature": "word_tfidf__herb oil",
+        "weight": -1.3721
+      }
+    ]
+  },
+  "SKIN CONDITIONING": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__dimethicone peg",
+        "weight": 4.4657
+      },
+      {
+        "feature": "word_tfidf__ppg ceteth",
+        "weight": 3.3365
+      },
+      {
+        "feature": "word_tfidf__disodium c12",
+        "weight": 3.3178
+      },
+      {
+        "feature": "word_tfidf__ether dimethicone",
+        "weight": 3.1815
+      },
+      {
+        "feature": "word_tfidf__ipdi peg",
+        "weight": 3.0674
+      },
+      {
+        "feature": "word_tfidf__ceteth stearate",
+        "weight": 3.0179
+      },
+      {
+        "feature": "word_tfidf__methyl glucose",
+        "weight": 3.011
+      },
+      {
+        "feature": "word_tfidf__dimethyl ether",
+        "weight": 2.9777
+      },
+      {
+        "feature": "word_tfidf__dimethicone methacrylate",
+        "weight": 2.9452
+      },
+      {
+        "feature": "word_tfidf__cyclohexylpentanol",
+        "weight": 2.8784
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__leaf oil",
+        "weight": -4.6681
+      },
+      {
+        "feature": "word_tfidf__extract ferment",
+        "weight": -3.8055
+      },
+      {
+        "feature": "word_tfidf__herb",
+        "weight": -3.8037
+      },
+      {
+        "feature": "char_tfidf__ peg-",
+        "weight": -3.6008
+      },
+      {
+        "feature": "word_tfidf__extract acetylated",
+        "weight": -3.1837
+      },
+      {
+        "feature": "word_tfidf__ci",
+        "weight": -3.1549
+      },
+      {
+        "feature": "word_tfidf__leaf cell",
+        "weight": -3.1381
+      },
+      {
+        "feature": "char_tfidf__ pe",
+        "weight": -3.0562
+      },
+      {
+        "feature": "word_tfidf__peg",
+        "weight": -2.9402
+      },
+      {
+        "feature": "char_tfidf__al ",
+        "weight": -2.7784
+      }
+    ]
+  },
+  "SKIN PROTECTING": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__peg phosphate",
+        "weight": 5.4845
+      },
+      {
+        "feature": "word_tfidf__cell extract",
+        "weight": 4.7053
+      },
+      {
+        "feature": "word_tfidf__stearyl methicone",
+        "weight": 4.3018
+      },
+      {
+        "feature": "word_tfidf__methylseleno",
+        "weight": 4.1199
+      },
+      {
+        "feature": "char_tfidf__oyl",
+        "weight": 3.9923
+      },
+      {
+        "feature": "word_tfidf__rice starch",
+        "weight": 3.9917
+      },
+      {
+        "feature": "word_tfidf__allantoin",
+        "weight": 3.9893
+      },
+      {
+        "feature": "word_tfidf__hydroxide oxide",
+        "weight": 3.7793
+      },
+      {
+        "feature": "word_tfidf__cyclohexylpentanol",
+        "weight": 3.7746
+      },
+      {
+        "feature": "word_tfidf__callus",
+        "weight": 3.7664
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__root ferment",
+        "weight": -3.1766
+      },
+      {
+        "feature": "word_tfidf__ferment extract",
+        "weight": -3.1504
+      },
+      {
+        "feature": "word_tfidf__leaf oil",
+        "weight": -3.0571
+      },
+      {
+        "feature": "word_tfidf__myristoyl",
+        "weight": -2.9804
+      },
+      {
+        "feature": "word_tfidf__hydrolyzed rice",
+        "weight": -2.824
+      },
+      {
+        "feature": "word_tfidf__protein",
+        "weight": -2.596
+      },
+      {
+        "feature": "word_tfidf__ferment lysate",
+        "weight": -2.3622
+      },
+      {
+        "feature": "word_tfidf__peg",
+        "weight": -2.3366
+      },
+      {
+        "feature": "word_tfidf__phytosphingosine",
+        "weight": -2.2746
+      },
+      {
+        "feature": "word_tfidf__ginseng meristem",
+        "weight": -2.2123
+      }
+    ]
+  },
+  "SMOOTHING": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__vesiculosus extract",
+        "weight": 6.0948
+      },
+      {
+        "feature": "word_tfidf__gratissima fruit",
+        "weight": 5.7648
+      },
+      {
+        "feature": "word_tfidf__elastin",
+        "weight": 5.6568
+      },
+      {
+        "feature": "word_tfidf__planifolia fruit",
+        "weight": 5.557
+      },
+      {
+        "feature": "word_tfidf__bombycis leaf",
+        "weight": 5.4801
+      },
+      {
+        "feature": "word_tfidf__ditridecyl",
+        "weight": 4.4866
+      },
+      {
+        "feature": "word_tfidf__iodized",
+        "weight": 4.3476
+      },
+      {
+        "feature": "word_tfidf__serrata resin",
+        "weight": 4.2317
+      },
+      {
+        "feature": "word_tfidf__cera",
+        "weight": 4.1777
+      },
+      {
+        "feature": "word_tfidf__dipentaerythrityl hexahydroxystearate",
+        "weight": 4.0139
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__triethoxycaprylylsilane",
+        "weight": -2.5302
+      },
+      {
+        "feature": "word_tfidf__oil",
+        "weight": -1.9878
+      },
+      {
+        "feature": "word_tfidf__hydrolyzed elastin",
+        "weight": -1.5665
+      },
+      {
+        "feature": "word_tfidf__flower",
+        "weight": -1.4009
+      },
+      {
+        "feature": "word_tfidf__methyl",
+        "weight": -1.3963
+      },
+      {
+        "feature": "word_tfidf__water",
+        "weight": -1.3434
+      },
+      {
+        "feature": "word_tfidf__stem extract",
+        "weight": -1.3131
+      },
+      {
+        "feature": "word_tfidf__stem",
+        "weight": -1.2999
+      },
+      {
+        "feature": "word_tfidf__fruit water",
+        "weight": -1.2829
+      },
+      {
+        "feature": "word_tfidf__sativa bran",
+        "weight": -1.268
+      }
+    ]
+  },
+  "SOLVENT": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__benzyl laurate",
+        "weight": 7.0666
+      },
+      {
+        "feature": "char_tfidf__ me",
+        "weight": 5.4507
+      },
+      {
+        "feature": "char_tfidf__ane ",
+        "weight": 4.8351
+      },
+      {
+        "feature": "word_tfidf__pentaisostearate",
+        "weight": 4.8124
+      },
+      {
+        "feature": "word_tfidf__steardimonium",
+        "weight": 4.7503
+      },
+      {
+        "feature": "word_tfidf__acryloyloxy",
+        "weight": 4.6023
+      },
+      {
+        "feature": "word_tfidf__sebacate",
+        "weight": 4.5585
+      },
+      {
+        "feature": "char_tfidf__ane",
+        "weight": 4.5523
+      },
+      {
+        "feature": "word_tfidf__glycereth lactate",
+        "weight": 4.5491
+      },
+      {
+        "feature": "word_tfidf__phenylpropanol",
+        "weight": 4.506
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__dimethicone",
+        "weight": -5.1871
+      },
+      {
+        "feature": "word_tfidf__extract",
+        "weight": -3.6587
+      },
+      {
+        "feature": "char_tfidf__ole",
+        "weight": -3.0996
+      },
+      {
+        "feature": "char_tfidf__5m ",
+        "weight": -2.792
+      },
+      {
+        "feature": "char_tfidf__ine ",
+        "weight": -2.588
+      },
+      {
+        "feature": "char_tfidf__min",
+        "weight": -2.5521
+      },
+      {
+        "feature": "word_tfidf__acid",
+        "weight": -2.5145
+      },
+      {
+        "feature": "word_tfidf__trimethylolpropane",
+        "weight": -2.4907
+      },
+      {
+        "feature": "word_tfidf__sodium",
+        "weight": -2.4184
+      },
+      {
+        "feature": "word_tfidf__glycerides",
+        "weight": -2.3958
+      }
+    ]
+  },
+  "SOOTHING": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__allantoin",
+        "weight": 6.1659
+      },
+      {
+        "feature": "word_tfidf__regia leaf",
+        "weight": 6.0358
+      },
+      {
+        "feature": "word_tfidf__nitrate",
+        "weight": 5.787
+      },
+      {
+        "feature": "word_tfidf__ononis",
+        "weight": 5.2163
+      },
+      {
+        "feature": "word_tfidf__nigra flower",
+        "weight": 5.2159
+      },
+      {
+        "feature": "word_tfidf__picolinate",
+        "weight": 5.1361
+      },
+      {
+        "feature": "word_tfidf__orchis",
+        "weight": 5.1208
+      },
+      {
+        "feature": "word_tfidf__pyrophosphate",
+        "weight": 5.0813
+      },
+      {
+        "feature": "word_tfidf__jojoba esters",
+        "weight": 5.0288
+      },
+      {
+        "feature": "word_tfidf__gratissima fruit",
+        "weight": 4.8858
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__millefolium flower",
+        "weight": -2.685
+      },
+      {
+        "feature": "word_tfidf__powder",
+        "weight": -2.5098
+      },
+      {
+        "feature": "word_tfidf__virginiana bark",
+        "weight": -2.2393
+      },
+      {
+        "feature": "word_tfidf__cordata flower",
+        "weight": -2.1159
+      },
+      {
+        "feature": "word_tfidf__seed",
+        "weight": -2.0762
+      },
+      {
+        "feature": "word_tfidf__virginiana leaf",
+        "weight": -1.8437
+      },
+      {
+        "feature": "word_tfidf__leaf water",
+        "weight": -1.7954
+      },
+      {
+        "feature": "word_tfidf__flower oil",
+        "weight": -1.7664
+      },
+      {
+        "feature": "word_tfidf__juice",
+        "weight": -1.712
+      },
+      {
+        "feature": "word_tfidf__officinalis leaf",
+        "weight": -1.6847
+      }
+    ]
+  },
+  "STABILISING": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__dimethoxyphenyl",
+        "weight": 6.0928
+      },
+      {
+        "feature": "word_tfidf__cetearate",
+        "weight": 5.9648
+      },
+      {
+        "feature": "word_tfidf__beeswax",
+        "weight": 5.9194
+      },
+      {
+        "feature": "word_tfidf__aminopropyltrisiloxane",
+        "weight": 5.7109
+      },
+      {
+        "feature": "word_tfidf__cholesterol",
+        "weight": 5.5077
+      },
+      {
+        "feature": "word_tfidf__dimethylaminobenzamidopropyl",
+        "weight": 5.3198
+      },
+      {
+        "feature": "word_tfidf__hydroxycetyl",
+        "weight": 5.317
+      },
+      {
+        "feature": "word_tfidf__methylene",
+        "weight": 5.3028
+      },
+      {
+        "feature": "word_tfidf__dimethicone crosspolymer",
+        "weight": 5.2373
+      },
+      {
+        "feature": "word_tfidf__coconut",
+        "weight": 5.1369
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__benzophenone",
+        "weight": -2.7055
+      },
+      {
+        "feature": "char_tfidf__yl ",
+        "weight": -2.3234
+      },
+      {
+        "feature": "word_tfidf__oil",
+        "weight": -2.1737
+      },
+      {
+        "feature": "word_tfidf__extract",
+        "weight": -1.9416
+      },
+      {
+        "feature": "word_tfidf__ppg",
+        "weight": -1.8947
+      },
+      {
+        "feature": "word_tfidf__polyacrylate crosspolymer",
+        "weight": -1.8883
+      },
+      {
+        "feature": "char_tfidf__late-",
+        "weight": -1.7041
+      },
+      {
+        "feature": "word_tfidf__sitosteryl sulfate",
+        "weight": -1.6982
+      },
+      {
+        "feature": "word_tfidf__coconut acid",
+        "weight": -1.6586
+      },
+      {
+        "feature": "char_tfidf__te-",
+        "weight": -1.6579
+      }
+    ]
+  },
+  "SURFACTANT": {
+    "top_positive_features": [
+      {
+        "feature": "char_tfidf__eth-",
+        "weight": 5.4587
+      },
+      {
+        "feature": "char_tfidf__th-",
+        "weight": 5.4587
+      },
+      {
+        "feature": "word_tfidf__hydrogenated dimer",
+        "weight": 4.2266
+      },
+      {
+        "feature": "word_tfidf__methicone crosspolymer",
+        "weight": 3.9879
+      },
+      {
+        "feature": "word_tfidf__poloxamer",
+        "weight": 3.9716
+      },
+      {
+        "feature": "word_tfidf__tea",
+        "weight": 3.8335
+      },
+      {
+        "feature": "word_tfidf__meroxapol",
+        "weight": 3.8157
+      },
+      {
+        "feature": "word_tfidf__polysorbate",
+        "weight": 3.6967
+      },
+      {
+        "feature": "word_tfidf__dihydrogenated tallow",
+        "weight": 3.6911
+      },
+      {
+        "feature": "word_tfidf__oil polyglyceryl",
+        "weight": 3.6817
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__ceteth stearate",
+        "weight": -4.2239
+      },
+      {
+        "feature": "word_tfidf__propionate",
+        "weight": -2.793
+      },
+      {
+        "feature": "word_tfidf__extract",
+        "weight": -2.7399
+      },
+      {
+        "feature": "word_tfidf__lanolin alcohol",
+        "weight": -2.5783
+      },
+      {
+        "feature": "word_tfidf__hydrolyzed corn",
+        "weight": -2.5746
+      },
+      {
+        "feature": "word_tfidf__15 glyceryl",
+        "weight": -2.5159
+      },
+      {
+        "feature": "word_tfidf__oil laurate",
+        "weight": -2.4266
+      },
+      {
+        "feature": "word_tfidf__hydroxypropyltrimonium hydrolyzed",
+        "weight": -2.4152
+      },
+      {
+        "feature": "word_tfidf__acetylated",
+        "weight": -2.4105
+      },
+      {
+        "feature": "word_tfidf__polyglyceryl oleate",
+        "weight": -2.3741
+      }
+    ]
+  },
+  "TONIC": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__pinus",
+        "weight": 4.7746
+      },
+      {
+        "feature": "word_tfidf__rosa",
+        "weight": 4.6017
+      },
+      {
+        "feature": "word_tfidf__naphthaldehyde",
+        "weight": 4.5843
+      },
+      {
+        "feature": "word_tfidf__maltol",
+        "weight": 4.5695
+      },
+      {
+        "feature": "word_tfidf__flower water",
+        "weight": 4.5241
+      },
+      {
+        "feature": "word_tfidf__avellana leaf",
+        "weight": 4.418
+      },
+      {
+        "feature": "word_tfidf__theophylline",
+        "weight": 4.4177
+      },
+      {
+        "feature": "word_tfidf__echinacea",
+        "weight": 4.416
+      },
+      {
+        "feature": "word_tfidf__valerolactone",
+        "weight": 4.2469
+      },
+      {
+        "feature": "word_tfidf__ginseng root",
+        "weight": 4.2348
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__piperita leaf",
+        "weight": -3.0988
+      },
+      {
+        "feature": "word_tfidf__stem water",
+        "weight": -2.4901
+      },
+      {
+        "feature": "word_tfidf__millefolium flower",
+        "weight": -2.4652
+      },
+      {
+        "feature": "word_tfidf__seed",
+        "weight": -2.4418
+      },
+      {
+        "feature": "word_tfidf__herb",
+        "weight": -2.4265
+      },
+      {
+        "feature": "word_tfidf__powder",
+        "weight": -2.2932
+      },
+      {
+        "feature": "word_tfidf__officinale extract",
+        "weight": -2.2279
+      },
+      {
+        "feature": "word_tfidf__papaya fruit",
+        "weight": -2.2251
+      },
+      {
+        "feature": "word_tfidf__limon leaf",
+        "weight": -2.1685
+      },
+      {
+        "feature": "word_tfidf__myrrha resin",
+        "weight": -2.1628
+      }
+    ]
+  },
+  "UV ABSORBER": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__95",
+        "weight": 5.6717
+      },
+      {
+        "feature": "word_tfidf__calcium zinc",
+        "weight": 5.4748
+      },
+      {
+        "feature": "word_tfidf__paba",
+        "weight": 5.0307
+      },
+      {
+        "feature": "word_tfidf__benzophenone",
+        "weight": 4.9851
+      },
+      {
+        "feature": "word_tfidf__antarctica",
+        "weight": 4.8247
+      },
+      {
+        "feature": "word_tfidf__cysteinate",
+        "weight": 4.6395
+      },
+      {
+        "feature": "word_tfidf__manganese oxide",
+        "weight": 4.499
+      },
+      {
+        "feature": "word_tfidf__glycol salicylate",
+        "weight": 4.2619
+      },
+      {
+        "feature": "word_tfidf__26",
+        "weight": 4.2424
+      },
+      {
+        "feature": "char_tfidf__osal",
+        "weight": 4.191
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__extract",
+        "weight": -2.4197
+      },
+      {
+        "feature": "word_tfidf__acid",
+        "weight": -1.71
+      },
+      {
+        "feature": "word_tfidf__acetate",
+        "weight": -1.5047
+      },
+      {
+        "feature": "word_tfidf__demethoxycurcumin",
+        "weight": -1.4406
+      },
+      {
+        "feature": "word_tfidf__protein",
+        "weight": -1.3506
+      },
+      {
+        "feature": "char_tfidf__methy",
+        "weight": -1.3195
+      },
+      {
+        "feature": "char_tfidf__thi",
+        "weight": -1.3004
+      },
+      {
+        "feature": "char_tfidf__tat",
+        "weight": -1.3
+      },
+      {
+        "feature": "char_tfidf__tate",
+        "weight": -1.2756
+      },
+      {
+        "feature": "char_tfidf__tate ",
+        "weight": -1.2707
+      }
+    ]
+  },
+  "UV FILTER": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__dehydrocholesteryl",
+        "weight": 6.6606
+      },
+      {
+        "feature": "word_tfidf__camphor",
+        "weight": 4.5908
+      },
+      {
+        "feature": "word_tfidf__nicotinoyl octapeptide",
+        "weight": 4.4664
+      },
+      {
+        "feature": "word_tfidf__methoxydibenzoylmethane",
+        "weight": 4.1935
+      },
+      {
+        "feature": "word_tfidf__porphyra 334",
+        "weight": 4.1384
+      },
+      {
+        "feature": "word_tfidf__hexyl benzoate",
+        "weight": 4.0514
+      },
+      {
+        "feature": "word_tfidf__salicylate",
+        "weight": 3.9145
+      },
+      {
+        "feature": "word_tfidf__drometrizole",
+        "weight": 3.849
+      },
+      {
+        "feature": "word_tfidf__334",
+        "weight": 3.7864
+      },
+      {
+        "feature": "word_tfidf__peg",
+        "weight": 3.6894
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__ethyl",
+        "weight": -2.045
+      },
+      {
+        "feature": "word_tfidf__extract",
+        "weight": -1.4971
+      },
+      {
+        "feature": "char_tfidf__one-1",
+        "weight": -1.3428
+      },
+      {
+        "feature": "word_tfidf__methyl",
+        "weight": -1.3182
+      },
+      {
+        "feature": "word_tfidf__nicotinate",
+        "weight": -1.2717
+      },
+      {
+        "feature": "word_tfidf__propionate",
+        "weight": -1.2463
+      },
+      {
+        "feature": "word_tfidf__caffeoyl sh",
+        "weight": -1.244
+      },
+      {
+        "feature": "char_tfidf__e-1",
+        "weight": -1.2345
+      },
+      {
+        "feature": "char_tfidf__ne-1",
+        "weight": -1.1706
+      },
+      {
+        "feature": "word_tfidf__10",
+        "weight": -1.1497
+      }
+    ]
+  },
+  "VISCOSITY CONTROLLING": {
+    "top_positive_features": [
+      {
+        "feature": "word_tfidf__lauroyl lysine",
+        "weight": 5.2836
+      },
+      {
+        "feature": "word_tfidf__lactyl",
+        "weight": 5.2451
+      },
+      {
+        "feature": "word_tfidf__peg",
+        "weight": 4.8797
+      },
+      {
+        "feature": "word_tfidf__tallowamine oxide",
+        "weight": 4.8593
+      },
+      {
+        "feature": "word_tfidf__hydrolyzed soy",
+        "weight": 4.7757
+      },
+      {
+        "feature": "word_tfidf__oil isostearate",
+        "weight": 4.3952
+      },
+      {
+        "feature": "word_tfidf__83",
+        "weight": 4.361
+      },
+      {
+        "feature": "word_tfidf__ammonium sulfate",
+        "weight": 4.3258
+      },
+      {
+        "feature": "word_tfidf__pei",
+        "weight": 4.1552
+      },
+      {
+        "feature": "word_tfidf__hydroxypropyl starch",
+        "weight": 4.0958
+      }
+    ],
+    "top_negative_features": [
+      {
+        "feature": "word_tfidf__denat sd",
+        "weight": -7.3897
+      },
+      {
+        "feature": "word_tfidf__extract",
+        "weight": -3.942
+      },
+      {
+        "feature": "word_tfidf__methacrylate crosspolymer",
+        "weight": -3.6566
+      },
+      {
+        "feature": "word_tfidf__hydrogenated laneth",
+        "weight": -3.2976
+      },
+      {
+        "feature": "word_tfidf__dimethiconol",
+        "weight": -2.9397
+      },
+      {
+        "feature": "word_tfidf__dimethacrylate",
+        "weight": -2.8829
+      },
+      {
+        "feature": "word_tfidf__polyglyceryl",
+        "weight": -2.8425
+      },
+      {
+        "feature": "word_tfidf__va",
+        "weight": -2.7756
+      },
+      {
+        "feature": "word_tfidf__acrylate copolymer",
+        "weight": -2.734
+      },
+      {
+        "feature": "word_tfidf__peg hydrogenated",
+        "weight": -2.7016
+      }
+    ]
+  }
+}

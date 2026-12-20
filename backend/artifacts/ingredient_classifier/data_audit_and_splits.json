@@ -1,0 +1,620 @@
+{
+  "generated_at_utc": "2026-12-01T08:47:06.905340+00:00",
+  "raw_ml_record_count": 23742,
+  "corrupted_excluded_count": 16,
+  "corrupted_excluded_records": [
+    {
+      "normalized_name": "beeswax",
+      "inci_name": "BEESWAX",
+      "erroneous_functions": [
+        "BEESWAX ABSOLUTE (RIFM)",
+        "BEESWAX CONCRETE (RIFM)",
+        "BEESWAX",
+        "WHITE (APIS MELLIFERA L.) (RIFM)",
+        "BLEACHED BEESWAX",
+        "CERA ALBA (EU)",
+        "WHITE BEESWAX",
+        "WHITE WAX",
+        "YELLOW WAX"
+      ],
+      "source_rows": [
+        {
+          "source_file": "COSING_Ingredients-Fragrance.Inventory_v2.csv",
+          "row_number": 2472,
+          "cosing_ref_no": "92344"
+        }
+      ],
+      "exclusion_reason": "Upstream CosIng CSV column-shift corruption: Function column contains chemical description, IUPAC fragment, CAS number, or retirement note instead of legitimate CosIng cosmetic functions."
+    },
+    {
+      "normalized_name": "carbon black",
+      "inci_name": "CARBON BLACK",
+      "erroneous_functions": [
+        "CHANNEL BLACK",
+        "CI 77266",
+        "PIGMENT BLACK 6",
+        "PIGMENT BLACK 7"
+      ],
+      "source_rows": [
+        {
+          "source_file": "COSING_Ingredients-Fragrance.Inventory_v2.csv",
+          "row_number": 4023,
+          "cosing_ref_no": "92498"
+        }
+      ],
+      "exclusion_reason": "Upstream CosIng CSV column-shift corruption: Function column contains chemical description, IUPAC fragment, CAS number, or retirement note instead of legitimate CosIng cosmetic functions."
+    },
+    {
+      "normalized_name": "citrus limon peel wax",
+      "inci_name": "CITRUS LIMON PEEL WAX",
+      "erroneous_functions": [
+        "CITRUS LIMON (LEMON) PEEL WAX IS THE WAX OBTAINED FROM THE PEEL OF CITRUS LIMON"
+      ],
+      "source_rows": [
+        {
+          "source_file": "COSING_Ingredients-Fragrance.Inventory_v2.csv",
+          "row_number": 5244,
+          "cosing_ref_no": "92888"
+        }
+      ],
+      "exclusion_reason": "Upstream CosIng CSV column-shift corruption: Function column contains chemical description, IUPAC fragment, CAS number, or retirement note instead of legitimate CosIng cosmetic functions."
+    },
+    {
+      "normalized_name": "eremophila longifolia leaf extract",
+      "inci_name": "EREMOPHILA LONGIFOLIA LEAF EXTRACT",
+      "erroneous_functions": [
+        "EREMOPHILA LONGIFOLIA LEAF EXTRACT IS THE EXTRACT OF THE LEAVES OF EREMOPHILA LONGIFOLIA",
+        "MYOPORACEAE."
+      ],
+      "source_rows": [
+        {
+          "source_file": "COSING_Ingredients-Fragrance.Inventory_v2.csv",
+          "row_number": 7730,
+          "cosing_ref_no": "91317"
+        }
+      ],
+      "exclusion_reason": "Upstream CosIng CSV column-shift corruption: Function column contains chemical description, IUPAC fragment, CAS number, or retirement note instead of legitimate CosIng cosmetic functions."
+    },
+    {
+      "normalized_name": "eremophilia longifolia leaf extract",
+      "inci_name": "EREMOPHILIA LONGIFOLIA LEAF EXTRACT",
+      "erroneous_functions": [
+        "EREMOPHILA LONGIFOLIA LEAF EXTRACT IS THE EXTRACT OF THE LEAVES OF EREMOPHILA LONGIFOLIA."
+      ],
+      "source_rows": [
+        {
+          "source_file": "COSING_Ingredients-Fragrance.Inventory_v2.csv",
+          "row_number": 7733,
+          "cosing_ref_no": "91001"
+        }
+      ],
+      "exclusion_reason": "Upstream CosIng CSV column-shift corruption: Function column contains chemical description, IUPAC fragment, CAS number, or retirement note instead of legitimate CosIng cosmetic functions."
+    },
+    {
+      "normalized_name": "hc blue no. 18",
+      "inci_name": "HC BLUE NO. 18",
+      "erroneous_functions": [
+        "2",
+        "1-BENZISOTHIAZOLE-5-SULFONAMIDE",
+        "3-[(3-CHLORO-4-HYDROXYPHENYL)AZO]-",
+        "3-[(1E)-2-(3-CHLORO-4-HYDROXYPHENYL)DIAZENYL]-",
+        "3-[(E)-(3-CHLORO-4-HYDROXYPHENYL)DIAZENYL]-2"
+      ],
+      "source_rows": [
+        {
+          "source_file": "COSING_Ingredients-Fragrance.Inventory_v2.csv",
+          "row_number": 9169,
+          "cosing_ref_no": "91428"
+        }
+      ],
+      "exclusion_reason": "Upstream CosIng CSV column-shift corruption: Function column contains chemical description, IUPAC fragment, CAS number, or retirement note instead of legitimate CosIng cosmetic functions."
+    },
+    {
+      "normalized_name": "lauryl aspartic acid",
+      "inci_name": "LAURYL ASPARTIC ACID",
+      "erroneous_functions": [
+        "L-ASPARTIC ACID",
+        "N-DODECYL-",
+        "ASPARTIC ACID",
+        "DL-"
+      ],
+      "source_rows": [
+        {
+          "source_file": "COSING_Ingredients-Fragrance.Inventory_v2.csv",
+          "row_number": 11889,
+          "cosing_ref_no": "90257"
+        }
+      ],
+      "exclusion_reason": "Upstream CosIng CSV column-shift corruption: Function column contains chemical description, IUPAC fragment, CAS number, or retirement note instead of legitimate CosIng cosmetic functions."
+    },
+    {
+      "normalized_name": "liquiritin apioside",
+      "inci_name": "LIQUIRITIN APIOSIDE",
+      "erroneous_functions": [
+        "(2S)-2-[4-[(2S",
+        "3R",
+        "4S",
+        "5S",
+        "6R)-3-[(2R",
+        "3S",
+        "4S)-3",
+        "4-DIHYDROXY-4-(HYDROXYMETHYL)OXOLAN-2-YL]OXY-4",
+        "5-DIHYDROXY-6-(HYDROXYMETHYL)OXAN-2-YL]OXYPHENYL]-7-HYDROXY-2",
+        "3-DIHYDROCHROMEN-4-ONE"
+      ],
+      "source_rows": [
+        {
+          "source_file": "COSING_Ingredients-Fragrance.Inventory_v2.csv",
+          "row_number": 12235,
+          "cosing_ref_no": "93626"
+        }
+      ],
+      "exclusion_reason": "Upstream CosIng CSV column-shift corruption: Function column contains chemical description, IUPAC fragment, CAS number, or retirement note instead of legitimate CosIng cosmetic functions."
+    },
+    {
+      "normalized_name": "methyl ionones",
+      "inci_name": "METHYL IONONES",
+      "erroneous_functions": [
+        "7779-30-8"
+      ],
+      "source_rows": [
+        {
+          "source_file": "COSING_Ingredients-Fragrance.Inventory_v2.csv",
+          "row_number": 13107,
+          "cosing_ref_no": "93089"
+        }
+      ],
+      "exclusion_reason": "Upstream CosIng CSV column-shift corruption: Function column contains chemical description, IUPAC fragment, CAS number, or retirement note instead of legitimate CosIng cosmetic functions."
+    },
+    {
+      "normalized_name": "methylglucoside phosphate",
+      "inci_name": "METHYLGLUCOSIDE PHOSPHATE",
+      "erroneous_functions": [
+        "ALPHA.-D-GLUCOPYRANOSIDE",
+        "METHYL",
+        "6-(DIHYDROGEN PHOSPHATE)",
+        "MONO(DIHYDROGEN PHOSPHATE)",
+        "\\A-D-GLUCOPYRANOSIDE"
+      ],
+      "source_rows": [
+        {
+          "source_file": "COSING_Ingredients-Fragrance.Inventory_v2.csv",
+          "row_number": 13254,
+          "cosing_ref_no": "91811"
+        }
+      ],
+      "exclusion_reason": "Upstream CosIng CSV column-shift corruption: Function column contains chemical description, IUPAC fragment, CAS number, or retirement note instead of legitimate CosIng cosmetic functions."
+    },
+    {
+      "normalized_name": "orange 10",
+      "inci_name": "ORANGE 10",
+      "erroneous_functions": [
+        "D&C ORANGE NO. 10"
+      ],
+      "source_rows": [
+        {
+          "source_file": "COSING_Ingredients-Fragrance.Inventory_v2.csv",
+          "row_number": 14624,
+          "cosing_ref_no": "92363"
+        }
+      ],
+      "exclusion_reason": "Upstream CosIng CSV column-shift corruption: Function column contains chemical description, IUPAC fragment, CAS number, or retirement note instead of legitimate CosIng cosmetic functions."
+    },
+    {
+      "normalized_name": "palmitoyl oligopeptide",
+      "inci_name": "PALMITOYL OLIGOPEPTIDE",
+      "erroneous_functions": [
+        "RETIRED INCI NAME"
+      ],
+      "source_rows": [
+        {
+          "source_file": "COSING_Ingredients-Fragrance.Inventory_v2.csv",
+          "row_number": 15025,
+          "cosing_ref_no": "76992"
+        }
+      ],
+      "exclusion_reason": "Upstream CosIng CSV column-shift corruption: Function column contains chemical description, IUPAC fragment, CAS number, or retirement note instead of legitimate CosIng cosmetic functions."
+    },
+    {
+      "normalized_name": "propolis wax",
+      "inci_name": "PROPOLIS WAX",
+      "erroneous_functions": [
+        "PROPOLIS (EP)",
+        "PROPOLIS CERA (EU)",
+        "PROPOLIS RESIN"
+      ],
+      "source_rows": [
+        {
+          "source_file": "COSING_Ingredients-Fragrance.Inventory_v2.csv",
+          "row_number": 18700,
+          "cosing_ref_no": "92487"
+        }
+      ],
+      "exclusion_reason": "Upstream CosIng CSV column-shift corruption: Function column contains chemical description, IUPAC fragment, CAS number, or retirement note instead of legitimate CosIng cosmetic functions."
+    },
+    {
+      "normalized_name": "salcolin",
+      "inci_name": "SALCOLIN",
+      "erroneous_functions": [
+        "4H-1-BENZOPYRAN-4-ONE",
+        "5",
+        "7-DIHYDROXY-2-[4-[(1R",
+        "2S)-2-HYDROXY-2-(4-HYDROXY-3-METHOXYPHENYL)-1-(HYDROXYMETHYL)ETHOXY]-3",
+        "5-DIMETHOXYPHENYL]-",
+        "7-DIHYDROXY-2-[4-[(1S"
+      ],
+      "source_rows": [
+        {
+          "source_file": "COSING_Ingredients-Fragrance.Inventory_v2.csv",
+          "row_number": 20026,
+          "cosing_ref_no": "90648"
+        }
+      ],
+      "exclusion_reason": "Upstream CosIng CSV column-shift corruption: Function column contains chemical description, IUPAC fragment, CAS number, or retirement note instead of legitimate CosIng cosmetic functions."
+    },
+    {
+      "normalized_name": "sodium phosphinate",
+      "inci_name": "SODIUM PHOSPHINATE",
+      "erroneous_functions": [
+        "MONOSODIUM HYPOPHOSPHITE",
+        "PHOSPHINIC ACID",
+        "SODIUM SALT (1:1)",
+        "SODIUM SALT",
+        "HYDRATE (1:1:1)"
+      ],
+      "source_rows": [
+        {
+          "source_file": "COSING_Ingredients-Fragrance.Inventory_v2.csv",
+          "row_number": 21355,
+          "cosing_ref_no": "93174"
+        }
+      ],
+      "exclusion_reason": "Upstream CosIng CSV column-shift corruption: Function column contains chemical description, IUPAC fragment, CAS number, or retirement note instead of legitimate CosIng cosmetic functions."
+    },
+    {
+      "normalized_name": "solanum tuberosum pulp water",
+      "inci_name": "SOLANUM TUBEROSUM PULP WATER",
+      "erroneous_functions": [
+        "SOLANUM TUBEROSUM (POTATO) PULP WATER IS THE AQUEOUS SOLUTION OF THE STEAM DISTILLATES OBTAINED FROM THE PULP OF SOLANUM TUBEROSUM",
+        "SOLANACEAE ."
+      ],
+      "source_rows": [
+        {
+          "source_file": "COSING_Ingredients-Fragrance.Inventory_v2.csv",
+          "row_number": 21572,
+          "cosing_ref_no": "91195"
+        }
+      ],
+      "exclusion_reason": "Upstream CosIng CSV column-shift corruption: Function column contains chemical description, IUPAC fragment, CAS number, or retirement note instead of legitimate CosIng cosmetic functions."
+    }
+  ],
+  "clean_record_count": 23726,
+  "all_legitimate_cosing_labels_count": 65,
+  "all_legitimate_cosing_label_counts": {
+    "SKIN CONDITIONING": 10667,
+    "SURFACTANT": 2787,
+    "PERFUMING": 2758,
+    "HAIR CONDITIONING": 2728,
+    "EMOLLIENT": 2568,
+    "EMULSIFYING": 2516,
+    "ANTIOXIDANT": 1674,
+    "SKIN PROTECTING": 1515,
+    "HUMECTANT": 1327,
+    "CLEANSING": 1298,
+    "VISCOSITY CONTROLLING": 1273,
+    "MASKING": 1155,
+    "ANTISTATIC": 1060,
+    "FILM FORMING": 1032,
+    "ANTIMICROBIAL": 641,
+    "SOLVENT": 543,
+    "EMULSION STABILISING": 524,
+    "ASTRINGENT": 474,
+    "BINDING": 415,
+    "FOAM BOOSTING": 389,
+    "ABRASIVE": 337,
+    "TONIC": 318,
+    "HAIR DYEING": 218,
+    "COSMETIC COLORANT": 210,
+    "HAIR FIXING": 203,
+    "BLEACHING": 202,
+    "OPACIFYING": 200,
+    "FOAMING": 199,
+    "BUFFERING": 186,
+    "BULKING": 179,
+    "PRESERVATIVE": 178,
+    "HYDROTROPE": 174,
+    "DEODORANT": 159,
+    "UV ABSORBER": 159,
+    "ABSORBENT": 157,
+    "CHELATING": 155,
+    "ORAL CARE": 147,
+    "PLASTICISER": 142,
+    "SOOTHING": 134,
+    "ANTISEBORRHOEIC": 128,
+    "ANTICAKING": 122,
+    "FLAVOURING": 118,
+    "STABILISING": 117,
+    "NAIL CONDITIONING": 102,
+    "ANTIDANDRUFF": 90,
+    "MOISTURISING": 70,
+    "REDUCING": 63,
+    "HAIR WAVING OR STRAIGHTENING": 60,
+    "ANTIPLAQUE": 54,
+    "UV FILTER": 49,
+    "REFRESHING": 45,
+    "ANTIFOAMING": 45,
+    "DEPILATORY": 44,
+    "SMOOTHING": 41,
+    "DENATURANT": 34,
+    "ANTIPERSPIRANT": 32,
+    "OXIDISING": 30,
+    "GEL FORMING": 25,
+    "ANTICORROSIVE": 23,
+    "REFATTING": 22,
+    "KERATOLYTIC": 21,
+    "PROPELLANT": 20,
+    "DETANGLING": 6,
+    "TANNING": 3,
+    "PEARLESCENT": 3
+  },
+  "primary_target_labels_count": 62,
+  "min_label_support_threshold": 20,
+  "excluded_rare_labels": {
+    "DETANGLING": 6,
+    "PEARLESCENT": 3,
+    "TANNING": 3
+  },
+  "dropped_rare_only_records": [
+    {
+      "normalized_name": "erythrulose",
+      "inci_name": "ERYTHRULOSE",
+      "functions": [
+        "TANNING"
+      ],
+      "source_rows": [
+        {
+          "source_file": "COSING_Ingredients-Fragrance.Inventory_v2.csv",
+          "row_number": 7782,
+          "cosing_ref_no": "55983"
+        }
+      ],
+      "exclusion_reason": "Only holds rare function label(s) with total support < 20."
+    }
+  ],
+  "trainable_record_count": 23725,
+  "equivalence_cluster_stats": {
+    "total_clusters": 19581,
+    "min_size": 1,
+    "median_size": 1.0,
+    "max_size": 86,
+    "singleton_clusters": 18285,
+    "multi_record_clusters": 1296,
+    "shared_cas_keys": 1435,
+    "shared_description_keys": 165,
+    "shared_alnum_stem_keys": 39,
+    "largest_clusters": [
+      {
+        "size": 86,
+        "top_shared_cas": [
+          [
+            "298-81-7",
+            47
+          ],
+          [
+            "484-20-8",
+            47
+          ],
+          [
+            "3902-71-4",
+            47
+          ]
+        ],
+        "sample_names": [
+          "ascorbic acid/orange/citrus limon/citrus aurantifolia polypeptides",
+          "citrus aurantifolia flower extract",
+          "citrus aurantifolia flower/galium aparine extract",
+          "citrus aurantifolia flower/sambucus nigra flower extract",
+          "citrus aurantifolia fruit",
+          "citrus aurantifolia fruit extract"
+        ]
+      },
+      {
+        "size": 48,
+        "top_shared_cas": [
+          [
+            "9003-11-6",
+            48
+          ]
+        ],
+        "sample_names": [
+          "meroxapol 105",
+          "meroxapol 108",
+          "meroxapol 171",
+          "meroxapol 172",
+          "meroxapol 174",
+          "meroxapol 178"
+        ]
+      },
+      {
+        "size": 45,
+        "top_shared_cas": [
+          [
+            "25322-68-3",
+            45
+          ]
+        ],
+        "sample_names": [
+          "peg-10",
+          "peg-100",
+          "peg-115m",
+          "peg-12",
+          "peg-135",
+          "peg-14"
+        ]
+      },
+      {
+        "size": 34,
+        "top_shared_cas": [
+          [
+            "68439-49-6",
+            34
+          ]
+        ],
+        "sample_names": [
+          "ceteareth-10",
+          "ceteareth-100",
+          "ceteareth-11",
+          "ceteareth-12",
+          "ceteareth-13",
+          "ceteareth-14"
+        ]
+      },
+      {
+        "size": 29,
+        "top_shared_cas": [
+          [
+            "9004-99-3",
+            29
+          ]
+        ],
+        "sample_names": [
+          "peg-10 stearate",
+          "peg-100 stearate",
+          "peg-12 stearate",
+          "peg-120 stearate",
+          "peg-14 stearate",
+          "peg-15 stearate"
+        ]
+      },
+      {
+        "size": 28,
+        "top_shared_cas": [
+          [
+            "61791-12-6",
+            28
+          ]
+        ],
+        "sample_names": [
+          "peg-10 castor oil",
+          "peg-100 castor oil",
+          "peg-11 castor oil",
+          "peg-15 castor oil",
+          "peg-16 castor oil",
+          "peg-2 castor oil"
+        ]
+      },
+      {
+        "size": 27,
+        "top_shared_cas": [
+          [
+            "84929-27-1",
+            26
+          ],
+          [
+            "85594-37-2",
+            24
+          ],
+          [
+            "8016-21-5",
+            3
+          ]
+        ],
+        "sample_names": [
+          "cognac oil green",
+          "vitis vinifera",
+          "vitis vinifera bud extract",
+          "vitis vinifera flower cell extract",
+          "vitis vinifera flower extract",
+          "vitis vinifera fruit cell extract"
+        ]
+      },
+      {
+        "size": 27,
+        "top_shared_cas": [],
+        "sample_names": [
+          "peg/ppg-1/2 copolymer",
+          "peg/ppg-10/2 copolymer",
+          "peg/ppg-10/30 copolymer",
+          "peg/ppg-10/65 copolymer",
+          "peg/ppg-10/70 copolymer",
+          "peg/ppg-12/35 copolymer"
+        ]
+      },
+      {
+        "size": 25,
+        "top_shared_cas": [
+          [
+            "9002-92-0",
+            20
+          ],
+          [
+            "68439-50-9",
+            9
+          ],
+          [
+            "6540-99-4",
+            1
+          ]
+        ],
+        "sample_names": [
+          "c12-14 pareth-12",
+          "c12-14 pareth-3",
+          "c12-14 pareth-7",
+          "laureth-10",
+          "laureth-11",
+          "laureth-12"
+        ]
+      },
+      {
+        "size": 24,
+        "top_shared_cas": [
+          [
+            "9004-98-2",
+            24
+          ]
+        ],
+        "sample_names": [
+          "oleth-10",
+          "oleth-106",
+          "oleth-11",
+          "oleth-12",
+          "oleth-15",
+          "oleth-16"
+        ]
+      }
+    ]
+  },
+  "split_ratios_requested": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "split_ratios_actual": {
+    "train": 0.6968,
+    "val": 0.1512,
+    "test": 0.1519
+  },
+  "random_seed": 42,
+  "leakage_verification": {
+    "zero_group_overlap": true,
+    "zero_normalized_name_overlap": true,
+    "zero_cas_overlap": true,
+    "zero_description_overlap": true,
+    "all_labels_present_in_all_splits": true,
+    "min_label_support_per_split": {
+      "train": 14,
+      "val": 3,
+      "test": 3
+    },
+    "split_counts": {
+      "train": 16532,
+      "val": 3588,
+      "test": 3605
+    },
+    "split_group_counts": {
+      "train": 13802,
+      "val": 2902,
+      "test": 2877
+    }
+  }
+}

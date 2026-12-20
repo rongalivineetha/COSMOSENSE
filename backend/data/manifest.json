@@ -1,0 +1,310 @@
+{
+  "manifest_version": "1.0.0",
+  "project": "COSMOSENSE",
+  "phase": "Week 2 - Phase 2.1: Dataset Audit & Acquisition",
+  "generated_at_utc": "2026-12-01T08:02:00+00:00",
+  "datasets": [
+    {
+      "dataset_id": "eu_cosing_v2_obf_mirror",
+      "name": "European Commission CosIng v2 Inventory & Regulatory Annexes (II-VI)",
+      "origin_authority": "European Commission - Directorate-General for Internal Market, Industry, Entrepreneurship and SMEs (GROW)",
+      "official_portal": "https://ec.europa.eu/growth/tools-databases/cosing/",
+      "mirror_repository": "https://github.com/openfoodfacts/openbeautyfacts/tree/develop/cosing",
+      "retrieval_date_utc": "2026-12-01T08:01:12+00:00",
+      "version": "CosIng v2 snapshot (source file creation date: 2016-02-20; inventory last update: 2016-02-15)",
+      "licensing": {
+        "eu_origin_policy": "European Commission reuse policy (Decision 2011/833/EU; generally aligned with CC BY 4.0 for EU-authored material, excluding third-party intellectual property).",
+        "mirror_packaging_license": "Open Beauty Facts data ecosystem (ODbL - Open Database License / DbCL - Database Contents License for Open Beauty Facts database exports; repository itself has no standalone LICENSE file).",
+        "third_party_rights": "EU legal notices explicitly exclude third-party IP from CC BY 4.0. INCI nomenclature is developed and copyrighted as a dictionary/handbook system by the Personal Care Products Council (PCPC / wINCI); EU common ingredient names align with INCI for regulatory labeling transparency, but comprehensive PCPC monographs remain subject to PCPC rights.",
+        "attribution_required": true,
+        "share_alike_note": "If publicly redistributing a derivative database incorporating Open Beauty Facts packaged data, ODbL attribution and Share-Alike obligations apply. Raw files are kept local and gitignored in backend/data/raw/.",
+        "redistribution_in_repo": false
+      },
+      "limitations": [
+        "Snapshot is from February 2016 and does not include post-2016 EU Cosmetics Regulation amendments (such as Commission Implementing Decision (EU) 2022/677 or expanded fragrance allergen rules under Regulation (EU) 2023/1545).",
+        "CosIng is informative only and holds no direct legal force; official EU Regulation (EC) No 1223/2009 Annex text takes precedence.",
+        "Contains cosmetic functions, chemical descriptions, and regulatory Annex flags, NOT personal skin-type compatibility or clinical allergy outcomes.",
+        "Inventory Function column is multi-label and skewed (e.g., SKIN CONDITIONING appears on 10,682 of 23,876 labeled rows across 127 unique labels)."
+      ],
+      "files": [
+        {
+          "filename": "COSING_Ingredients-Fragrance.Inventory_v2.csv",
+          "local_path": "backend/data/raw/cosing/COSING_Ingredients-Fragrance.Inventory_v2.csv",
+          "source_url": "https://raw.githubusercontent.com/openfoodfacts/openbeautyfacts/develop/cosing/COSING_Ingredients-Fragrance.Inventory_v2.csv",
+          "size_bytes": 4797178,
+          "sha256": "2e6dbe7a49555fa00fd90856283f5d90b6404c8a951c0bcc4ed5d313d1d5647a",
+          "header_line_1indexed": 7,
+          "row_count": 24124,
+          "columns": [
+            "COSING Ref No",
+            "INCI name",
+            "INN name",
+            "Ph. Eur. Name",
+            "CAS No",
+            "EINECS/ELINCS No",
+            "Chem/IUPAC Name / Description",
+            "Restriction",
+            "Function",
+            "Update Date"
+          ],
+          "label_inspection": {
+            "non_empty_inci": 24124,
+            "unique_inci_lowercase": 24104,
+            "non_empty_descriptions": 23657,
+            "non_empty_function_rows": 23876,
+            "unique_function_labels": 127
+          }
+        },
+        {
+          "filename": "COSING_Annex.II_v2.csv",
+          "role": "Prohibited substances in cosmetic products",
+          "local_path": "backend/data/raw/cosing/COSING_Annex.II_v2.csv",
+          "source_url": "https://raw.githubusercontent.com/openfoodfacts/openbeautyfacts/develop/cosing/COSING_Annex.II_v2.csv",
+          "size_bytes": 651131,
+          "sha256": "b2d94e36df3609de1335f97e389f3dbb2ef95025f37e6825a2d650fdf5bd8971",
+          "header_line_1indexed": 1,
+          "row_count": 1378,
+          "columns": [
+            "Reference Number",
+            "Chemical name / INN",
+            "CAS Number",
+            "EC Number",
+            "Regulation",
+            "Regulated By",
+            "Other Directives/Regulations",
+            "SCCS opinions",
+            "Chemical/IUPAC Name",
+            "Identified INGREDIENTS or substances e.g.",
+            "CMR",
+            "Update date"
+          ]
+        },
+        {
+          "filename": "COSING_Annex.III_v2.csv",
+          "role": "Restricted substances (conditions, max concentration, warnings)",
+          "local_path": "backend/data/raw/cosing/COSING_Annex.III_v2.csv",
+          "source_url": "https://raw.githubusercontent.com/openfoodfacts/openbeautyfacts/develop/cosing/COSING_Annex.III_v2.csv",
+          "size_bytes": 234571,
+          "sha256": "9553362b12c4b3fff6ce3c0b551302194e87bfe52ed8762c03746b26f5e2073a",
+          "header_line_1indexed": 1,
+          "row_count": 307,
+          "columns": [
+            "Reference number",
+            "Chemical name / INN",
+            "Name of Common Ingredients Glossary",
+            "CAS Number",
+            "EC Number",
+            "Product Type, body parts",
+            "Maximum concentration in ready for use preparation",
+            "Other",
+            "Wording of conditions of use and warnings",
+            "Regulation",
+            "Regulated By",
+            "Other Directives/Regulations",
+            "SCCS opinions",
+            "Chemical/IUPAC Name",
+            "Identified INGREDIENTS or substances e.g.",
+            "CMR",
+            "Update date"
+          ]
+        },
+        {
+          "filename": "COSING_Annex.IV_v2.csv",
+          "role": "Colorants allowed in cosmetic products",
+          "local_path": "backend/data/raw/cosing/COSING_Annex.IV_v2.csv",
+          "source_url": "https://raw.githubusercontent.com/openfoodfacts/openbeautyfacts/develop/cosing/COSING_Annex.IV_v2.csv",
+          "size_bytes": 41107,
+          "sha256": "1caf06d1c131f12171212b621e843e3425054616927e0d8a32f58f77040ce9b2",
+          "header_line_1indexed": 1,
+          "row_count": 153,
+          "columns": [
+            "Reference number",
+            "Chemical name",
+            "Colour index Number / Name of Common Ingredients Glossary",
+            "CAS Number",
+            "EC Number",
+            "Colour",
+            "Product Type, body parts",
+            "Maximum concentration in ready for use preparation",
+            "Other",
+            "Wording of conditions of use and warnings",
+            "Regulation",
+            "Regulated By",
+            "Other Directives/Regulations",
+            "SCCS opinions",
+            "Chemical/IUPAC Name",
+            "Identified INGREDIENTS or substances e.g.",
+            "CMR",
+            "Update date"
+          ]
+        },
+        {
+          "filename": "COSING_Annex.V_v2.csv",
+          "role": "Preservatives allowed in cosmetic products",
+          "local_path": "backend/data/raw/cosing/COSING_Annex.V_v2.csv",
+          "source_url": "https://raw.githubusercontent.com/openfoodfacts/openbeautyfacts/develop/cosing/COSING_Annex.V_v2.csv",
+          "size_bytes": 28107,
+          "sha256": "75b3dc6088e58c1b017833dff5cfc0777284584dd51a566bae61517a01abd6d0",
+          "header_line_1indexed": 1,
+          "row_count": 61,
+          "columns": [
+            "Reference number",
+            "Chemical name / INN",
+            "Name of Common Ingredients Glossary",
+            "CAS Number",
+            "EC Number",
+            "Product Type, body parts",
+            "Maximum concentration in ready for use preparation",
+            "Other",
+            "Wording of conditions of use and warnings",
+            "Regulation",
+            "Regulated By",
+            "Other Directives/Regulations",
+            "SCCS opinions",
+            "Chemical/IUPAC Name",
+            "Identified INGREDIENTS or substances e.g.",
+            "CMR",
+            "Update date"
+          ]
+        },
+        {
+          "filename": "COSING_Annex.VI_v2.csv",
+          "role": "UV filters allowed in cosmetic products",
+          "local_path": "backend/data/raw/cosing/COSING_Annex.VI_v2.csv",
+          "source_url": "https://raw.githubusercontent.com/openfoodfacts/openbeautyfacts/develop/cosing/COSING_Annex.VI_v2.csv",
+          "size_bytes": 9644,
+          "sha256": "53fd2976e3f292be5dc7cae8d8720b3e1ddefc856179d89ffa8848be3807474d",
+          "header_line_1indexed": 1,
+          "row_count": 28,
+          "columns": [
+            "Reference number",
+            "Chemical name / INN / XAN",
+            "Name of Common Ingredients Glossary",
+            "CAS Number",
+            "EC Number",
+            "Product Type, body parts",
+            "Maximum concentration in ready for use preparation",
+            "Other",
+            "Wording of conditions of use and warnings",
+            "Regulation",
+            "Regulated By",
+            "Other Directives/Regulations",
+            "SCCS opinions",
+            "Chemical/IUPAC Name",
+            "Identified INGREDIENTS or substances e.g.",
+            "CMR",
+            "Update date"
+          ]
+        }
+      ]
+    },
+    {
+      "dataset_id": "california_cscp_chemicals_in_cosmetics",
+      "name": "Chemicals in Cosmetics (California Safe Cosmetics Program)",
+      "origin_authority": "California Department of Public Health (CDPH) - California Safe Cosmetics Program",
+      "official_portal": "https://data.chhs.ca.gov/dataset/chemicals-in-cosmetics",
+      "ckan_metadata_api": "https://data.chhs.ca.gov/api/3/action/package_show?id=596b5eed-31de-4fd8-a645-249f3f9b19c4",
+      "retrieval_date_utc": "2026-12-01T08:01:12+00:00",
+      "version": "Portal metadata_modified: 2025-11-06T23:57:46; CSV resource last_modified: 2023-10-02T12:02:07",
+      "licensing": {
+        "portal_license_field": "None specified at dataset level (governed by California Health and Human Services Open Data Portal Terms of Use; public government transparency data provided 'as is', not explicitly CC0 public domain).",
+        "citation_required": "California Safe Cosmetics Program, California Department of Public Health.",
+        "redistribution_in_repo": false
+      },
+      "limitations": [
+        "CRITICAL: Absence of an ingredient or product from this dataset is NOT proof of safety.",
+        "Reports only chemicals on specific authoritative hazard lists (California Proposition 65, IARC, NTP, U.S. EPA - carcinogens or developmental/reproductive toxicants), NOT general skin irritants, acne triggers, or fragrance allergens.",
+        "Reporting applies only to companies with >= $1M annual aggregate cosmetic sales selling in California.",
+        "Contains only 123 unique reported chemical names (109 active non-discontinued/non-removed) across 114,635 product-chemical filing rows, including historical or discontinued formulations."
+      ],
+      "files": [
+        {
+          "filename": "cscpopendata.csv",
+          "local_path": "backend/data/raw/cscp/cscpopendata.csv",
+          "source_url": "https://data.chhs.ca.gov/dataset/596b5eed-31de-4fd8-a645-249f3f9b19c4/resource/57da6c9a-41a7-44b0-ab8d-815ff2cd5913/download/cscpopendata.csv",
+          "size_bytes": 30393811,
+          "sha256": "e4ae90ce4cd612c5f7d4327a0f0ae44f1662783223c835361d703b24827d88b5",
+          "header_line_1indexed": 1,
+          "row_count": 114635,
+          "columns": [
+            "CDPHId",
+            "ProductName",
+            "CSFId",
+            "CSF",
+            "CompanyId",
+            "CompanyName",
+            "BrandName",
+            "PrimaryCategoryId",
+            "PrimaryCategory",
+            "SubCategoryId",
+            "SubCategory",
+            "CasId",
+            "CasNumber",
+            "ChemicalId",
+            "ChemicalName",
+            "InitialDateReported",
+            "MostRecentDateReported",
+            "DiscontinuedDate",
+            "ChemicalCreatedAt",
+            "ChemicalUpdatedAt",
+            "ChemicalDateRemoved",
+            "ChemicalCount"
+          ],
+          "label_inspection": {
+            "unique_chemicals": 123,
+            "active_non_discontinued_chemicals": 109,
+            "primary_categories": 13
+          }
+        }
+      ]
+    },
+    {
+      "dataset_id": "open_beauty_facts_products",
+      "name": "Open Beauty Facts Bulk Product Dump",
+      "origin_authority": "Open Beauty Facts / Open Food Facts Contributors",
+      "official_portal": "https://world.openbeautyfacts.org/",
+      "retrieval_date_utc": "2026-12-07T04:35:28.394738+00:00",
+      "version": "Live snapshot downloaded 2026-12-07 (82,081 total product rows)",
+      "licensing": {
+        "database_license": "Open Database License (ODbL v1.0)",
+        "contents_license": "Database Contents License (DbCL v1.0)",
+        "images_license": "CC BY-SA 3.0",
+        "attribution_required": true,
+        "attribution_text": "Product catalog data derived from Open Beauty Facts (https://world.openbeautyfacts.org/), licensed under the Open Database License (ODbL).",
+        "share_alike_note": "If publicly redistributing a derivative product database incorporating Open Beauty Facts data, ODbL attribution and Share-Alike obligations apply. Raw and processed product files remain local and gitignored.",
+        "redistribution_in_repo": false
+      },
+      "limitations": [
+        "Crowdsourced product catalog; ingredient lists may contain OCR errors, localized ingredient names, or incomplete entries.",
+        "Filtered to skincare categories with >= 3 parsed ingredient tokens; products lacking complete INCI lists are flagged and never confidently recommended.",
+        "Does NOT establish clinical compatibility, dermatological safety, or regulatory compliance."
+      ],
+      "files": [
+        {
+          "filename": "openbeautyfacts-products.jsonl.gz",
+          "local_path": "backend/data/raw/products/openbeautyfacts-products.jsonl.gz",
+          "source_url": "https://static.openbeautyfacts.org/data/openbeautyfacts-products.jsonl.gz",
+          "size_bytes": 108324802,
+          "sha256": "3aaf3bc0ac9fdd4813eff159a70647ab837643248b1c3eb5fa94aab9b1088caf",
+          "total_row_count": 82081
+        }
+      ]
+    }
+  ],
+  "audited_excluded_or_deferred_sources": [
+    {
+      "name": "Open Food Facts Server Beauty Taxonomies (openfoodfacts/openfoodfacts-server/taxonomies/beauty)",
+      "url": "https://github.com/openfoodfacts/openfoodfacts-server/tree/main/taxonomies/beauty",
+      "license": "Repository licensed under AGPL-3.0 (while Open Beauty Facts data exports are ODbL)",
+      "status": "excluded_for_now",
+      "reason": "Excluded to avoid AGPL-3.0 copyleft ambiguity; using the CosIng Annex III restricted list and official EU allergen lists directly is cleaner."
+    },
+    {
+      "name": "Hugging Face moon1617/CosIng & Unknown-License Kaggle Scrapes",
+      "url": "https://huggingface.co/datasets/moon1617/CosIng",
+      "license": "No license specified",
+      "status": "excluded",
+      "reason": "Excluded per dataset licensing requirement: no verified license or redistribution permission declared."
+    }
+  ]
+}

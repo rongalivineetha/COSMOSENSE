@@ -1,0 +1,43 @@
+# Environment & Secrets (never exclude .env.example)
+.env
+.env.*.local
+
+# Python Virtual Environments & Caches
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Node & Frontend Build Outputs
+node_modules/
+dist/
+dist-ssr/
+.vite/
+*.local
+
+# Local Datasets & Trained Binary ML Artifacts (kept out of version control)
+backend/data/raw/
+backend/data/processed/
+backend/artifacts/ingredient_classifier/*.joblib
+*.joblib
+
+# Logs, Temporary Files & Local Browser Evidence
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.tmp
+tmp/
+browser_evidence/
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.sw?
