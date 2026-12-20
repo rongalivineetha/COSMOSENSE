@@ -374,7 +374,10 @@ def _build_ingredient_evidence(
         # ML fallback ONLY when verified DB record has no listed functions
         if not fns:
             model_name, model_version = get_model_identity()
-            pred = classifier.predict_ingredient(inci)
+            try:
+                pred = classifier.predict_ingredient(inci)
+            except FileNotFoundError:
+                return evidence, f'{verified_summary} ML fallback is unavailable (model bundle not provisioned).'
             pred_fns = [str(f) for f in (pred.get('predicted_functions') or []) if f]
             evidence.append(
                 AssistantEvidenceItem(
@@ -401,7 +404,13 @@ def _build_ingredient_evidence(
 
     # Ingredient NOT found in database -> honest missing-evidence statement + ML estimate strictly separated
     model_name, model_version = get_model_identity()
-    pred = classifier.predict_ingredient(norm)
+    try:
+        pred = classifier.predict_ingredient(norm)
+    except FileNotFoundError:
+        return (
+            evidence,
+            f'"{norm}" was not found in COSMOSENSE\'s verified CosIng/CSCP database, and ML fallback is unavailable until the model bundle is provisioned.',
+        )
     pred_fns = [str(f) for f in (pred.get('predicted_functions') or []) if f]
     evidence.append(
         AssistantEvidenceItem(

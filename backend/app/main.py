@@ -3,6 +3,7 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from app.config import settings
 from app.database import close_mongo_connection, connect_to_mongo, ensure_indexes
+from app.services.ingredient_classifier_service import log_ml_startup_status
 from app.routes.assistant import router as assistant_router
 from app.routes.comparison import router as comparison_router
 from app.routes.health import router as health_router
@@ -15,6 +16,7 @@ from app.routes.recommendations import router as recommendations_router
 
 @asynccontextmanager
 async def lifespan(_app: FastAPI):
+    log_ml_startup_status()
     await connect_to_mongo()
     await ensure_indexes()
     yield
@@ -32,8 +34,8 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=settings.cors_origins,
     allow_credentials=True,
-    allow_methods=['*'],
-    allow_headers=['*'],
+    allow_methods=['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
+    allow_headers=['Accept', 'Content-Type', 'X-Profile-Token'],
 )
 
 app.include_router(health_router)

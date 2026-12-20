@@ -1,6 +1,6 @@
 """API routes for read-only Ingredient Intelligence analysis and search."""
 
-from fastapi import APIRouter, Header, Query
+from fastapi import APIRouter, Depends, Header, Query
 
 from app.schemas.ingredient import (
     IngredientAnalyzeRequest,
@@ -8,11 +8,16 @@ from app.schemas.ingredient import (
     IngredientSearchResponse,
 )
 from app.services import ingredient_intelligence_service
+from app.services.rate_limiter import limit_analyze_requests
 
 router = APIRouter(prefix='/api/ingredients', tags=['Ingredient Intelligence'])
 
 
-@router.post('/analyze', response_model=IngredientAnalyzeResponse)
+@router.post(
+    '/analyze',
+    response_model=IngredientAnalyzeResponse,
+    dependencies=[Depends(limit_analyze_requests)],
+)
 async def analyze_ingredients_endpoint(
     payload: IngredientAnalyzeRequest,
     x_profile_token: str | None = Header(default=None, alias='X-Profile-Token'),

@@ -143,8 +143,11 @@ def _build_ingredient_entry(
     if lookup_status != 'database_matched_with_functions':
         if norm not in ml_cache:
             query_name = (ing_doc.get('inci_name') if ing_doc else None) or norm
-            pred = classifier.predict_ingredient(str(query_name))
-            ml_cache[norm] = [str(f) for f in (pred.get('predicted_functions') or []) if f]
+            try:
+                pred = classifier.predict_ingredient(str(query_name))
+                ml_cache[norm] = [str(f) for f in (pred.get('predicted_functions') or []) if f]
+            except FileNotFoundError:
+                ml_cache[norm] = []
         ml_functions = ml_cache[norm]
         ml_label = ML_ESTIMATION_LABEL
 

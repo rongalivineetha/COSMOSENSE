@@ -2,15 +2,20 @@
 
 from __future__ import annotations
 
-from fastapi import APIRouter, Header
+from fastapi import APIRouter, Depends, Header
 
 from app.schemas.assistant import AssistantChatRequest, AssistantChatResponse
 from app.services import assistant_service
+from app.services.rate_limiter import limit_assistant_requests
 
 router = APIRouter(prefix='/api/assistant', tags=['Grounded Skincare Assistant'])
 
 
-@router.post('/chat', response_model=AssistantChatResponse)
+@router.post(
+    '/chat',
+    response_model=AssistantChatResponse,
+    dependencies=[Depends(limit_assistant_requests)],
+)
 async def assistant_chat_endpoint(
     payload: AssistantChatRequest,
     x_profile_token: str | None = Header(default=None, alias='X-Profile-Token'),

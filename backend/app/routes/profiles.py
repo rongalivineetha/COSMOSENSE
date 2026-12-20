@@ -1,4 +1,4 @@
-from fastapi import APIRouter, Header, status
+from fastapi import APIRouter, Depends, Header, status
 
 from app.schemas.profile import (
     SkinProfileCreate,
@@ -8,6 +8,7 @@ from app.schemas.profile import (
     SkinProfileUpdate,
 )
 from app.services import profile_service
+from app.services.rate_limiter import limit_profile_create_requests
 
 router = APIRouter(prefix='/api/profiles', tags=['Skin Profiles'])
 
@@ -16,6 +17,7 @@ router = APIRouter(prefix='/api/profiles', tags=['Skin Profiles'])
     '',
     response_model=SkinProfileCreatedResponse,
     status_code=status.HTTP_201_CREATED,
+    dependencies=[Depends(limit_profile_create_requests)],
 )
 async def create_skin_profile(
     payload: SkinProfileCreate,

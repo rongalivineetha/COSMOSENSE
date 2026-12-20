@@ -270,4 +270,4 @@ npm run build
 - **Deterministic Assistant & Uncalibrated ML Scores:** The assistant retrieves only local database/service evidence (no generative LLM); ML function predictions reflect spelling-pattern logistic outputs rather than clinical probabilities.
 - **OCR Label Variability:** Curved packaging, specular glare, or low-resolution photos can cause OCR errors; users must inspect and confirm extracted text before running analysis.
 - **Network / DNS64 Note:** On ISP networks that synthesize `64:ff9b::` DNS64/NAT64 IPv6 records alongside IPv4 `A` records, configuring IPv4 DNS (`1.1.1.1` / `1.0.0.1`) ensures PyMongo connects cleanly over IPv4 `TLSv1.3` matching your Atlas Network Access entry.
-- **Future Hardening:** Add API request rate limiting (especially around `/api/ingredients/ocr-extract` and `/api/ingredients/analyze`) and container/HTTPS deployment hardening prior to any public hosting.
+- **Future Hardening:** Add persistent distributed rate limiting if horizontally scaling multiple backend workers and complete production hosting setup as detailed in [DEPLOYMENT.md](DEPLOYMENT.md).

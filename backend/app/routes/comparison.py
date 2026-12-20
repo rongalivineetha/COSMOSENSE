@@ -2,15 +2,20 @@
 
 from __future__ import annotations
 
-from fastapi import APIRouter, Header
+from fastapi import APIRouter, Depends, Header
 
 from app.schemas.comparison import ProductCompareRequest, ProductCompareResponse
 from app.services import comparison_service
+from app.services.rate_limiter import limit_recommend_requests
 
 router = APIRouter(prefix='/api/products', tags=['Product Comparison'])
 
 
-@router.post('/compare', response_model=ProductCompareResponse)
+@router.post(
+    '/compare',
+    response_model=ProductCompareResponse,
+    dependencies=[Depends(limit_recommend_requests)],
+)
 async def compare_products_endpoint(
     payload: ProductCompareRequest,
     x_profile_token: str | None = Header(default=None, alias='X-Profile-Token'),

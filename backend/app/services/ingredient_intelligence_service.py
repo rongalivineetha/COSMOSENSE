@@ -44,6 +44,7 @@ from app.services.ingredient_classifier_service import (
     DEFAULT_ARTIFACT_DIR,
     ML_PREDICTION_DISCLAIMER,
     IngredientClassifierService,
+    resolve_bundle_path,
 )
 from app.services.ingredient_normalizer import (
     VERIFIED_EXACT_SYNONYMS,
@@ -169,8 +170,9 @@ _model_meta_cache: tuple[str, str] | None = None
 def get_classifier_service() -> IngredientClassifierService:
     """Return shared lazy IngredientClassifierService instance."""
     global _classifier_singleton
-    if _classifier_singleton is None:
-        _classifier_singleton = IngredientClassifierService()
+    target_path = resolve_bundle_path()
+    if _classifier_singleton is None or _classifier_singleton.bundle_path != target_path:
+        _classifier_singleton = IngredientClassifierService(bundle_path=target_path)
     return _classifier_singleton
 
 
@@ -416,7 +418,23 @@ def _build_ml_prediction(
     reason: str,
 ) -> MlPredictionInfo:
     model_name, model_version = get_model_identity()
-    raw_pred = classifier.predict_ingredient(raw_name)
+    try:
+        raw_pred = classifier.predict_ingredient(raw_name)
+    except FileNotFoundError:
+        return MlPredictionInfo(
+            model_name=model_name,
+            model_version=model_version,
+            triggered_reason=reason,
+            predicted_functions=[],
+            function_details=[],
+            below_threshold_candidates=[],
+            score_explanation=ML_SCORE_EXPLANATION,
+            model_limitations=ML_EVALUATION_LIMITATION,
+            disclaimer=(
+                'ML classifier bundle is not currently provisioned on this host; '
+                'verified CosIng database results remain unaffected.'
+            ),
+        )
 
     details = [
         MlPredictedFunctionDetail(

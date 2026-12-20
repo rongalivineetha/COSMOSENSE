@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 import logging
 from pathlib import Path
 from typing import Any
@@ -9,6 +10,7 @@ from typing import Any
 import joblib
 import numpy as np
 
+from app.config import settings
 from app.services.ingredient_normalizer import normalize_ingredient_name
 
 logger = logging.getLogger(__name__)
@@ -17,6 +19,55 @@ DEFAULT_ARTIFACT_DIR = (
     Path(__file__).resolve().parents[2] / 'artifacts' / 'ingredient_classifier'
 )
 DEFAULT_BUNDLE_PATH = DEFAULT_ARTIFACT_DIR / 'tfidf_lr_ovr_bundle.joblib'
+
+
+def resolve_bundle_path() -> Path:
+    """Resolve the ML bundle path from MODEL_BUNDLE_PATH env override or default."""
+    configured = (settings.model_bundle_path or '').strip()
+    return Path(configured) if configured else DEFAULT_BUNDLE_PATH
+
+
+def check_ml_health() -> dict[str, str]:
+    """Report non-sensitive ML bundle availability for /api/health without exposing paths."""
+    bundle_path = resolve_bundle_path()
+    meta_path = DEFAULT_ARTIFACT_DIR / 'model_metadata.json'
+    model_name = 'COSMOSENSE-INCI-MultiLabel-Function-Classifier'
+    model_version = '1.0.0'
+    if meta_path.is_file():
+        try:
+            meta = json.loads(meta_path.read_text(encoding='utf-8'))
+            model_name = str(meta.get('model_name') or model_name)
+            model_version = str(meta.get('version') or model_version)
+        except Exception:  # noqa: BLE001
+            pass
+
+    if bundle_path.is_file() and bundle_path.stat().st_size > 0:
+        return {
+            'status': 'ready',
+            'model_name': model_name,
+            'version': model_version,
+        }
+
+    return {
+        'status': 'missing',
+        'model_name': model_name,
+        'version': model_version,
+        'detail': 'ML bundle is not provisioned on disk; verified CosIng lookups remain operational.',
+    }
+
+
+def log_ml_startup_status() -> None:
+    """Emit startup diagnostics regarding ML model bundle availability."""
+    bundle_path = resolve_bundle_path()
+    if bundle_path.is_file() and bundle_path.stat().st_size > 0:
+        size_mb = round(bundle_path.stat().st_size / (1024 * 1024), 2)
+        logger.info('ML classifier bundle ready (%s MB).', size_mb)
+    else:
+        logger.warning(
+            'ML classifier bundle missing at "%s". Verified database lookups work normally, '
+            'while ML fallback predictions will report unavailable until provisioned.',
+            bundle_path.name,
+        )
 
 ML_PREDICTION_DISCLAIMER = (
     'ML predictions estimate likely cosmetic functions from INCI nomenclature n-gram patterns '

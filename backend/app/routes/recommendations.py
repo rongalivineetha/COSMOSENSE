@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from fastapi import APIRouter, Header, Query
+from fastapi import APIRouter, Depends, Header, Query
 
 from app.schemas.recommendation import (
     ProductAnalysisResponse,
@@ -11,11 +11,16 @@ from app.schemas.recommendation import (
     RecommendationResponse,
 )
 from app.services import recommendation_service
+from app.services.rate_limiter import limit_analyze_requests, limit_recommend_requests
 
 router = APIRouter(prefix='/api', tags=['Product Recommendations & Catalog'])
 
 
-@router.post('/recommendations', response_model=RecommendationResponse)
+@router.post(
+    '/recommendations',
+    response_model=RecommendationResponse,
+    dependencies=[Depends(limit_recommend_requests)],
+)
 async def recommend_products_endpoint(
     payload: RecommendationRequest,
     x_profile_token: str | None = Header(default=None, alias='X-Profile-Token'),
@@ -60,7 +65,11 @@ async def search_products_endpoint(
     )
 
 
-@router.get('/products/{product_id}/analysis', response_model=ProductAnalysisResponse)
+@router.get(
+    '/products/{product_id}/analysis',
+    response_model=ProductAnalysisResponse,
+    dependencies=[Depends(limit_analyze_requests)],
+)
 async def analyze_product_endpoint(
     product_id: str,
     profile_id: str | None = Query(

@@ -124,4 +124,24 @@ describe('api.js client contracts and error handling', () => {
         'Unable to reach the COSMOSENSE OCR service. You can still type or paste ingredients manually below.',
     })
   })
+
+  it('normalizes trailing slashes from production VITE_API_URL cleanly', async () => {
+    vi.stubEnv('VITE_API_URL', 'https://api.cosmosense.example///')
+    vi.resetModules()
+    const fetchMock = vi.fn().mockResolvedValue({
+      ok: true,
+      json: async () => ({ status: 'ok' }),
+    })
+    vi.stubGlobal('fetch', fetchMock)
+
+    const { searchIngredients } = await import('../services/api')
+    await searchIngredients('niacinamide', 5)
+
+    expect(fetchMock).toHaveBeenCalledTimes(1)
+    expect(fetchMock.mock.calls[0][0]).toBe(
+      'https://api.cosmosense.example/api/ingredients/search?q=niacinamide&limit=5',
+    )
+    vi.unstubAllEnvs()
+    vi.resetModules()
+  })
 })
